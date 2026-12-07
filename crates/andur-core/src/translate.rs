@@ -641,6 +641,13 @@ impl Andur {
             }
             _ => return None,
         };
+        // "the ship hands of the free guild": a noun after a preposition belongs to
+        // the noun before it, so the subject starts further back.
+        if start >= lo + 2 && t[start - 1].p() == P::Prep && t[start - 1].lower == "of" {
+            if let Some(found) = self.subject_back(t, lo, start - 1) {
+                return Some(found);
+            }
+        }
         // "the king and the queen", "you and I"
         if start >= lo + 2
             && t[start - 1].p() == P::Conj
@@ -1296,6 +1303,14 @@ mod tests {
         assert_eq!(tr("Do you see the stone?"), "Sē dū de stēn?");
         assert_eq!(tr("Where is the king?"), "Wār is de kuning?");
         assert_eq!(tr("Give us strength."), "Givē uns kraft.");
+        assert_eq!(
+            tr("The captain of the ship sees the coast."),
+            "De kapitān fon det schip sēt de kūste."
+        );
+        assert_eq!(
+            tr("In the morning the king goes."),
+            "In de mōrgen gāt de kuning."
+        );
     }
 
     #[test]

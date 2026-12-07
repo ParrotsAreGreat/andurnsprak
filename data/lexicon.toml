@@ -1021,9 +1021,10 @@ note = "Canon rank from the navy Discord roles."
 
 [[word]]
 en = "vice admiral"
-an = "vīsadmiral"
+an = "visadmiral"
 pos = "noun"
 source = "promoted"
+variants = ["vīsadmiral"]
 note = "Canon rank from the navy Discord roles."
 
 [[word]]
@@ -1122,6 +1123,7 @@ en = "first lieutenant"
 an = "furistlūtenant"
 pos = "noun"
 source = "promoted"
+variants = ["fuirstlūtenant"]
 note = "Canon rank from the navy Discord roles."
 
 [[word]]
@@ -1318,9 +1320,10 @@ note = "Canon rank from the navy Discord roles."
 
 [[word]]
 en = "marine vice commandant"
-an = "mārīnsvisekommandant"
+an = "mārīnsviskommandant"
 pos = "noun"
 source = "promoted"
+variants = ["mārīnsvisekommandant"]
 note = "Canon rank from the navy Discord roles."
 
 [[word]]
@@ -1357,6 +1360,165 @@ an = "delegāt"
 pos = "noun"
 source = "promoted"
 note = "From Delegāt fon Friherresgild."
+
+[[word]]
+en = "first"
+an = "furist"
+pos = "adj"
+source = "promoted"
+variants = ["fuirst"]
+note = "Some branches write fuirst."
+
+[[word]]
+en = "vice"
+an = "vis"
+pos = "adj"
+source = "promoted"
+note = "Written joined in titles: visadmiral, visdirektor."
+
+[[word]]
+en = "imperial"
+an = "keisariks"
+pos = "adj"
+source = "promoted"
+variants = ["keiseriks"]
+note = "Roles write keisariks, the doc keiseriks (keiseriksprinse)."
+
+[[word]]
+en = "holy"
+an = "hēlig"
+pos = "adj"
+source = "promoted"
+note = "From Hēlig Sūnhof."
+
+[[word]]
+en = "noble"
+an = "ādeling"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "nobleman"
+an = "ādeling"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "free guild"
+an = "friherresgild"
+pos = "noun"
+source = "promoted"
+note = "Full name: the Imperial Andouran Free Guild."
+
+[[word]]
+en = "shipmaster"
+an = "schipmeister"
+pos = "noun"
+source = "promoted"
+note = "Canon guild rank, from the navy Discord roles."
+
+[[word]]
+en = "ship hand"
+an = "schiphand"
+pos = "noun"
+source = "promoted"
+note = "Canon guild rank, from the navy Discord roles."
+
+[[word]]
+en = "shiphand"
+an = "schiphand"
+pos = "noun"
+source = "promoted"
+note = "Canon guild rank, from the navy Discord roles."
+
+[[word]]
+en = "field captain"
+an = "feldkapitān"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "staff sergeant"
+an = "stabsserjant"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "first legionnaire"
+an = "furistlejionār"
+pos = "noun"
+source = "promoted"
+variants = ["fuirstlejionār"]
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "first legionary"
+an = "furistlejionār"
+pos = "noun"
+source = "promoted"
+variants = ["fuirstlejionār"]
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "legionnaire first class"
+an = "furistlejionār"
+pos = "noun"
+source = "promoted"
+variants = ["fuirstlejionār"]
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "officer of the vanguard"
+an = "offizēr de vangaard"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "master of the vanguard"
+an = "meister de vangaard"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "quartermaster of the vanguard"
+an = "kwartermeister de vangaard"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "seaman of the vanguard"
+an = "seiman de vangaard"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord roles."
+
+[[word]]
+en = "marauder"
+an = "marodar"
+pos = "noun"
+source = "promoted"
+note = "From III. Keisariks Marodar (the marine grenadiers)."
+
+[[word]]
+en = "imperial marauders"
+an = "keisariks marodar"
+pos = "noun"
+source = "promoted"
+note = "III. Keisariks Marodar: the marine grenadier unit."
+
+[[word]]
+en = "ordained priest"
+an = "hēlig sūnhof"
+pos = "noun"
+source = "promoted"
+note = "Title of ordained priests of the church. English wording not settled."
 
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
