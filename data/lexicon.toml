@@ -1520,6 +1520,34 @@ pos = "noun"
 source = "promoted"
 note = "Title of ordained priests of the church. English wording not settled."
 
+[[word]]
+en = "master seaman"
+an = "meisterseiman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank, from the navy Discord roles."
+
+[[word]]
+en = "senior seaman"
+an = "aldseiman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank, from the navy Discord roles."
+
+[[word]]
+en = "free man"
+an = "friman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank, from the navy Discord roles."
+
+[[word]]
+en = "freeman"
+an = "friman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank, from the navy Discord roles."
+
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
 
