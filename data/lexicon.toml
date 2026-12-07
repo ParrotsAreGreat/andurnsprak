@@ -429,9 +429,11 @@ source = "proposed"
 
 [[word]]
 en = "who"
-an = "wēr"
+an = "wā"
+variants = ["wēr"]
 pos = "wh"
 source = "proposed"
+note = "PGmc *hwaz: hw becomes w, final -z lost with lengthening (doc rules). wēr is the German form."
 
 [[word]]
 en = "where"
@@ -1814,16 +1816,20 @@ source = "proposed"
 
 [[word]]
 en = "market"
-an = "markēt"
+an = "markt"
+variants = ["markēt"]
 pos = "noun"
 source = "proposed"
+note = "Low German markt, a Hanseatic trade word."
 
 [[word]]
 en = "money"
-an = "gelt"
+an = "geld"
+variants = ["gelt"]
 pos = "noun"
 gender = "neuter"
 source = "proposed"
+note = "PGmc *geldą. Final d kept, as in the doc's kald, ald, gōd."
 
 [[word]]
 en = "gold"
@@ -1834,10 +1840,12 @@ source = "proposed"
 
 [[word]]
 en = "silver"
-an = "silvar"
+an = "silver"
+variants = ["silvar"]
 pos = "noun"
 gender = "neuter"
 source = "proposed"
+note = "PGmc *silubrą, LG sulver."
 
 [[word]]
 en = "soldier"
@@ -1847,9 +1855,11 @@ source = "proposed"
 
 [[word]]
 en = "flag"
-an = "flagg"
+an = "flagge"
+variants = ["flagg"]
 pos = "noun"
 source = "proposed"
+note = "German Flagge. Loans keep the final -e (doc: brigade, companjie)."
 
 [[word]]
 en = "banner"
@@ -1884,9 +1894,11 @@ date = "2026-12-07"
 
 [[word]]
 en = "battle"
-an = "slag"
+an = "slacht"
+variants = ["slag"]
 pos = "noun"
 source = "proposed"
+note = "PGmc *slahtiz, LG slacht. ht becomes cht as in the doc's nacht; slag would mean 'a blow'."
 
 [[word]]
 en = "war"
@@ -1903,9 +1915,11 @@ source = "proposed"
 
 [[word]]
 en = "shield"
-an = "skild"
+an = "schild"
+variants = ["skild"]
 pos = "noun"
 source = "proposed"
+note = "PGmc *skelduz, with the Low German sch- the doc uses in schip."
 
 [[word]]
 en = "horse"
@@ -1916,10 +1930,12 @@ source = "proposed"
 
 [[word]]
 en = "bread"
-an = "brōt"
+an = "brōd"
+variants = ["brōt"]
 pos = "noun"
 gender = "neuter"
 source = "proposed"
+note = "PGmc *braudą: au becomes ō, final d kept (doc: kald, gōd)."
 
 [[word]]
 en = "food"
@@ -1958,9 +1974,11 @@ source = "proposed"
 
 [[word]]
 en = "world"
-an = "werold"
+an = "werald"
+variants = ["werold"]
 pos = "noun"
 source = "proposed"
+note = "PGmc *weraldiz with the ending dropped, per the doc's steps."
 
 [[word]]
 en = "town"
@@ -1995,9 +2013,11 @@ source = "proposed"
 
 [[word]]
 en = "forest"
-an = "walt"
+an = "wald"
+variants = ["walt"]
 pos = "noun"
 source = "proposed"
+note = "PGmc *walþuz: þ becomes d."
 
 [[word]]
 en = "tree"
@@ -2057,9 +2077,11 @@ source = "proposed"
 
 [[word]]
 en = "red"
-an = "rōt"
+an = "rōd"
+variants = ["rōt"]
 pos = "adj"
 source = "proposed"
+note = "PGmc *raudaz: au becomes ō, final d kept (doc: kald, gōd)."
 
 [[word]]
 en = "green"
@@ -2069,9 +2091,11 @@ source = "proposed"
 
 [[word]]
 en = "blue"
-an = "blā"
+an = "blīw"
+variants = ["blā"]
 pos = "adj"
 source = "proposed"
+note = "PGmc *blēwaz: ē becomes ī, -az dropped. Same pattern as the doc's nīw (new)."
 
 [[word]]
 en = "brave"
@@ -2222,9 +2246,11 @@ source = "proposed"
 
 [[word]]
 en = "serve"
-an = "dienē"
+an = "dīnē"
+variants = ["dienē"]
 pos = "verb"
 source = "proposed"
+note = "Written with ī, the doc's spelling for long i."
 
 [[word]]
 en = "live"
@@ -2246,15 +2272,19 @@ source = "proposed"
 
 [[word]]
 en = "find"
-an = "vindē"
+an = "findē"
+variants = ["vindē"]
 pos = "verb"
 source = "proposed"
+note = "PGmc *finþaną. The doc keeps f (fon, fīf, frīd)."
 
 [[word]]
 en = "lead"
-an = "līdē"
+an = "lēdē"
+variants = ["līdē"]
 pos = "verb"
 source = "proposed"
+note = "PGmc *laidijaną: ai becomes ē (doc rule, like stainaz → stēn)."
 
 [[word]]
 en = "follow"
