@@ -2296,3 +2296,47 @@ pos = "verb"
 third = "skal"
 source = "proposed"
 note = "Modal. Proto-Germanic skal."
+
+[[word]]
+en = "aspirant"
+an = "aspirant"
+pos = "noun"
+source = "promoted"
+date = "2026-12-07"
+
+[[word]]
+en = "colonel"
+an = "ūberst"
+pos = "noun"
+source = "promoted"
+date = "2026-12-07"
+root = "German Oberst"
+
+[[word]]
+en = "lieutenant"
+an = "lūtenant"
+pos = "noun"
+source = "promoted"
+date = "2026-12-07"
+root = "German Leutnant"
+
+[[word]]
+en = "the"
+an = "de"
+pos = "noun"
+source = "promoted"
+date = "2026-12-07"
+
+[[word]]
+en = "second lieutenant"
+an = "twelūtenant"
+pos = "noun"
+source = "promoted"
+date = "2026-12-07"
+
+[[word]]
+en = "high"
+an = "hōch"
+pos = "adj"
+source = "promoted"
+date = "2026-12-07"
