@@ -166,6 +166,24 @@ impl English {
         out
     }
 
+    /// Possible singulars of a plural noun: irregular (seamen → seaman) or -s / -es.
+    pub fn singulars_of(&self, w: &str) -> Vec<String> {
+        let mut v = Vec::new();
+        if let Some(s) = self.singular.get(w) {
+            v.push(s.clone());
+        }
+        if let Some(stem) = w.strip_suffix("men") {
+            v.push(format!("{stem}man"));
+        }
+        if let Some(stem) = w.strip_suffix("es") {
+            v.push(stem.to_string());
+        }
+        if let Some(stem) = w.strip_suffix('s') {
+            v.push(stem.to_string());
+        }
+        v
+    }
+
     pub fn plural_of(&self, w: &str) -> String {
         if let Some(p) = self.plural.get(w) {
             return p.clone();

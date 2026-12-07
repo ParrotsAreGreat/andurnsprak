@@ -1002,6 +1002,362 @@ en = "vysaria"
 an = "Wīsarjō"
 pos = "name"
 
+# ── Navy ranks and titles ────────────────────────────────────────────────
+# Canon: from the Andouran navy's Discord roles.
+
+[[word]]
+en = "fleet"
+an = "flōt"
+pos = "noun"
+source = "promoted"
+note = "From Flōtadmiral and Kommander de Flōt."
+
+[[word]]
+en = "fleet admiral"
+an = "flōtadmiral"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "vice admiral"
+an = "vīsadmiral"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "rear admiral"
+an = "konteradmiral"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "commodore"
+an = "kommodōr"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "commander of the fleet"
+an = "kommander de flōt"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "fleet secretary"
+an = "flōtsekretār"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "commander"
+an = "kommander"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "captain"
+an = "kapitān"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "captain of the battalion"
+an = "kapitān de battaljion"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "colonel"
+an = "ūberst"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "lieutenant colonel"
+an = "ūberstlūtenant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "major"
+an = "major"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "adjutant"
+an = "adjutant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "aide-de-camp"
+an = "aide-de-camp"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles. Kept in French."
+
+[[word]]
+en = "lieutenant"
+an = "lūtenant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "first lieutenant"
+an = "furistlūtenant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "second lieutenant"
+an = "twēlūtenant"
+pos = "noun"
+source = "promoted"
+variants = ["twēlutenant"]
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "sub-lieutenant"
+an = "underlūtenant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "sublieutenant"
+an = "underlūtenant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "ensign"
+an = "fānrik"
+pos = "noun"
+source = "promoted"
+variants = ["fanrik"]
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "midshipman"
+an = "midschipman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "officer"
+an = "offizēr"
+pos = "noun"
+source = "promoted"
+note = "From Offizēr de Vangaard."
+
+[[word]]
+en = "secretary"
+an = "sekretār"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "clerk"
+an = "klerk"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "master"
+an = "meister"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "master's mate"
+an = "meistersmāt"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "quartermaster"
+an = "kwartersmeister"
+pos = "noun"
+source = "promoted"
+variants = ["kwartermeister"]
+note = "Canon rank from the navy Discord roles. Also written kwartermeister (Kwartermeister de Vangaard)."
+
+[[word]]
+en = "sergeant major"
+an = "serjantmajor"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "sergeant"
+an = "serjant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "corporal"
+an = "korpōrāl"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "lance corporal"
+an = "lanskorpōrāl"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "specialist"
+an = "spezjalist"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "legionary"
+an = "lejionār"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "legionnaire"
+an = "lejionār"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "aspirant"
+an = "aspirant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "seaman"
+an = "seiman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "leading seaman"
+an = "fōrlīdseiman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "able seaman"
+an = "ābelseiman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "ordinary seaman"
+an = "ōrdinārseiman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "landsman"
+an = "landsman"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "vanguard"
+an = "vangaard"
+pos = "noun"
+source = "promoted"
+note = "From the Vangaard ranks."
+
+[[word]]
+en = "marine corps"
+an = "mārīnkorps"
+pos = "noun"
+source = "promoted"
+note = "From Sapper fon Mārīnkorps."
+
+[[word]]
+en = "marine commandant"
+an = "mārīnskommandant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "marine vice commandant"
+an = "mārīnsvisekommandant"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "sapper"
+an = "sapper"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "imperial architect"
+an = "keisariksarkitekt"
+pos = "noun"
+source = "promoted"
+note = "Canon rank from the navy Discord roles."
+
+[[word]]
+en = "director"
+an = "direktor"
+pos = "noun"
+source = "promoted"
+note = "From Direktor fon Friherresgild."
+
+[[word]]
+en = "vice director"
+an = "visdirektor"
+pos = "noun"
+source = "promoted"
+note = "From Visdirektor fon Friherresgild."
+
+[[word]]
+en = "delegate"
+an = "delegāt"
+pos = "noun"
+source = "promoted"
+note = "From Delegāt fon Friherresgild."
+
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
 
@@ -1090,12 +1446,6 @@ pos = "noun"
 source = "proposed"
 
 [[word]]
-en = "ensign"
-an = "fanrik"
-pos = "noun"
-source = "proposed"
-
-[[word]]
 en = "flag"
 an = "flagg"
 pos = "noun"
@@ -1108,20 +1458,8 @@ pos = "noun"
 source = "proposed"
 
 [[word]]
-en = "captain"
-an = "kaptein"
-pos = "noun"
-source = "proposed"
-
-[[word]]
 en = "general"
 an = "general"
-pos = "noun"
-source = "proposed"
-
-[[word]]
-en = "officer"
-an = "offisēr"
 pos = "noun"
 source = "proposed"
 
@@ -1139,12 +1477,6 @@ source = "proposed"
 
 [[word]]
 en = "navy"
-an = "flōt"
-pos = "noun"
-source = "proposed"
-
-[[word]]
-en = "fleet"
 an = "flōt"
 pos = "noun"
 source = "proposed"

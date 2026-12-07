@@ -412,17 +412,30 @@ impl Andur {
                 if i + n > raws.len() || !raws[i..i + n].iter().all(|r| r.word) {
                     continue;
                 }
+                // keep "'s" inside a phrase ("master's mate")
                 let words: Vec<String> = raws[i..i + n]
                     .iter()
-                    .map(|r| r.text.to_lowercase())
+                    .enumerate()
+                    .map(|(k, r)| {
+                        let w = r.text.to_lowercase();
+                        if r.genitive && k + 1 < n {
+                            format!("{w}'s")
+                        } else {
+                            w
+                        }
+                    })
                     .collect();
                 let phrase = words.join(" ");
-                let singular = phrase.strip_suffix('s').map(str::to_string);
                 let hit = if self.by_en.contains_key(&phrase) {
                     Some((phrase.clone(), false))
                 } else {
-                    singular
-                        .filter(|s| self.by_en.contains_key(s))
+                    // plural of the last word: "able seamen" → "able seaman"
+                    let (head, last) = phrase.rsplit_once(' ').unwrap_or(("", &phrase));
+                    self.english
+                        .singulars_of(last)
+                        .into_iter()
+                        .map(|sg| format!("{head} {sg}"))
+                        .find(|s| self.by_en.contains_key(s))
                         .map(|s| (s, true))
                 };
                 if let Some((lemma, plural)) = hit {
