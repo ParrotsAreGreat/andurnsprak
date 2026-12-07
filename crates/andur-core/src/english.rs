@@ -185,8 +185,15 @@ impl English {
     }
 
     pub fn plural_of(&self, w: &str) -> String {
+        // "senior seaman" → "senior seamen": pluralise the last word
+        if let Some((head, last)) = w.rsplit_once(' ') {
+            return format!("{head} {}", self.plural_of(last));
+        }
         if let Some(p) = self.plural.get(w) {
             return p.clone();
+        }
+        if let Some(stem) = w.strip_suffix("man") {
+            return format!("{stem}men");
         }
         if w.ends_with('s') || w.ends_with("sh") || w.ends_with("ch") || w.ends_with('x') {
             format!("{w}es")
