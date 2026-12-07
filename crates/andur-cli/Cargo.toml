@@ -1,0 +1,12 @@
+[package]
+name = "andur-cli"
+description = "Command-line translator and maintainer tool for Andurnsprāk"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "andur"
+path = "src/main.rs"
+
+[dependencies]
+andur-core = { path = "../andur-core" }

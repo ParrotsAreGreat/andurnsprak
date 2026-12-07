@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andurnsprāk Translator</title>
+<meta name="description" content="Translate English into Andurnsprāk, the language of Andour, and read Andouran text back.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="sigil" aria-hidden="true">A</div>
+      <div>
+        <div class="name">Andurnsprāk</div>
+        <div class="sub">Translator · Modern Andouran</div>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" class="tab active" data-view="translate" aria-selected="true">Translate</button>
+      <button role="tab" class="tab" data-view="wordbook" aria-selected="false">Wordbook</button>
+      <button role="tab" class="tab" data-view="about" aria-selected="false">About</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ── Translate ─────────────────────────────────────────── -->
+    <section id="view-translate" class="view">
+      <div class="modebar">
+        <button id="mode" class="mode" title="Swap direction">
+          <span id="from">English</span><span class="arrow">→</span><span id="to">Andurnsprāk</span>
+        </button>
+        <label class="check"><input type="checkbox" id="nomacrons"> Write without macrons (sten for stēn)</label>
+      </div>
+
+      <div class="panes">
+        <div class="pane">
+          <textarea id="src" spellcheck="true" placeholder="Write in English…"></textarea>
+          <div class="panefoot"><span id="count">0 characters</span><button class="btn ghost" id="clear">Clear</button></div>
+        </div>
+        <div class="pane out">
+          <div id="out" class="output" aria-live="polite"></div>
+          <div class="panefoot"><span id="status">Loading…</span><button class="btn ghost" id="copy">Copy</button></div>
+        </div>
+      </div>
+
+      <div id="flags" class="flags"></div>
+
+      <div class="examples">
+        <span class="label">Try:</span>
+        <button class="chip" data-en="I see the stone.">I see the stone.</button>
+        <button class="chip" data-en="Today the fleet sails to the coast.">Today the fleet sails to the coast.</button>
+        <button class="chip" data-en="What are you doing?">What are you doing?</button>
+        <button class="chip" data-en="The emperor's army has won the battle.">The emperor's army has won the battle.</button>
+        <button class="chip" data-en="I do not fear the enemy.">I do not fear the enemy.</button>
+        <button class="chip" data-an="Ik sē de stēn.">Ik sē de stēn.</button>
+        <button class="chip" data-an="Lat dīn glōrī skīnen ofer land and sē.">Lat dīn glōrī skīnen ofer land and sē.</button>
+      </div>
+
+      <div class="legend">
+        <span><i class="k canon"></i>canon</span>
+        <span><i class="k provisional"></i>provisional grammar</span>
+        <span><i class="k proposed"></i>proposed word</span>
+        <span><i class="k derived"></i>built from known words</span>
+        <span><i class="k generated"></i>generated from Proto-Germanic</span>
+        <span><i class="k loan"></i>German loan</span>
+        <span><i class="k unknown"></i>no translation yet</span>
+        <span class="hint">Click an underlined word to see why, or to suggest it.</span>
+      </div>
+    </section>
+
+    <!-- ── Wordbook ──────────────────────────────────────────── -->
+    <section id="view-wordbook" class="view" hidden>
+      <div class="wbbar">
+        <input id="wbsearch" type="search" placeholder="Search English or Andouran…">
+        <select id="wbkind">
+          <option value="">All words</option>
+          <option value="canon">Canon</option>
+          <option value="proposed">Proposed</option>
+          <option value="generated">Generated</option>
+          <option value="loan">Loans</option>
+        </select>
+      </div>
+      <div id="wbcount" class="muted"></div>
+      <div id="wordbook" class="wordbook"></div>
+    </section>
+
+    <!-- ── About ─────────────────────────────────────────────── -->
+    <section id="view-about" class="view prose" hidden>
+      <h2>About this translator</h2>
+      <p>Andurnsprāk is the language of Andour, a Germanic language of the North Sea isles, shaped by Old English and Old Frisian roots and centuries of Hanseatic Low German trade. This translator writes <b>Modern Andouran</b> as it was spoken in the Napoleonic era.</p>
+      <h3>How it translates</h3>
+      <p>Words come from the official Andurnsprāk reference. Grammar follows it too: <i>-t</i> for <i>he/she/it</i>, <i>-en</i> for plurals, <i>ge-</i> for the past, <i>nē</i> before the verb, and verb-second word order (<i>Hūt sē ik de stēn</i>, "Today I see the stone").</p>
+      <p>When a word isn't in the reference, the translator tries, in order:</p>
+      <ol>
+        <li>building it from known words (<i>hertug</i> → <i>hertugja</i>, duchess)</li>
+        <li>taking its Proto-Germanic root through Andouran's sound changes (<i>*wulfaz</i> → <i>wulf</i>)</li>
+        <li>borrowing it from German, as Andour did for most Napoleonic-era terms</li>
+      </ol>
+      <p>Anything that isn't official is underlined, so you always know what's canon and what's a guess. Andouran spelling wasn't standardised in this period, so variants like <i>dag / dāg / dagh</i> are all fine, and macrons were usually left out in writing.</p>
+      <h3>Suggesting words</h3>
+      <p>Click any underlined word and choose <b>Suggest</b>. The language's maintainers review suggestions and add the good ones to the official wordbook.</p>
+      <p class="muted">Source and data: <a href="https://github.com/ParrotsAreGreat/andurnsprak">github.com/ParrotsAreGreat/andurnsprak</a></p>
+    </section>
+  </main>
+</div>
+
+<div id="pop" class="pop" hidden role="dialog" aria-modal="false">
+  <div class="pophead"><b id="popword"></b> <span id="popkind" class="badge"></span><button id="popclose" class="x" aria-label="Close">×</button></div>
+  <div id="popsrc" class="muted"></div>
+  <ul id="popnotes"></ul>
+  <div class="popactions">
+    <a id="suggest" class="btn primary" target="_blank" rel="noopener">Suggest on GitHub</a>
+    <button id="suggestcopy" class="btn">Copy suggestion</button>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

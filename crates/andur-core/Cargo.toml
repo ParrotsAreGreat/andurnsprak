@@ -1,0 +1,9 @@
+[package]
+name = "andur-core"
+description = "English ↔ Andurnsprāk translation engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toml = { version = "0.8", default-features = false, features = ["parse"] }

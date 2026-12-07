@@ -1,0 +1,527 @@
+# Proto-Germanic roots for generating words that aren't in the lexicon.
+#
+# The translator runs each root through the doc's word-construction steps
+# ("How to construct words that aren't in this document") and flags the result
+# as GENERATED. Run `andur word <english>` to see every step.
+#
+# These reconstructions were written from standard Proto-Germanic sources and
+# should be reviewed. Fix a root here and the generated word changes with it.
+#
+#   en      English headword
+#   pgmc    Proto-Germanic reconstruction (with the usual -az / -ą / -iz / -aną endings)
+#   pos     noun | verb | adj
+#   gender  optional; "neuter" makes 'the' → det
+
+# ── People & family ──────────────────────────────────────────────────────
+[[root]]
+en = "father"
+pgmc = "fadēr"
+pos = "noun"
+
+[[root]]
+en = "mother"
+pgmc = "mōdēr"
+pos = "noun"
+
+[[root]]
+en = "brother"
+pgmc = "brōþēr"
+pos = "noun"
+
+[[root]]
+en = "sister"
+pgmc = "swestēr"
+pos = "noun"
+
+[[root]]
+en = "son"
+pgmc = "sunuz"
+pos = "noun"
+
+[[root]]
+en = "daughter"
+pgmc = "dohtēr"
+pos = "noun"
+
+[[root]]
+en = "guest"
+pgmc = "gastiz"
+pos = "noun"
+
+[[root]]
+en = "thief"
+pgmc = "þeubaz"
+pos = "noun"
+
+[[root]]
+en = "god"
+pgmc = "gudą"
+pos = "noun"
+
+# ── Body ─────────────────────────────────────────────────────────────────
+[[root]]
+en = "hand"
+pgmc = "handuz"
+pos = "noun"
+
+[[root]]
+en = "head"
+pgmc = "haubudą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "eye"
+pgmc = "augô"
+pos = "noun"
+
+[[root]]
+en = "mouth"
+pgmc = "munþaz"
+pos = "noun"
+
+[[root]]
+en = "tooth"
+pgmc = "tanþs"
+pos = "noun"
+
+[[root]]
+en = "blood"
+pgmc = "blōþą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "bone"
+pgmc = "bainą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "finger"
+pgmc = "fingraz"
+pos = "noun"
+
+[[root]]
+en = "knee"
+pgmc = "knewą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "arm"
+pgmc = "armaz"
+pos = "noun"
+
+# ── Animals ──────────────────────────────────────────────────────────────
+[[root]]
+en = "fish"
+pgmc = "fiskaz"
+pos = "noun"
+
+[[root]]
+en = "bird"
+pgmc = "fuglaz"
+pos = "noun"
+
+[[root]]
+en = "wolf"
+pgmc = "wulfaz"
+pos = "noun"
+
+[[root]]
+en = "dog"
+pgmc = "hundaz"
+pos = "noun"
+note = "Compare hundsvīn (dog-pig)."
+
+[[root]]
+en = "hound"
+pgmc = "hundaz"
+pos = "noun"
+
+[[root]]
+en = "pig"
+pgmc = "swīną"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "swine"
+pgmc = "swīną"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "cow"
+pgmc = "kūz"
+pos = "noun"
+
+[[root]]
+en = "sheep"
+pgmc = "skēpą"
+pos = "noun"
+gender = "neuter"
+
+# ── Nature ───────────────────────────────────────────────────────────────
+[[root]]
+en = "moon"
+pgmc = "mēnô"
+pos = "noun"
+
+[[root]]
+en = "star"
+pgmc = "sternǭ"
+pos = "noun"
+
+[[root]]
+en = "snow"
+pgmc = "snaiwaz"
+pos = "noun"
+
+[[root]]
+en = "ice"
+pgmc = "īsą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "sand"
+pgmc = "sandą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "iron"
+pgmc = "īsarną"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "salt"
+pgmc = "saltą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "wood"
+pgmc = "widuz"
+pos = "noun"
+
+[[root]]
+en = "oak"
+pgmc = "aiks"
+pos = "noun"
+
+[[root]]
+en = "field"
+pgmc = "felþą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "ground"
+pgmc = "grunduz"
+pos = "noun"
+
+[[root]]
+en = "wave"
+pgmc = "wēgaz"
+pos = "noun"
+
+[[root]]
+en = "year"
+pgmc = "jērą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "winter"
+pgmc = "wintruz"
+pos = "noun"
+
+[[root]]
+en = "summer"
+pgmc = "sumaraz"
+pos = "noun"
+
+[[root]]
+en = "week"
+pgmc = "wikǭ"
+pos = "noun"
+
+# ── Sea & ships ──────────────────────────────────────────────────────────
+[[root]]
+en = "boat"
+pgmc = "baitaz"
+pos = "noun"
+
+[[root]]
+en = "sail"
+pgmc = "seglą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "rope"
+pgmc = "raipaz"
+pos = "noun"
+
+[[root]]
+en = "sail"
+pgmc = "siglijaną"
+pos = "verb"
+
+# ── Things & ideas ───────────────────────────────────────────────────────
+[[root]]
+en = "word"
+pgmc = "wurdą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "song"
+pgmc = "sangwaz"
+pos = "noun"
+
+[[root]]
+en = "hall"
+pgmc = "hallō"
+pos = "noun"
+
+[[root]]
+en = "door"
+pgmc = "durz"
+pos = "noun"
+
+[[root]]
+en = "bed"
+pgmc = "badją"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "honour"
+pgmc = "aizō"
+pos = "noun"
+
+[[root]]
+en = "honor"
+pgmc = "aizō"
+pos = "noun"
+
+[[root]]
+en = "oath"
+pgmc = "aiþaz"
+pos = "noun"
+
+[[root]]
+en = "law"
+pgmc = "lagą"
+pos = "noun"
+gender = "neuter"
+
+[[root]]
+en = "gift"
+pgmc = "gebō"
+pos = "noun"
+
+[[root]]
+en = "death"
+pgmc = "dauþuz"
+pos = "noun"
+
+[[root]]
+en = "spear"
+pgmc = "gaizaz"
+pos = "noun"
+
+[[root]]
+en = "helmet"
+pgmc = "helmaz"
+pos = "noun"
+
+# ── Adjectives ───────────────────────────────────────────────────────────
+[[root]]
+en = "young"
+pgmc = "jungaz"
+pos = "adj"
+
+[[root]]
+en = "wide"
+pgmc = "wīdaz"
+pos = "adj"
+
+[[root]]
+en = "deep"
+pgmc = "deupaz"
+pos = "adj"
+
+[[root]]
+en = "full"
+pgmc = "fullaz"
+pos = "adj"
+
+[[root]]
+en = "wise"
+pgmc = "wīsaz"
+pos = "adj"
+
+[[root]]
+en = "hard"
+pgmc = "harduz"
+pos = "adj"
+
+[[root]]
+en = "sweet"
+pgmc = "swōtuz"
+pos = "adj"
+
+[[root]]
+en = "bitter"
+pgmc = "bitraz"
+pos = "adj"
+
+[[root]]
+en = "dry"
+pgmc = "draugiz"
+pos = "adj"
+
+[[root]]
+en = "holy"
+pgmc = "hailagaz"
+pos = "adj"
+
+[[root]]
+en = "dead"
+pgmc = "daudaz"
+pos = "adj"
+
+[[root]]
+en = "loud"
+pgmc = "hlūdaz"
+pos = "adj"
+
+# ── Verbs ────────────────────────────────────────────────────────────────
+[[root]]
+en = "hear"
+pgmc = "hauzijaną"
+pos = "verb"
+
+[[root]]
+en = "help"
+pgmc = "helpaną"
+pos = "verb"
+
+[[root]]
+en = "sing"
+pgmc = "singwaną"
+pos = "verb"
+
+[[root]]
+en = "ride"
+pgmc = "rīdaną"
+pos = "verb"
+
+[[root]]
+en = "fall"
+pgmc = "fallaną"
+pos = "verb"
+
+[[root]]
+en = "fly"
+pgmc = "fleuganą"
+pos = "verb"
+
+[[root]]
+en = "swim"
+pgmc = "swimmaną"
+pos = "verb"
+
+[[root]]
+en = "sit"
+pgmc = "sitjaną"
+pos = "verb"
+
+[[root]]
+en = "stand"
+pgmc = "standaną"
+pos = "verb"
+
+[[root]]
+en = "lie"
+pgmc = "ligjaną"
+pos = "verb"
+
+[[root]]
+en = "burn"
+pgmc = "brinnaną"
+pos = "verb"
+note = "Compare brennat (damn, 'burn')."
+
+[[root]]
+en = "wash"
+pgmc = "waskaną"
+pos = "verb"
+
+[[root]]
+en = "call"
+pgmc = "kallōną"
+pos = "verb"
+
+[[root]]
+en = "wake"
+pgmc = "wakōną"
+pos = "verb"
+
+[[root]]
+en = "watch"
+pgmc = "wakōną"
+pos = "verb"
+note = "Compare waker (watcher)."
+
+[[root]]
+en = "carry"
+pgmc = "beraną"
+pos = "verb"
+
+[[root]]
+en = "bear"
+pgmc = "beraną"
+pos = "verb"
+
+[[root]]
+en = "steal"
+pgmc = "stelaną"
+pos = "verb"
+
+[[root]]
+en = "win"
+pgmc = "winnaną"
+pos = "verb"
+
+[[root]]
+en = "lose"
+pgmc = "leusaną"
+pos = "verb"
+
+[[root]]
+en = "send"
+pgmc = "sandijaną"
+pos = "verb"
+
+[[root]]
+en = "meet"
+pgmc = "mōtijaną"
+pos = "verb"
+
+[[root]]
+en = "like"
+pgmc = "līkāną"
+pos = "verb"
+
+[[root]]
+en = "may"
+pgmc = "magan"
+pos = "verb"
+note = "Modal (preterite-present verb)."

@@ -1,0 +1,1565 @@
+# Andurnsprāk lexicon: Modern Andouran
+#
+# Every [[word]] is one English → Andouran entry.
+#
+#   en          English headword (lowercase, dictionary form). Several words may share it
+#               if their pos differs (e.g. "work" as noun and as verb).
+#   an          Andouran form. For verbs: the dictionary form (ik/dū form).
+#   pos         noun | verb | adj | adv | prep | conj | num | interj | name | det | wh
+#   source      doc       = from the Andurnsprāk Google Doc (canon, default if left out)
+#               promoted  = approved generated word (canon)
+#               proposed  = suggestion, NOT canon; shown flagged in the translator
+#   variants    other accepted spellings (spelling wasn't standardised in this period)
+#   gender      "neuter" for nouns that take det as "the" (provisional rule). Default: common.
+#   plural      irregular noun plural (default: + en)
+#   third       irregular 3rd person singular verb form (default: stem + t)
+#   plural_verb irregular plural verb form (default: stem + en)
+#   past        irregular past (default: ge + form)
+#   participle  irregular participle (default: ge + form)
+#   old         Old Andouran form, for reference
+#   note        free text, shown on hover
+
+# ── Greetings & farewells ────────────────────────────────────────────────
+[[word]]
+en = "hello"
+an = "hailō"
+pos = "interj"
+old = "heilō"
+
+[[word]]
+en = "hi"
+an = "hei"
+pos = "interj"
+
+[[word]]
+en = "farewell"
+an = "faranawil"
+pos = "interj"
+old = "faranawilja"
+
+[[word]]
+en = "goodbye"
+an = "libawil"
+pos = "interj"
+old = "libawila"
+
+[[word]]
+en = "o"
+an = "O"
+pos = "interj"
+note = "Prayer: 'O Sunman, lichtes herre'."
+
+# ── Common verbs ─────────────────────────────────────────────────────────
+[[word]]
+en = "have"
+an = "habē"
+pos = "verb"
+variants = ["havē"]
+old = "habban"
+note = "Doc examples also write havē."
+
+[[word]]
+en = "go"
+an = "gān"
+pos = "verb"
+third = "gāt"
+plural_verb = "gān"
+participle = "gegān"
+
+[[word]]
+en = "see"
+an = "sē"
+pos = "verb"
+variants = ["sēn"]
+participle = "gesēn"
+old = "sēon"
+
+[[word]]
+en = "come"
+an = "kom"
+pos = "verb"
+old = "cuman"
+
+[[word]]
+en = "say"
+an = "sagē"
+pos = "verb"
+old = "secgan"
+
+[[word]]
+en = "give"
+an = "givē"
+pos = "verb"
+variants = ["giv"]
+old = "gēban"
+
+[[word]]
+en = "take"
+an = "nam"
+pos = "verb"
+old = "niman"
+
+[[word]]
+en = "know"
+an = "wita"
+pos = "verb"
+old = "witan"
+
+[[word]]
+en = "make"
+an = "makē"
+pos = "verb"
+old = "macian"
+
+[[word]]
+en = "do"
+an = "makē"
+pos = "verb"
+note = "From the doc example 'Wat makst dū?' (What are you doing?)."
+
+[[word]]
+en = "want"
+an = "wiljē"
+pos = "verb"
+old = "willan"
+
+[[word]]
+en = "work"
+an = "werkē"
+pos = "verb"
+variants = ["arbayden"]
+old = "wyrcan"
+note = "The prayer uses arbayden (to work)."
+
+[[word]]
+en = "shine"
+an = "skīnen"
+pos = "verb"
+third = "skīnt"
+note = "From the doc: 'De sunne skīnt', 'skīnen ofer land and sē'."
+
+[[word]]
+en = "bring"
+an = "bring"
+pos = "verb"
+
+[[word]]
+en = "let"
+an = "lat"
+pos = "verb"
+
+[[word]]
+en = "keep"
+an = "hald"
+pos = "verb"
+note = "Prayer: 'hald uns frī' (keep us free)."
+
+[[word]]
+en = "hold"
+an = "hald"
+pos = "verb"
+
+# ── Common adjectives ────────────────────────────────────────────────────
+[[word]]
+en = "good"
+an = "gōd"
+pos = "adj"
+
+[[word]]
+en = "bad"
+an = "ful"
+pos = "adj"
+old = "yfel"
+
+[[word]]
+en = "great"
+an = "mikil"
+pos = "adj"
+old = "micel"
+
+[[word]]
+en = "small"
+an = "līt"
+pos = "adj"
+old = "lȳtel"
+
+[[word]]
+en = "strong"
+an = "sterk"
+pos = "adj"
+old = "strang"
+
+[[word]]
+en = "cold"
+an = "kald"
+pos = "adj"
+variants = ["kold"]
+old = "ceald"
+
+[[word]]
+en = "warm"
+an = "wermt"
+pos = "adj"
+old = "wearm"
+
+[[word]]
+en = "new"
+an = "nīw"
+pos = "adj"
+old = "nīwe"
+
+[[word]]
+en = "old"
+an = "ald"
+pos = "adj"
+old = "eald"
+
+[[word]]
+en = "bright"
+an = "līcht"
+pos = "adj"
+old = "beorht"
+
+[[word]]
+en = "big"
+an = "grōt"
+pos = "adj"
+note = "Doc example: 'Dat hūs is grōt.'"
+
+[[word]]
+en = "free"
+an = "frī"
+pos = "adj"
+
+[[word]]
+en = "all"
+an = "al"
+pos = "adj"
+
+[[word]]
+en = "white"
+an = "wēss"
+pos = "adj"
+note = "Low German loan; replaced native wīt."
+
+# ── Adverbs ──────────────────────────────────────────────────────────────
+[[word]]
+en = "yes"
+an = "ja"
+pos = "interj"
+
+[[word]]
+en = "no"
+an = "nē"
+pos = "interj"
+
+[[word]]
+en = "maybe"
+an = "mābē"
+pos = "adv"
+old = "maganbē"
+
+[[word]]
+en = "now"
+an = "nu"
+pos = "adv"
+old = "nū"
+
+[[word]]
+en = "here"
+an = "hēr"
+pos = "adv"
+
+[[word]]
+en = "there"
+an = "dār"
+pos = "adv"
+old = "þǣr"
+
+[[word]]
+en = "always"
+an = "altīd"
+pos = "adv"
+old = "ālīf"
+
+[[word]]
+en = "never"
+an = "nigē"
+pos = "adv"
+old = "nā"
+
+[[word]]
+en = "often"
+an = "oft"
+pos = "adv"
+
+[[word]]
+en = "quickly"
+an = "snēl"
+pos = "adv"
+old = "hrædlice"
+
+[[word]]
+en = "slowly"
+an = "lāngsam"
+pos = "adv"
+old = "slōwlice"
+
+# ── Prepositions ─────────────────────────────────────────────────────────
+[[word]]
+en = "in"
+an = "in"
+pos = "prep"
+
+[[word]]
+en = "on"
+an = "fon"
+pos = "prep"
+note = "Same word as 'from' in the doc."
+
+[[word]]
+en = "under"
+an = "under"
+pos = "prep"
+
+[[word]]
+en = "over"
+an = "ofer"
+pos = "prep"
+
+[[word]]
+en = "above"
+an = "ofer"
+pos = "prep"
+
+[[word]]
+en = "with"
+an = "mit"
+pos = "prep"
+old = "mid"
+
+[[word]]
+en = "without"
+an = "ūtan"
+pos = "prep"
+old = "būtan"
+
+[[word]]
+en = "to"
+an = "tō"
+pos = "prep"
+variants = ["to"]
+
+[[word]]
+en = "toward"
+an = "tō"
+pos = "prep"
+
+[[word]]
+en = "towards"
+an = "tō"
+pos = "prep"
+
+[[word]]
+en = "from"
+an = "fon"
+pos = "prep"
+old = "fram"
+note = "Same word as 'on' in the doc."
+
+[[word]]
+en = "of"
+an = "fon"
+pos = "prep"
+source = "proposed"
+note = "Doc: genitive is -s or 'von + noun'. Proposed spelling fon, as von isn't used anywhere else."
+
+# ── Conjunctions ─────────────────────────────────────────────────────────
+[[word]]
+en = "and"
+an = "and"
+pos = "conj"
+
+[[word]]
+en = "but"
+an = "aber"
+pos = "conj"
+old = "ac"
+
+[[word]]
+en = "or"
+an = "ōder"
+pos = "conj"
+old = "oððe"
+
+[[word]]
+en = "because"
+an = "dan"
+pos = "conj"
+old = "þæt"
+
+[[word]]
+en = "if"
+an = "ǣr"
+pos = "conj"
+old = "ġif"
+
+# ── Question words & determiners ─────────────────────────────────────────
+[[word]]
+en = "what"
+an = "wat"
+pos = "wh"
+note = "Proto-Germanic hwat → wat."
+
+[[word]]
+en = "that"
+an = "dat"
+pos = "det"
+note = "Doc example: 'Dat hūs is grōt.'"
+
+[[word]]
+en = "this"
+an = "dis"
+pos = "det"
+source = "proposed"
+
+[[word]]
+en = "who"
+an = "wēr"
+pos = "wh"
+source = "proposed"
+
+[[word]]
+en = "where"
+an = "wār"
+pos = "wh"
+source = "proposed"
+
+[[word]]
+en = "when"
+an = "wan"
+pos = "wh"
+source = "proposed"
+
+[[word]]
+en = "why"
+an = "warum"
+pos = "wh"
+source = "proposed"
+
+[[word]]
+en = "how"
+an = "hū"
+pos = "wh"
+source = "proposed"
+
+# ── Numbers ──────────────────────────────────────────────────────────────
+[[word]]
+en = "one"
+an = "ān"
+pos = "num"
+
+[[word]]
+en = "two"
+an = "twē"
+pos = "num"
+old = "twēġen"
+
+[[word]]
+en = "three"
+an = "drī"
+pos = "num"
+old = "þrīe"
+
+[[word]]
+en = "four"
+an = "fīr"
+pos = "num"
+old = "fēower"
+
+[[word]]
+en = "five"
+an = "fīf"
+pos = "num"
+
+[[word]]
+en = "six"
+an = "seh"
+pos = "num"
+old = "sieġon"
+
+[[word]]
+en = "seven"
+an = "sibun"
+pos = "num"
+old = "seofon"
+
+[[word]]
+en = "eight"
+an = "āht"
+pos = "num"
+old = "eahta"
+
+[[word]]
+en = "nine"
+an = "nigun"
+pos = "num"
+old = "nigon"
+
+[[word]]
+en = "ten"
+an = "tīen"
+pos = "num"
+
+# ── Nouns from the doc's examples and prayer ─────────────────────────────
+[[word]]
+en = "stone"
+an = "stēn"
+pos = "noun"
+note = "Proto-Germanic stainaz."
+
+[[word]]
+en = "house"
+an = "hūs"
+pos = "noun"
+gender = "neuter"
+plural = "hūsen"
+
+[[word]]
+en = "friend"
+an = "frend"
+pos = "noun"
+
+[[word]]
+en = "sun"
+an = "sunne"
+pos = "noun"
+
+[[word]]
+en = "sea"
+an = "sē"
+pos = "noun"
+
+[[word]]
+en = "ship"
+an = "schip"
+pos = "noun"
+gender = "neuter"
+note = "Low German sch- instead of native skip."
+
+[[word]]
+en = "day"
+an = "dāg"
+pos = "noun"
+variants = ["dag", "dagh"]
+plural = "dāgen"
+note = "Proto-Germanic dagaz. Plural from the doc: dagen."
+
+[[word]]
+en = "foot"
+an = "fōt"
+pos = "noun"
+plural = "fēt"
+
+[[word]]
+en = "leaf"
+an = "lōf"
+pos = "noun"
+gender = "neuter"
+note = "Proto-Germanic laubą."
+
+[[word]]
+en = "name"
+an = "nam"
+pos = "noun"
+note = "Doc example: 'Mīn nam is …'"
+
+[[word]]
+en = "sunman"
+an = "Sunman"
+pos = "name"
+note = "'Sun-man'. O Sunman, lichtes herre."
+
+[[word]]
+en = "landscape"
+an = "landskip"
+pos = "noun"
+gender = "neuter"
+
+[[word]]
+en = "lord"
+an = "herre"
+pos = "noun"
+
+[[word]]
+en = "light"
+an = "licht"
+pos = "noun"
+gender = "neuter"
+
+[[word]]
+en = "glory"
+an = "glōrī"
+pos = "noun"
+
+[[word]]
+en = "land"
+an = "land"
+pos = "noun"
+gender = "neuter"
+
+[[word]]
+en = "night"
+an = "nacht"
+pos = "noun"
+
+[[word]]
+en = "strength"
+an = "kraft"
+pos = "noun"
+
+[[word]]
+en = "peace"
+an = "frid"
+pos = "noun"
+
+[[word]]
+en = "heart"
+an = "herta"
+pos = "noun"
+gender = "neuter"
+
+[[word]]
+en = "watcher"
+an = "waker"
+pos = "noun"
+
+[[word]]
+en = "life"
+an = "lif"
+pos = "noun"
+gender = "neuter"
+
+[[word]]
+en = "warmth"
+an = "wermt"
+pos = "noun"
+note = "Prayer: 'bring uns dagh and wermt'."
+
+# ── Swear words ──────────────────────────────────────────────────────────
+[[word]]
+en = "scoundrel"
+an = "drask"
+pos = "noun"
+note = "Literally 'rotten thing'."
+
+[[word]]
+en = "rascal"
+an = "skalm"
+pos = "noun"
+
+[[word]]
+en = "filth"
+an = "filga"
+pos = "noun"
+
+[[word]]
+en = "impurity"
+an = "filga"
+pos = "noun"
+
+[[word]]
+en = "garbage"
+an = "skraf"
+pos = "noun"
+
+[[word]]
+en = "trash"
+an = "skraf"
+pos = "noun"
+
+[[word]]
+en = "damn"
+an = "brennat"
+pos = "interj"
+note = "'Burn', like 'Damn you!'"
+
+[[word]]
+en = "traitor"
+an = "svīkar"
+pos = "noun"
+
+[[word]]
+en = "cold-hearted"
+an = "kaldhrēf"
+pos = "adj"
+
+[[word]]
+en = "bastard"
+an = "hundsvīn"
+pos = "noun"
+note = "'Dog-pig'."
+
+[[word]]
+en = "enemy"
+an = "fjānd"
+pos = "noun"
+
+[[word]]
+en = "devil"
+an = "fjānd"
+pos = "noun"
+
+[[word]]
+en = "coward"
+an = "hēder"
+pos = "noun"
+
+# ── Nobility & land terms ────────────────────────────────────────────────
+[[word]]
+en = "emperor"
+an = "keiser"
+pos = "noun"
+
+[[word]]
+en = "empire"
+an = "keisersdōmet"
+pos = "noun"
+
+[[word]]
+en = "empress"
+an = "kaseirja"
+pos = "noun"
+variants = ["keiserja"]
+
+[[word]]
+en = "king"
+an = "kuning"
+pos = "noun"
+old = "haubud"
+note = "Old haubud was very archaic, mostly used by chieftains."
+
+[[word]]
+en = "kingdom"
+an = "kuningsdōmet"
+pos = "noun"
+
+[[word]]
+en = "queen"
+an = "kuningja"
+pos = "noun"
+
+[[word]]
+en = "crown prince"
+an = "krūnprinse"
+pos = "noun"
+
+[[word]]
+en = "crown princess"
+an = "krunprinsja"
+pos = "noun"
+variants = ["krūnprinsja"]
+
+[[word]]
+en = "imperial prince"
+an = "keiseriksprinse"
+pos = "noun"
+
+[[word]]
+en = "imperial princess"
+an = "keiserikprinsja"
+pos = "noun"
+
+[[word]]
+en = "prince"
+an = "prinse"
+pos = "noun"
+
+[[word]]
+en = "principality"
+an = "prinsesdōmet"
+pos = "noun"
+
+[[word]]
+en = "princess"
+an = "prinsja"
+pos = "noun"
+
+[[word]]
+en = "duke"
+an = "hertug"
+pos = "noun"
+
+[[word]]
+en = "duchy"
+an = "hertugsdōmet"
+pos = "noun"
+
+[[word]]
+en = "duchess"
+an = "hertugja"
+pos = "noun"
+
+[[word]]
+en = "margrave"
+an = "markgraf"
+pos = "noun"
+
+[[word]]
+en = "margravine"
+an = "markgrafja"
+pos = "noun"
+
+[[word]]
+en = "margravate"
+an = "dōmet"
+pos = "noun"
+note = "In Andour, Markgrafs rule over Dōmets (domains)."
+
+[[word]]
+en = "domain"
+an = "dōmet"
+pos = "noun"
+
+[[word]]
+en = "dominion"
+an = "dōmet"
+pos = "noun"
+
+[[word]]
+en = "viceroy"
+an = "viseroy"
+pos = "noun"
+
+[[word]]
+en = "vicereine"
+an = "viseroyja"
+pos = "noun"
+
+[[word]]
+en = "earl"
+an = "eirl"
+pos = "noun"
+
+[[word]]
+en = "earldom"
+an = "eirlsdōmet"
+pos = "noun"
+
+[[word]]
+en = "countess"
+an = "eirlja"
+pos = "noun"
+
+[[word]]
+en = "jarl"
+an = "jarl"
+pos = "noun"
+
+[[word]]
+en = "jarldom"
+an = "jarlsdōmet"
+pos = "noun"
+
+[[word]]
+en = "baron"
+an = "barōn"
+pos = "noun"
+
+[[word]]
+en = "barony"
+an = "barōnsdōmet"
+pos = "noun"
+
+[[word]]
+en = "baroness"
+an = "baronja"
+pos = "noun"
+
+[[word]]
+en = "knight"
+an = "rīttār"
+pos = "noun"
+note = "'Rider', like German Ritter."
+
+[[word]]
+en = "dame"
+an = "dame"
+pos = "noun"
+
+[[word]]
+en = "squire"
+an = "hilfsrīttār"
+pos = "noun"
+note = "hilfs + rīttār."
+
+# ── Military ─────────────────────────────────────────────────────────────
+[[word]]
+en = "army"
+an = "armē"
+pos = "noun"
+old = "hīr"
+note = "Adapted from French."
+
+[[word]]
+en = "corps"
+an = "corps"
+pos = "noun"
+
+[[word]]
+en = "brigade"
+an = "brigade"
+pos = "noun"
+
+[[word]]
+en = "legion"
+an = "lejion"
+pos = "noun"
+
+[[word]]
+en = "auxiliary legion"
+an = "hilfslejion"
+pos = "noun"
+
+[[word]]
+en = "battalion"
+an = "battaljion"
+pos = "noun"
+
+[[word]]
+en = "company"
+an = "companjie"
+pos = "noun"
+
+[[word]]
+en = "platoon"
+an = "escūade"
+pos = "noun"
+
+# ── Andouran provinces ───────────────────────────────────────────────────
+[[word]]
+en = "andour"
+an = "Andur"
+pos = "name"
+
+[[word]]
+en = "aldiron"
+an = "Aldarōn"
+pos = "name"
+old = "Aldarun"
+
+[[word]]
+en = "utraria"
+an = "Utrarīa"
+pos = "name"
+
+[[word]]
+en = "gronsfeld"
+an = "Grōnsfeld"
+pos = "name"
+
+[[word]]
+en = "fjordlands"
+an = "Ferdulond"
+pos = "name"
+old = "Ferþland"
+
+[[word]]
+en = "vaspiria"
+an = "Wasparī"
+pos = "name"
+old = "Wasberja"
+
+[[word]]
+en = "varland"
+an = "Weralond"
+pos = "name"
+old = "Fērāland"
+
+[[word]]
+en = "galia"
+an = "Galidī"
+pos = "name"
+old = "Gallidi"
+
+[[word]]
+en = "solsmark"
+an = "Sōlmark"
+pos = "name"
+
+[[word]]
+en = "hjaltland"
+an = "Haltlond"
+pos = "name"
+
+[[word]]
+en = "kaito"
+an = "Kaitō"
+pos = "name"
+
+[[word]]
+en = "vysaria"
+an = "Wīsarjō"
+pos = "name"
+
+# ══ Proposed (not canon) ═════════════════════════════════════════════════
+# From the earlier HTML translator. Shown flagged until promoted.
+
+[[word]]
+en = "water"
+an = "wāter"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "fire"
+an = "fūr"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "earth"
+an = "erda"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "sky"
+an = "himel"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "wind"
+an = "wind"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "rain"
+an = "regn"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "merchant"
+an = "kōpman"
+pos = "noun"
+source = "proposed"
+note = "Hanseatic trade word."
+
+[[word]]
+en = "trade"
+an = "kōpskap"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "market"
+an = "markēt"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "money"
+an = "gelt"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "gold"
+an = "gōld"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "silver"
+an = "silvar"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "soldier"
+an = "soldāt"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "ensign"
+an = "fanrik"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "flag"
+an = "flagg"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "banner"
+an = "banēr"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "captain"
+an = "kaptein"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "general"
+an = "general"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "officer"
+an = "offisēr"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "infantry"
+an = "infanterī"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "cavalry"
+an = "kavallerī"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "navy"
+an = "flōt"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "fleet"
+an = "flōt"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "battle"
+an = "slag"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "war"
+an = "krīg"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "sword"
+an = "swērd"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "shield"
+an = "skild"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "horse"
+an = "hōrs"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "bread"
+an = "brōt"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "food"
+an = "fōd"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "man"
+an = "man"
+pos = "noun"
+plural = "men"
+source = "proposed"
+
+[[word]]
+en = "woman"
+an = "wīf"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "child"
+an = "kind"
+pos = "noun"
+gender = "neuter"
+plural = "kinder"
+source = "proposed"
+
+[[word]]
+en = "people"
+an = "folk"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "world"
+an = "werold"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "town"
+an = "stad"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "city"
+an = "stad"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "village"
+an = "dorp"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "road"
+an = "weg"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "mountain"
+an = "berg"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "forest"
+an = "walt"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "tree"
+an = "bōm"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "book"
+an = "bōk"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+
+[[word]]
+en = "morning"
+an = "mōrgen"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "evening"
+an = "āvend"
+pos = "noun"
+source = "proposed"
+
+[[word]]
+en = "time"
+an = "tīd"
+pos = "noun"
+source = "proposed"
+note = "As in altīd (always)."
+
+[[word]]
+en = "today"
+an = "hūt"
+pos = "adv"
+source = "proposed"
+
+[[word]]
+en = "tomorrow"
+an = "mōrgen"
+pos = "adv"
+source = "proposed"
+
+[[word]]
+en = "yesterday"
+an = "gister"
+pos = "adv"
+source = "proposed"
+
+[[word]]
+en = "black"
+an = "swart"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "red"
+an = "rōt"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "green"
+an = "grōn"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "blue"
+an = "blā"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "brave"
+an = "dapper"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "rich"
+an = "rīk"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "poor"
+an = "arm"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "happy"
+an = "frō"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "dark"
+an = "dunkel"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "high"
+an = "hōg"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "long"
+an = "lang"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "short"
+an = "kort"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "fast"
+an = "snēl"
+pos = "adj"
+source = "proposed"
+note = "Same word as the doc's snēl (quickly)."
+
+[[word]]
+en = "quick"
+an = "snēl"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "slow"
+an = "lāngsam"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "beautiful"
+an = "schōn"
+pos = "adj"
+source = "proposed"
+
+[[word]]
+en = "eat"
+an = "ētē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "drink"
+an = "drinkē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "sleep"
+an = "slāpē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "run"
+an = "rennē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "fight"
+an = "fechtē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "speak"
+an = "sprākē"
+pos = "verb"
+source = "proposed"
+note = "As in Andurnsprāk."
+
+[[word]]
+en = "write"
+an = "skrīvē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "read"
+an = "lēsē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "build"
+an = "būē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "buy"
+an = "kōpē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "sell"
+an = "sēlē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "rule"
+an = "rīkē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "serve"
+an = "dienē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "live"
+an = "livē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "love"
+an = "lōvē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "think"
+an = "denkē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "find"
+an = "vindē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "lead"
+an = "līdē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "follow"
+an = "folgē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "open"
+an = "ōpenē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "close"
+an = "slūtē"
+pos = "verb"
+source = "proposed"
+
+[[word]]
+en = "can"
+an = "kan"
+pos = "verb"
+third = "kan"
+source = "proposed"
+note = "Modal. Proto-Germanic kann."
+
+[[word]]
+en = "must"
+an = "mōt"
+pos = "verb"
+third = "mōt"
+source = "proposed"
+note = "Modal. Proto-Germanic mōt."
+
+[[word]]
+en = "shall"
+an = "skal"
+pos = "verb"
+third = "skal"
+source = "proposed"
+note = "Modal. Proto-Germanic skal."

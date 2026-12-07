@@ -1,0 +1,351 @@
+# German loans for Napoleonic-era and technical words.
+#
+# The doc says: "Unless provided otherwise, assume that Napoleonic or otherwise
+# modern terms are German translated." Each entry gives the German word; the
+# translator adapts the spelling to Andouran (ß → ss, ä → e, ie → ī, z → ts …)
+# and flags the result as a LOAN.
+#
+#   en      English headword
+#   de      German source word
+#   pos     noun | verb | adj
+#   an      optional: use this exact Andouran form instead of the automatic adaptation
+
+# ── Weapons & equipment ──────────────────────────────────────────────────
+[[loan]]
+en = "musket"
+de = "Muskete"
+pos = "noun"
+
+[[loan]]
+en = "rifle"
+de = "Büchse"
+pos = "noun"
+
+[[loan]]
+en = "cannon"
+de = "Kanone"
+pos = "noun"
+
+[[loan]]
+en = "gun"
+de = "Gewehr"
+pos = "noun"
+
+[[loan]]
+en = "bayonet"
+de = "Bajonett"
+pos = "noun"
+
+[[loan]]
+en = "sabre"
+de = "Säbel"
+pos = "noun"
+
+[[loan]]
+en = "saber"
+de = "Säbel"
+pos = "noun"
+
+[[loan]]
+en = "powder"
+de = "Pulver"
+pos = "noun"
+
+[[loan]]
+en = "gunpowder"
+de = "Schießpulver"
+pos = "noun"
+
+[[loan]]
+en = "ammunition"
+de = "Munition"
+pos = "noun"
+
+[[loan]]
+en = "bullet"
+de = "Kugel"
+pos = "noun"
+
+[[loan]]
+en = "uniform"
+de = "Uniform"
+pos = "noun"
+
+[[loan]]
+en = "drum"
+de = "Trommel"
+pos = "noun"
+
+# ── Units & ranks ────────────────────────────────────────────────────────
+[[loan]]
+en = "regiment"
+de = "Regiment"
+pos = "noun"
+
+[[loan]]
+en = "division"
+de = "Division"
+pos = "noun"
+
+[[loan]]
+en = "artillery"
+de = "Artillerie"
+pos = "noun"
+
+[[loan]]
+en = "grenadier"
+de = "Grenadier"
+pos = "noun"
+
+[[loan]]
+en = "hussar"
+de = "Husar"
+pos = "noun"
+
+[[loan]]
+en = "dragoon"
+de = "Dragoner"
+pos = "noun"
+
+[[loan]]
+en = "lieutenant"
+de = "Leutnant"
+pos = "noun"
+
+[[loan]]
+en = "major"
+de = "Major"
+pos = "noun"
+
+[[loan]]
+en = "colonel"
+de = "Oberst"
+pos = "noun"
+
+[[loan]]
+en = "sergeant"
+de = "Feldwebel"
+pos = "noun"
+
+[[loan]]
+en = "corporal"
+de = "Korporal"
+pos = "noun"
+
+[[loan]]
+en = "marshal"
+de = "Marschall"
+pos = "noun"
+
+[[loan]]
+en = "admiral"
+de = "Admiral"
+pos = "noun"
+
+[[loan]]
+en = "sailor"
+de = "Matrose"
+pos = "noun"
+
+[[loan]]
+en = "marine"
+de = "Marinesoldat"
+pos = "noun"
+
+[[loan]]
+en = "officer"
+de = "Offizier"
+pos = "noun"
+
+# ── Navy ─────────────────────────────────────────────────────────────────
+[[loan]]
+en = "frigate"
+de = "Fregatte"
+pos = "noun"
+
+[[loan]]
+en = "anchor"
+de = "Anker"
+pos = "noun"
+
+[[loan]]
+en = "harbour"
+de = "Hafen"
+pos = "noun"
+
+[[loan]]
+en = "harbor"
+de = "Hafen"
+pos = "noun"
+
+[[loan]]
+en = "port"
+de = "Hafen"
+pos = "noun"
+
+[[loan]]
+en = "deck"
+de = "Deck"
+pos = "noun"
+
+[[loan]]
+en = "mast"
+de = "Mast"
+pos = "noun"
+
+[[loan]]
+en = "island"
+de = "Insel"
+pos = "noun"
+
+[[loan]]
+en = "coast"
+de = "Küste"
+pos = "noun"
+
+[[loan]]
+en = "storm"
+de = "Sturm"
+pos = "noun"
+
+# ── State & war ──────────────────────────────────────────────────────────
+[[loan]]
+en = "fortress"
+de = "Festung"
+pos = "noun"
+
+[[loan]]
+en = "camp"
+de = "Lager"
+pos = "noun"
+
+[[loan]]
+en = "victory"
+de = "Sieg"
+pos = "noun"
+
+[[loan]]
+en = "defeat"
+de = "Niederlage"
+pos = "noun"
+
+[[loan]]
+en = "attack"
+de = "Angriff"
+pos = "noun"
+
+[[loan]]
+en = "march"
+de = "marschieren"
+pos = "verb"
+
+[[loan]]
+en = "attack"
+de = "angreifen"
+pos = "verb"
+
+[[loan]]
+en = "defend"
+de = "verteidigen"
+pos = "verb"
+
+[[loan]]
+en = "order"
+de = "Befehl"
+pos = "noun"
+
+[[loan]]
+en = "command"
+de = "Befehl"
+pos = "noun"
+
+[[loan]]
+en = "government"
+de = "Regierung"
+pos = "noun"
+
+[[loan]]
+en = "parliament"
+de = "Parlament"
+pos = "noun"
+
+[[loan]]
+en = "republic"
+de = "Republik"
+pos = "noun"
+
+[[loan]]
+en = "revolution"
+de = "Revolution"
+pos = "noun"
+
+[[loan]]
+en = "letter"
+de = "Brief"
+pos = "noun"
+
+[[loan]]
+en = "newspaper"
+de = "Zeitung"
+pos = "noun"
+
+[[loan]]
+en = "map"
+de = "Karte"
+pos = "noun"
+
+[[loan]]
+en = "church"
+de = "Kirche"
+pos = "noun"
+
+[[loan]]
+en = "castle"
+de = "Schloss"
+pos = "noun"
+
+[[loan]]
+en = "palace"
+de = "Palast"
+pos = "noun"
+
+[[loan]]
+en = "street"
+de = "Straße"
+pos = "noun"
+
+[[loan]]
+en = "bridge"
+de = "Brücke"
+pos = "noun"
+
+[[loan]]
+en = "coffee"
+de = "Kaffee"
+pos = "noun"
+
+[[loan]]
+en = "tobacco"
+de = "Tabak"
+pos = "noun"
+
+[[loan]]
+en = "beer"
+de = "Bier"
+pos = "noun"
+
+[[loan]]
+en = "wine"
+de = "Wein"
+pos = "noun"
+
+# ── Feelings ─────────────────────────────────────────────────────────────
+[[loan]]
+en = "fear"
+de = "fürchten"
+pos = "verb"
+
+[[loan]]
+en = "fear"
+de = "Furcht"
+pos = "noun"

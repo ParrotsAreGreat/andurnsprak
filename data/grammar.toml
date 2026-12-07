@@ -1,0 +1,108 @@
+# Andurnsprāk grammar settings: Modern Andouran
+#
+# The translator reads these at startup. Change a value here and the output changes,
+# no Rust needed.
+#
+# [rulings] lists every rule that is NOT settled by the doc yet. While a ruling's
+# status is "provisional", any word produced by that rule is flagged in the output
+# with the ruling's text. When the head of development decides, update the rule and
+# set status = "canon"; the flag disappears.
+
+[verb]
+third_singular_suffix = "t"   # doc: "only third singular has -t" (hi sēt)
+plural_suffix = "en"          # doc: "plural marked with -en" (wī sēen)
+second_singular_suffix = ""   # doc table: "Dū sē". See ruling second-singular.
+past_prefix = "ge"            # doc: "simply put ge at the beginning of the verb"
+participle_prefix = "ge"      # doc example: "Ik havē gesēn"
+negation = "nē"               # doc: "put nē before the verb"
+infinitive_marker = "to"      # prayer: "Giv uns kraft to arbayden"
+
+[noun]
+plural_suffix = "en"          # doc: "dag becomes dagen"
+genitive_suffix = "s"         # doc: "Genitive is usually formed with -s" (lichtes, nachts)
+
+[article]
+definite = "de"               # doc: "de stēn"
+definite_neuter = "det"       # doc: "Only de (common gender) and det (neuter)". See ruling neuter-article.
+indefinite = "en"             # doc: "en grōt hūs"
+definite_variants = ["der"]   # older forms only recognised when reading (prayer: "fon der nachts kold")
+
+# "to be" is irregular. The doc attests "is" and "bist"; the rest is provisional.
+[be]
+first_singular = "bē"
+second_singular = "bist"
+third_singular = "is"
+plural = "bēn"
+infinitive = "bē"
+past = "gebē"
+participle = "gebē"
+
+# Subject pronouns (doc, Modern Andouran table).
+# Modern Andouran has one "common" case for subject and object, so object forms
+# are the same word unless the doc says otherwise (us → uns).
+[pronouns]
+i       = { an = "ik",  person = 1, plural = false }
+you     = { an = "dū",  person = 2, plural = false, rule = "you-number" }
+ye      = { an = "jī",  person = 2, plural = true }
+he      = { an = "hi",  person = 3, plural = false }
+she     = { an = "sī",  person = 3, plural = false }
+it      = { an = "det", person = 3, plural = false }
+we      = { an = "wī",  person = 1, plural = true }
+they    = { an = "hī",  person = 3, plural = true }
+me      = { an = "ik",  person = 1, plural = false, rule = "object-pronouns" }
+him     = { an = "hi",  person = 3, plural = false, rule = "object-pronouns" }
+her     = { an = "sī",  person = 3, plural = false, rule = "object-pronouns" }
+us      = { an = "uns", person = 1, plural = true }
+them    = { an = "hī",  person = 3, plural = true,  rule = "object-pronouns" }
+
+# Possessives. mīn is from the doc, dīn from the prayer ("din glōrī").
+[possessives]
+my    = { an = "mīn" }
+mine  = { an = "mīn" }
+your  = { an = "dīn" }
+yours = { an = "dīn" }
+his   = { an = "sīn", rule = "possessives" }
+her   = { an = "hir", rule = "possessives" }
+its   = { an = "sīn", rule = "possessives" }
+our   = { an = "uns", rule = "possessives" }
+their = { an = "hīr", rule = "possessives" }
+
+[rulings.second-singular]
+status = "provisional"
+text = "Dū + verb: the doc's table says 'Dū sē' (no ending), but its examples use -st ('Wat makst dū?', 'Dū bist'). Using no ending for now."
+
+[rulings.be-paradigm]
+status = "provisional"
+text = "'To be' only has 'is' and 'bist' in the doc. 'ik bē' and plural 'bēn' are provisional."
+
+[rulings.be-past]
+status = "provisional"
+text = "Past of 'to be' isn't in the doc. Using the general ge- rule: gebē."
+
+[rulings.neuter-article]
+status = "provisional"
+text = "The doc says de (common) / det (neuter), but also de / de / dat. Using det for 'the' before neuter nouns."
+
+[rulings.object-pronouns]
+status = "provisional"
+text = "The doc only gives an object form for 'us' (uns). Others reuse the subject form (one common case)."
+
+[rulings.you-number]
+status = "provisional"
+text = "English 'you' can be singular (dū) or plural (jī). Assuming singular."
+
+[rulings.possessives]
+status = "provisional"
+text = "Only mīn (my) and dīn (your) are in the doc. This possessive is a proposal."
+
+[rulings.future]
+status = "provisional"
+text = "The doc has no future tense. 'will' is translated with wiljē (want) + verb, like English 'will' once meant."
+
+[rulings.passive]
+status = "provisional"
+text = "The doc has no passive. Using bē + participle."
+
+[rulings.word-order-subclause]
+status = "provisional"
+text = "The doc only describes main-clause V2. Subordinate clauses keep English word order."
