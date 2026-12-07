@@ -1879,7 +1879,8 @@ source = "proposed"
 en = "navy"
 an = "flōt"
 pos = "noun"
-source = "proposed"
+source = "promoted"
+date = "2026-12-07"
 
 [[word]]
 en = "battle"
@@ -2338,5 +2339,12 @@ date = "2026-12-07"
 en = "high"
 an = "hōch"
 pos = "adj"
+source = "promoted"
+date = "2026-12-07"
+
+[[word]]
+en = "parrot"
+an = "papegōje"
+pos = "noun"
 source = "promoted"
 date = "2026-12-07"
