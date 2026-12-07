@@ -239,6 +239,40 @@ pub(crate) fn build_index(a: &Andur) -> HashMap<String, Vec<Hit>> {
             }
         }
     }
+    // Feminine titles: eirlja → "female earl", jarljan → "female jarls".
+    for w in a.words() {
+        if let Some(f) = &w.feminine {
+            let kind = if w.is_canon() {
+                Kind::Canon
+            } else {
+                Kind::Proposed
+            };
+            let fw = Word {
+                an: f.clone(),
+                plural: None,
+                ..w.clone()
+            };
+            for (form, tag, readable) in [
+                (f.clone(), "feminine", format!("female {}", w.en)),
+                (
+                    a.noun_plural(&fw),
+                    "feminine plural",
+                    format!("female {}", a.english.plural_of(&w.en)),
+                ),
+            ] {
+                let v = idx.entry(key(&form)).or_default();
+                if v.is_empty() {
+                    v.push(Hit {
+                        lemma: w.en.clone(),
+                        tag,
+                        readable,
+                        kind,
+                        pos: w.pos.clone(),
+                    });
+                }
+            }
+        }
+    }
     // Prefer canon readings when a form has several.
     for v in idx.values_mut() {
         v.sort_by_key(|h| match h.kind {

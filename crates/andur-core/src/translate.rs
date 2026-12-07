@@ -9,6 +9,7 @@
 //!    ge- past) and apply V2 word order
 //! 5. turn every word into its Andouran form, flagging anything not canon
 
+use crate::data::Word;
 use crate::english::Feat;
 use crate::text::{capitalize, fold};
 use crate::{Andur, Kind, Person, Resolved, VerbForm};
@@ -145,6 +146,8 @@ struct Tok {
     genitive: bool,
     readings: Vec<Reading>,
     pick: usize,
+    /// Gender asked for by the sentence: Some(true) feminine, Some(false) masculine.
+    fem: Option<bool>,
 }
 
 impl Tok {
@@ -403,6 +406,7 @@ impl Andur {
                     genitive: false,
                     readings: vec![Reading::new(&r.text, P::Punct)],
                     pick: 0,
+                    fem: None,
                 });
                 i += 1;
                 continue;
@@ -455,6 +459,7 @@ impl Andur {
                         genitive: raws[i + n - 1].genitive,
                         readings: vec![Reading::new(&lemma, p_of(pos)).feat(feat)],
                         pick: 0,
+                        fem: None,
                     });
                     i += n;
                     continue 'outer;
@@ -467,6 +472,7 @@ impl Andur {
                 lower,
                 genitive: r.genitive,
                 pick: 0,
+                fem: None,
             });
             i += 1;
         }
@@ -564,6 +570,66 @@ fn disambiguate(toks: &mut [Tok]) {
         if matches!(toks[i].p(), P::Verb | P::Be | P::Have | P::Do | P::Modal) {
             verb_seen = true;
         }
+    }
+}
+
+impl Andur {
+    fn has_feminine(&self, t: &Tok) -> bool {
+        t.p() == P::Noun
+            && self
+                .resolve(&t.r().lemma, Some("noun"))
+                .is_some_and(|r| r.word.feminine.is_some())
+    }
+
+    /// Titles with a feminine form (eirl → eirlja): "female/lady earl" and
+    /// "she is an earl" ask for it, "male earl" and "he is an earl" for the plain form.
+    /// The words "female", "lady" and "male" themselves are dropped.
+    fn mark_gender(&self, toks: &mut Vec<Tok>) {
+        let mut drop = vec![false; toks.len()];
+        for i in 0..toks.len() {
+            let fem = match toks[i].lower.as_str() {
+                "female" | "lady" => true,
+                "male" => false,
+                _ => continue,
+            };
+            let mut j = i + 1;
+            while j < toks.len() && toks[j].p() == P::Adj {
+                j += 1;
+            }
+            if j < toks.len() && self.has_feminine(&toks[j]) {
+                toks[j].fem = Some(fem);
+                drop[i] = true;
+            }
+        }
+        // she/he + to be + (article) (adjectives) title
+        for i in 0..toks.len() {
+            let fem = match (toks[i].p(), toks[i].lower.as_str()) {
+                (P::Pron, "she") => true,
+                (P::Pron, "he") => false,
+                _ => continue,
+            };
+            let mut j = i + 1;
+            if j < toks.len() && toks[j].p() == P::Neg {
+                j += 1;
+            }
+            if j >= toks.len() || toks[j].p() != P::Be {
+                continue;
+            }
+            j += 1;
+            while j < toks.len()
+                && matches!(toks[j].p(), P::Neg | P::Det | P::Poss | P::Adj | P::Adv)
+            {
+                j += 1;
+            }
+            if j < toks.len() && self.has_feminine(&toks[j]) && toks[j].fem.is_none() {
+                toks[j].fem = Some(fem);
+            }
+        }
+        let mut k = 0;
+        toks.retain(|_| {
+            k += 1;
+            !drop[k - 1]
+        });
     }
 }
 
@@ -1108,12 +1174,35 @@ impl Andur {
             P::Verb => verb(&r.lemma),
             P::Noun => match self.resolve(&r.lemma, Some("noun")) {
                 Some(res) => {
-                    let form = if r.feat.plural && res.word.pos == "noun" {
-                        self.noun_plural(&res.word)
-                    } else {
-                        res.word.an.clone()
+                    let w = &res.word;
+                    let form_of = |an: &str| {
+                        let w2 = Word {
+                            an: an.to_string(),
+                            plural: None,
+                            ..w.clone()
+                        };
+                        if r.feat.plural && w.pos == "noun" {
+                            if an == w.an {
+                                self.noun_plural(w)
+                            } else {
+                                self.noun_plural(&w2)
+                            }
+                        } else {
+                            an.to_string()
+                        }
                     };
-                    self.word_out(&res, form, None)
+                    let form = match (&w.feminine, tk.fem) {
+                        (Some(f), Some(true)) => form_of(f),
+                        (Some(f), None) if w.show_both => {
+                            format!("{}/{}", form_of(&w.an), form_of(f))
+                        }
+                        _ => form_of(&w.an),
+                    };
+                    let mut o = self.word_out(&res, form, None);
+                    if w.feminine.is_some() && tk.fem.is_none() && w.show_both {
+                        o.notes.insert(0, "Masculine/feminine: English doesn't say which. Write 'female' or 'she is …' to choose.".into());
+                    }
+                    o
                 }
                 None => self.unknown(tk),
             },
@@ -1184,6 +1273,7 @@ pub(crate) fn translate(a: &Andur, text: &str, opts: &Options) -> Translation {
     for sent in sentences {
         let mut toks = a.analyse(sent);
         disambiguate(&mut toks);
+        a.mark_gender(&mut toks);
         let question = toks
             .iter()
             .rev()
@@ -1311,6 +1401,26 @@ mod tests {
             tr("In the morning the king goes."),
             "In de mōrgen gāt de kuning."
         );
+    }
+
+    #[test]
+    fn feminine_titles() {
+        assert_eq!(
+            tr("The earl sees the ship."),
+            "De eirl/eirlja sēt det schip."
+        );
+        assert_eq!(
+            tr("The female earl sees the ship."),
+            "De eirlja sēt det schip."
+        );
+        assert_eq!(tr("She is an earl."), "Sī is en eirlja.");
+        assert_eq!(tr("He is an earl."), "Hi is en eirl.");
+        assert_eq!(
+            tr("The lady jarl and the male jarl came."),
+            "De jarlja and de jarl gekom."
+        );
+        assert_eq!(tr("The king sees the ship."), "De kuning sēt det schip.");
+        assert_eq!(tr("She is the captain."), "Sī is de kapitān.");
     }
 
     #[test]

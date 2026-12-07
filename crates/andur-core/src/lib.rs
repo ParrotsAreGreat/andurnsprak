@@ -428,7 +428,8 @@ impl Andur {
         // wit + t → wit, not witt (but dien + en → dienen)
         if suffix.chars().count() == 1 && stem.ends_with(suffix) {
             stem.to_string()
-        } else if suffix.starts_with('e') && stem.ends_with('e') {
+        } else if suffix.starts_with('e') && (stem.ends_with('e') || stem.ends_with('a')) {
+            // sunne + en → sunnen, eirlja + en → eirljan
             format!("{stem}{}", &suffix[1..])
         } else {
             format!("{stem}{suffix}")

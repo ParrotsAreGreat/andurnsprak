@@ -66,6 +66,13 @@ pub struct Word {
     pub date: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub root: Option<String>,
+    /// Feminine form of a title (eirl → eirlja). Used after "female"/"lady" or in "she is …".
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub feminine: Option<String>,
+    /// English has no feminine for this title, so show both forms (eirl/eirlja)
+    /// when the sentence doesn't say which.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub show_both: bool,
 }
 
 impl Word {

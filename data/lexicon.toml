@@ -16,6 +16,10 @@
 #   plural_verb irregular plural verb form (default: stem + en)
 #   past        irregular past (default: ge + form)
 #   participle  irregular participle (default: ge + form)
+#   feminine    feminine form of a title (eirl → eirlja). Chosen by "female/lady earl"
+#               or "she is an earl"; "male earl" / "he is an earl" give the plain form.
+#   show_both   true if English has no feminine for it: shows "eirl/eirlja" when the
+#               sentence doesn't say which
 #   old         Old Andouran form, for reference
 #   note        free text, shown on hover
 
@@ -720,6 +724,7 @@ pos = "noun"
 en = "emperor"
 an = "keiser"
 pos = "noun"
+feminine = "kaseirja"
 
 [[word]]
 en = "empire"
@@ -737,6 +742,7 @@ variants = ["keiserja"]
 en = "king"
 an = "kuning"
 pos = "noun"
+feminine = "kuningja"
 old = "haubud"
 note = "Old haubud was very archaic, mostly used by chieftains."
 
@@ -754,6 +760,7 @@ pos = "noun"
 en = "crown prince"
 an = "krūnprinse"
 pos = "noun"
+feminine = "krunprinsja"
 
 [[word]]
 en = "crown princess"
@@ -765,6 +772,7 @@ variants = ["krūnprinsja"]
 en = "imperial prince"
 an = "keiseriksprinse"
 pos = "noun"
+feminine = "keiserikprinsja"
 
 [[word]]
 en = "imperial princess"
@@ -775,6 +783,7 @@ pos = "noun"
 en = "prince"
 an = "prinse"
 pos = "noun"
+feminine = "prinsja"
 
 [[word]]
 en = "principality"
@@ -790,6 +799,7 @@ pos = "noun"
 en = "duke"
 an = "hertug"
 pos = "noun"
+feminine = "hertugja"
 
 [[word]]
 en = "duchy"
@@ -805,6 +815,7 @@ pos = "noun"
 en = "margrave"
 an = "markgraf"
 pos = "noun"
+feminine = "markgrafja"
 
 [[word]]
 en = "margravine"
@@ -831,6 +842,7 @@ pos = "noun"
 en = "viceroy"
 an = "viseroy"
 pos = "noun"
+feminine = "viseroyja"
 
 [[word]]
 en = "vicereine"
@@ -841,6 +853,8 @@ pos = "noun"
 en = "earl"
 an = "eirl"
 pos = "noun"
+feminine = "eirlja"
+show_both = true
 
 [[word]]
 en = "earldom"
@@ -856,6 +870,8 @@ pos = "noun"
 en = "jarl"
 an = "jarl"
 pos = "noun"
+feminine = "jarlja"
+show_both = true
 
 [[word]]
 en = "jarldom"
@@ -866,6 +882,7 @@ pos = "noun"
 en = "baron"
 an = "barōn"
 pos = "noun"
+feminine = "baronja"
 
 [[word]]
 en = "barony"
@@ -881,6 +898,7 @@ pos = "noun"
 en = "knight"
 an = "rīttār"
 pos = "noun"
+feminine = "dame"
 note = "'Rider', like German Ritter."
 
 [[word]]

@@ -22,6 +22,7 @@ The Andurnsprāk reference doc is canon. The translator follows its grammar:
 - `nē` before the verb (*ik nē gān*)
 - English *do* and *-ing* forms disappear (*What are you doing?* → *Wat makē dū?*)
 - verb-second word order: *Today I see the stone* → *Hūt sē ik de stēn*
+- feminine titles: *the earl* → *eirl/eirlja* (English doesn't say which), *the female earl* or *she is an earl* → *eirlja*, *he is an earl* → *eirl*. Only titles with a `feminine` form in the lexicon do this; military ranks never change
 
 When a word isn't in the dictionary, it tries these in order and stops at the first that works:
 
@@ -62,6 +63,7 @@ Open right now:
 - **future**: "will" is translated with *wiljē* (want)
 - **passive**: *bē* + participle
 - **word-order-subclause**: subordinate clauses keep English order
+- **feminine plurals**: *eirlja* → *eirljan* (nouns ending in -a take -n; the doc has no -ja plurals)
 
 Not a ruling, but worth knowing: the doc's grammar section says adjectives never change, so the translator writes *en grōt schip*, while one doc example has *grōten schip*.
 
