@@ -82,7 +82,7 @@ andur --no-macrons "I see the stone."
 echo "I see the stone." | andur     # reads stdin too, handy for rofi
 ```
 
-When you run it inside the repo, it reads `data/` from disk, so edits show up immediately without rebuilding.
+`andur` reads the `data/` folder of the clone you installed it from, wherever you run it, so dictionary edits show up immediately without rebuilding. (If you move the clone, reinstall, or set `ANDUR_DATA` to its `data/` folder.)
 
 ## Suggesting and promoting words
 

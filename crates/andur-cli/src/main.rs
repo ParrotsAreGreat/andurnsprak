@@ -21,8 +21,9 @@ With no text, andur reads from stdin (handy for rofi or pipes).
 OPTIONS
   --no-macrons      write sten instead of stēn
   --plain           no colours
-  --data <dir>      use the data files in <dir> (default: ./data, searched upwards,
-                    else the copies built into the binary)
+  --data <dir>      use the data files in <dir>. Default: $ANDUR_DATA, then a data/
+                    folder here or above, then the repo andur was installed from,
+                    else the copies built into the binary
   --pos <pos>       promote: the word class (noun, verb, adj, …)
   --note <text>     promote: a note to store with the word
 ";
@@ -72,21 +73,34 @@ fn parse_args() -> Result<Args, String> {
     Ok(a)
 }
 
-/// Find `data/` next to the current directory or one of its parents.
+/// Find the data folder, in this order:
+/// 1. --data <dir>
+/// 2. $ANDUR_DATA
+/// 3. a data/ folder in the current directory or one of its parents
+/// 4. the repo `andur` was installed from (`cargo install --path` records it)
 fn find_data(explicit: &Option<PathBuf>) -> Option<PathBuf> {
     if let Some(d) = explicit {
         return Some(d.clone());
     }
-    let mut dir = std::env::current_dir().ok()?;
-    loop {
-        let cand = dir.join("data");
-        if cand.join("lexicon.toml").is_file() {
-            return Some(cand);
-        }
-        if !dir.pop() {
-            return None;
+    let has_lexicon = |d: &Path| d.join("lexicon.toml").is_file();
+    if let Some(d) = std::env::var_os("ANDUR_DATA").map(PathBuf::from) {
+        if has_lexicon(&d) {
+            return Some(d);
         }
     }
+    if let Ok(mut dir) = std::env::current_dir() {
+        loop {
+            let cand = dir.join("data");
+            if has_lexicon(&cand) {
+                return Some(cand);
+            }
+            if !dir.pop() {
+                break;
+            }
+        }
+    }
+    let built_from = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data");
+    has_lexicon(&built_from).then(|| built_from.canonicalize().unwrap_or(built_from))
 }
 
 fn load(dir: &Path) -> Result<Sources, String> {
@@ -303,7 +317,7 @@ fn today() -> String {
 
 fn promote(andur: &Andur, args: &Args, data_dir: Option<PathBuf>) -> Result<ExitCode, String> {
     let dir = data_dir.ok_or(
-        "promote needs the data/ folder. Run it inside the andurnsprak repo, or pass --data <dir>.",
+        "promote can't find the andurnsprak repo. Run it inside the repo, set ANDUR_DATA=<repo>/data, or pass --data <dir>.",
     )?;
     let (en, form) = match args.rest.as_slice() {
         [en] => (en.to_lowercase(), None),
