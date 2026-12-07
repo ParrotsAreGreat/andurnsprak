@@ -110,7 +110,9 @@ cargo install wasm-bindgen-cli --version 0.2.100
 python3 -m http.server -d web 8000
 ```
 
-Then open http://localhost:8000. The theme is a placeholder; every colour is a variable at the top of `web/style.css`.
+Then open http://localhost:8000.
+
+The theme takes oxblood and gold from the church art and red, blue and gold from the flag. Every colour is a variable at the top of `web/style.css`. The fonts are bundled in `web/fonts/` (Grenze Gotisch, Playfair Display SC and EB Garamond, all under the SIL Open Font License), so the site loads nothing from outside. The ornaments in `web/img/` are the Andouran Discord's public artwork.
 
 **One-time GitHub setup:** repo **Settings → Pages → Source: GitHub Actions**. The site then lives at `https://parrotsaregreat.github.io/andurnsprak/`.
 
@@ -121,5 +123,5 @@ data/               the language (edit these)
 crates/andur-core   translation engine
 crates/andur-cli    the `andur` command
 crates/andur-web    WebAssembly bindings
-web/                the website
+web/                the website (fonts/ and img/ hold the theme's fonts and artwork)
 ```

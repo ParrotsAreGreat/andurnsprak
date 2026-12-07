@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andurnsprāk Translator</title>
 <meta name="description" content="Translate English into Andurnsprāk, the language of Andour, and read Andouran text back.">
+<link rel="icon" href="img/shield.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/GrenzeGotisch.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="ribbon" aria-hidden="true"></div>
 <div class="wrap">
   <header class="top">
-    <div class="brand">
-      <div class="sigil" aria-hidden="true">A</div>
-      <div>
-        <div class="name">Andurnsprāk</div>
-        <div class="sub">Translator · Modern Andouran</div>
-      </div>
-    </div>
+    <div class="sun" aria-hidden="true"></div>
+    <h1 class="name">Andurnsprāk</h1>
+    <div class="sub">Translator of the Andouran Tongue</div>
+    <img class="crest" src="img/griffin-bar.webp" alt="" width="1584" height="206">
     <nav class="tabs" role="tablist">
       <button role="tab" class="tab active" data-view="translate" aria-selected="true">Translate</button>
       <button role="tab" class="tab" data-view="wordbook" aria-selected="false">Wordbook</button>
@@ -88,6 +88,7 @@
 
     <!-- ── About ─────────────────────────────────────────────── -->
     <section id="view-about" class="view prose" hidden>
+      <img class="arms" src="img/arms.webp" alt="A black griffin under a crown, between staffs and Andouran flags" width="1400" height="565">
       <h2>About this translator</h2>
       <p>Andurnsprāk is the language of Andour, a Germanic language of the North Sea isles, shaped by Old English and Old Frisian roots and centuries of Hanseatic Low German trade. This translator writes <b>Modern Andouran</b> as it was spoken in the Napoleonic era.</p>
       <h3>How it translates</h3>
@@ -104,6 +105,11 @@
       <p class="muted">Source and data: <a href="https://github.com/ParrotsAreGreat/andurnsprak">github.com/ParrotsAreGreat/andurnsprak</a></p>
     </section>
   </main>
+
+  <footer class="foot">
+    <img src="img/sakura-wreath.webp" alt="" width="889" height="200">
+    <p>Made for the Andouran Empire · <a href="https://github.com/ParrotsAreGreat/andurnsprak">Source and wordbook on GitHub</a></p>
+  </footer>
 </div>
 
 <div id="pop" class="pop" hidden role="dialog" aria-modal="false">
