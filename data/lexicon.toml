@@ -312,6 +312,13 @@ an = "in"
 pos = "prep"
 
 [[word]]
+en = "of"
+an = "fon"
+pos = "prep"
+source = "promoted"
+note = "Attested in titles: Direktor fon Friherresgild, Kapitān fon de Marōdār. Some titles use de instead (Kapitān de Lejionār)."
+
+[[word]]
 en = "on"
 an = "fon"
 pos = "prep"
@@ -366,13 +373,6 @@ an = "fon"
 pos = "prep"
 old = "fram"
 note = "Same word as 'on' in the doc."
-
-[[word]]
-en = "of"
-an = "fon"
-pos = "prep"
-source = "proposed"
-note = "Doc: genitive is -s or 'von + noun'. Proposed spelling fon, as von isn't used anywhere else."
 
 # ── Conjunctions ─────────────────────────────────────────────────────────
 [[word]]
@@ -725,6 +725,7 @@ pos = "noun"
 en = "empire"
 an = "keisersdōmet"
 pos = "noun"
+variants = ["keiserdōmet"]
 
 [[word]]
 en = "empress"
@@ -1047,6 +1048,7 @@ an = "kommander de flōt"
 pos = "noun"
 source = "promoted"
 note = "Canon rank from the navy Discord roles."
+variants = ["kommander fon de flōt"]
 
 [[word]]
 en = "fleet secretary"
@@ -1353,6 +1355,7 @@ an = "visdirektor"
 pos = "noun"
 source = "promoted"
 note = "From Visdirektor fon Friherresgild."
+variants = ["visedirektor"]
 
 [[word]]
 en = "delegate"
@@ -1501,24 +1504,26 @@ note = "Canon, from the navy Discord roles."
 
 [[word]]
 en = "marauder"
-an = "marodar"
+an = "marōdār"
 pos = "noun"
 source = "promoted"
-note = "From III. Keisariks Marodar (the marine grenadiers)."
+variants = ["marodar"]
+note = "From III. Keisariks Marōdār (the marine grenadiers)."
 
 [[word]]
 en = "imperial marauders"
-an = "keisariks marodar"
+an = "keisariks marōdār"
 pos = "noun"
 source = "promoted"
-note = "III. Keisariks Marodar: the marine grenadier unit."
+variants = ["keisariks marodar"]
+note = "III. Keisariks Marōdār: the marine grenadier unit."
 
 [[word]]
 en = "ordained priest"
 an = "hēlig sūnhof"
 pos = "noun"
 source = "promoted"
-note = "Title of ordained priests of the church. English wording not settled."
+note = "Title of the ordained priests of the church."
 
 [[word]]
 en = "master seaman"
@@ -1547,6 +1552,193 @@ an = "friman"
 pos = "noun"
 source = "promoted"
 note = "Canon rank, from the navy Discord roles."
+
+[[word]]
+en = "admiralty"
+an = "admirali"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "imperial admiralty"
+an = "keisariks admirali"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "lord high admiral"
+an = "hōchherreadmiral"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "imperial adjutant"
+an = "keisariksadjutant"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "andouran"
+an = "andursk"
+pos = "adj"
+source = "promoted"
+note = "From Keiser fon Keiserdōmet Andursk. The doc's -sk suffix for peoples."
+
+[[word]]
+en = "andouran empire"
+an = "keiserdōmet andursk"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "emperor of the andouran empire"
+an = "keiser fon keiserdōmet andursk"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "staff"
+an = "stab"
+pos = "noun"
+source = "promoted"
+note = "A unit's command staff: AES Swanstone Stab (AES Swanstone Command)."
+
+[[word]]
+en = "high command"
+an = "hōchstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "fleet high command"
+an = "flōtshōchstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "marine high command"
+an = "mārīnshōchstab"
+pos = "noun"
+source = "promoted"
+variants = ["mārīnshochstab"]
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "free guilds high command"
+an = "friherresgildshōchstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "free guild high command"
+an = "friherresgildshōchstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "colonial marine high command"
+an = "kolōnial-mārīnshōchstab"
+pos = "noun"
+source = "promoted"
+variants = ["kolōnial-mārīnshochstab"]
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "legionnaire command"
+an = "lejionārstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "colonial legionnaire command"
+an = "kolōnial-lejionārstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "pioneer command"
+an = "pionīrstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "colonial pioneer command"
+an = "kolōnial-pionīrstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "marauder command"
+an = "marōdārstab"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "colonial"
+an = "kolōnial"
+pos = "adj"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "pioneer"
+an = "pionīr"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "imperial marine corps"
+an = "keisariks mārīnkorps"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "colonial marine corps"
+an = "kolōnial-mārīnkorps"
+pos = "noun"
+source = "promoted"
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "commandant"
+an = "commandant"
+pos = "noun"
+source = "promoted"
+variants = ["kommandant"]
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "vice commandant"
+an = "visecommandant"
+pos = "noun"
+source = "promoted"
+variants = ["viscommandant"]
+note = "Canon, from the navy Discord."
+
+[[word]]
+en = "vice commander"
+an = "visekommander"
+pos = "noun"
+source = "promoted"
+variants = ["viskommander"]
+note = "Canon, from the navy Discord."
 
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
@@ -1894,9 +2086,10 @@ source = "proposed"
 
 [[word]]
 en = "high"
-an = "hōg"
+an = "hōch"
 pos = "adj"
-source = "proposed"
+source = "promoted"
+note = "From the High Command titles (Flōtshōchstab, Hōchherreadmiral)."
 
 [[word]]
 en = "long"

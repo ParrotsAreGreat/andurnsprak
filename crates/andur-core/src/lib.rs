@@ -425,8 +425,8 @@ impl Andur {
     }
 
     fn attach(stem: &str, suffix: &str) -> String {
-        // wit + t → wit, not witt
-        if !suffix.is_empty() && stem.ends_with(suffix) {
+        // wit + t → wit, not witt (but dien + en → dienen)
+        if suffix.chars().count() == 1 && stem.ends_with(suffix) {
             stem.to_string()
         } else if suffix.starts_with('e') && stem.ends_with('e') {
             format!("{stem}{}", &suffix[1..])
