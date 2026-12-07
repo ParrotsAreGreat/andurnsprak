@@ -359,6 +359,18 @@ pub(crate) fn gloss(a: &Andur, text: &str) -> Gloss {
                 }
                 let h = &hits[0];
                 after_conj = h.pos == "conj";
+                // "det schip": det before a noun or adjective is the article, not "it"
+                if matches!(h.pos.as_str(), "noun" | "adj") {
+                    if let Some(last) = words.last_mut().filter(|w| !w.punct && w.en == "it") {
+                        let it = std::mem::take(&mut last.en);
+                        last.alternatives.retain(|a| !a.starts_with("the"));
+                        last.alternatives.insert(0, it);
+                        last.en = "the".into();
+                        last.tag = "neuter".into();
+                        last.readable = "the".into();
+                        prev = "det".into();
+                    }
+                }
                 // "land and sē": a conjunction keeps the class of the word before it
                 if h.pos != "conj" {
                     prev = match (h.pos.as_str(), h.lemma.as_str()) {
