@@ -583,6 +583,7 @@ note = "Doc example: 'Mīn nam is …'"
 [[word]]
 en = "sunman"
 an = "Sunman"
+variants = ["Sūnmann", "Sunmann"]
 pos = "name"
 note = "'Sun-man'. O Sunman, lichtes herre."
 
@@ -761,6 +762,7 @@ pos = "noun"
 [[word]]
 en = "crown prince"
 an = "krūnprinse"
+variants = ["krunprinse"]
 pos = "noun"
 feminine = "krunprinsja"
 
@@ -773,6 +775,7 @@ variants = ["krūnprinsja"]
 [[word]]
 en = "imperial prince"
 an = "keiseriksprinse"
+variants = ["keisariksprinse"]
 pos = "noun"
 feminine = "keiserikprinsja"
 
@@ -899,6 +902,7 @@ pos = "noun"
 [[word]]
 en = "knight"
 an = "rīttār"
+variants = ["rittar", "rīttar"]
 pos = "noun"
 feminine = "dame"
 note = "'Rider', like German Ritter."
@@ -945,6 +949,7 @@ pos = "noun"
 [[word]]
 en = "battalion"
 an = "battaljion"
+variants = ["bataljion"]
 pos = "noun"
 
 [[word]]
@@ -1159,6 +1164,7 @@ note = "Canon rank from the navy Discord roles."
 [[word]]
 en = "sub-lieutenant"
 an = "underlūtenant"
+variants = ["unterlūtenant"]
 pos = "noun"
 source = "promoted"
 note = "Canon rank from the navy Discord roles."
@@ -1166,6 +1172,7 @@ note = "Canon rank from the navy Discord roles."
 [[word]]
 en = "sublieutenant"
 an = "underlūtenant"
+variants = ["unterlūtenant"]
 pos = "noun"
 source = "promoted"
 note = "Canon rank from the navy Discord roles."
@@ -1266,6 +1273,7 @@ note = "Canon rank from the navy Discord roles."
 [[word]]
 en = "legionary"
 an = "lejionār"
+variants = ["lejionhār"]
 pos = "noun"
 source = "promoted"
 note = "Canon rank from the navy Discord roles."
@@ -1273,6 +1281,7 @@ note = "Canon rank from the navy Discord roles."
 [[word]]
 en = "legionnaire"
 an = "lejionār"
+variants = ["lejionhār"]
 pos = "noun"
 source = "promoted"
 note = "Canon rank from the navy Discord roles."
@@ -1358,6 +1367,7 @@ note = "Canon rank from the navy Discord roles."
 [[word]]
 en = "imperial architect"
 an = "keisariksarkitekt"
+variants = ["keiseriks arkitekt"]
 pos = "noun"
 source = "promoted"
 note = "Canon rank from the navy Discord roles."
@@ -1466,6 +1476,7 @@ note = "Canon, from the navy Discord roles."
 [[word]]
 en = "staff sergeant"
 an = "stabsserjant"
+variants = ["stabserjant"]
 pos = "noun"
 source = "promoted"
 note = "Canon, from the navy Discord roles."
@@ -1760,6 +1771,337 @@ source = "promoted"
 variants = ["viskommander"]
 note = "Canon, from the navy Discord."
 
+# ── Army ranks and units (army Discord roles)
+
+[[word]]
+en = "high marshal"
+an = "hōchmarshal"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "marshal"
+an = "marshal"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Hōchmarshal. Canon, from the army Discord roles."
+
+[[word]]
+en = "high general"
+an = "hōchgenerāl"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "major general"
+an = "majorgenerāl"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "adjutant general"
+an = "adjutantgenerāl"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "brigadier general"
+an = "brigadērgenerāl"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "brigadier"
+an = "brigadēr"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Brigadērgenerāl. Canon, from the army Discord roles."
+
+[[word]]
+en = "chief of staff"
+an = "stabschef"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "chief"
+an = "chef"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Stabschef. Canon, from the army Discord roles."
+
+[[word]]
+en = "imperial nobility"
+an = "keisariksadel"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "nobility"
+an = "adel"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Keisariksadel. Canon, from the army Discord roles."
+
+[[word]]
+en = "army corps"
+an = "armēcorps"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "army corps commander"
+an = "armēcorps kommandōr"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "command"
+an = "kommand"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "A unit's command, as in Galidi Kommand and Armēcorps Kommand. The navy uses stab (hōchstab). Canon, from the army Discord roles."
+
+[[word]]
+en = "army corps command"
+an = "armēcorps kommand"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "legion commandant"
+an = "lejions commandant"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "fusilier"
+an = "fusiljar"
+pos = "noun"
+variants = ["fusilēr"]
+source = "promoted"
+date = "2026-12-08"
+note = "The rank is Fusiljar; the unit name Aurivis Fusilērs spells it fusilēr. Canon, from the army Discord roles."
+
+[[word]]
+en = "musketeer"
+an = "mosketār"
+pos = "noun"
+variants = ["mosketar"]
+plural = "mosketāren"
+source = "promoted"
+date = "2026-12-08"
+note = "Rank Mosketar; plural Mosketāren in III. Lakhamar Mosketāren. Canon, from the army Discord roles."
+
+[[word]]
+en = "conscript"
+an = "konscrit"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "veteran"
+an = "veteren"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "grenadier"
+an = "grenadēr"
+pos = "noun"
+variants = ["grenader", "grenādar"]
+plural = "grenādaren"
+source = "promoted"
+date = "2026-12-08"
+note = "Spelled grenadēr (Leifs Ēgen Grenadērs), grenader (Grenadercorps) and grenādar (Markgrafjal Grenādaren). Canon, from the army Discord roles."
+
+[[word]]
+en = "grenadier corps"
+an = "grenadercorps"
+pos = "noun"
+variants = ["grenadērcorps"]
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "own"
+an = "ēgen"
+pos = "adj"
+source = "promoted"
+date = "2026-12-08"
+note = "From Leifs Ēgen Grenadērs (Leif's Own). Also fits the doc: PGmc *aiganaz, ai becomes ē. Canon, from the army Discord roles."
+
+[[word]]
+en = "sharpshooter"
+an = "skarpskōtar"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Raiga Skarpskōtars. Canon, from the army Discord roles."
+
+[[word]]
+en = "section"
+an = "sektion"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Galidi Sektion I–IV. Canon, from the army Discord roles."
+
+[[word]]
+en = "garrison"
+an = "garnisōn"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From III. Karlsborg Garnisōn. Canon, from the army Discord roles."
+
+[[word]]
+en = "coast guard"
+an = "kystvakt"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From II. Konungsfall Kystvakt. Norse-looking spelling. Canon, from the army Discord roles."
+
+[[word]]
+en = "regular"
+an = "regūlār"
+pos = "noun"
+plural = "regūlāren"
+source = "promoted"
+date = "2026-12-08"
+note = "A regular soldier. Plural regūlāren, from 1. Fugol īland regūlāren. Canon, from the army Discord roles."
+
+[[word]]
+en = "island"
+an = "īland"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Fugol īland and Fēri Īland. Canon, from the army Discord roles."
+
+[[word]]
+en = "minuteman"
+an = "minūtenman"
+pos = "noun"
+variants = ["mīnūtman"]
+plural = "minūtenmannen"
+source = "promoted"
+date = "2026-12-08"
+note = "From Fēri Īland Minūtenmannen; also written mīnūtman (Anders Mīnūtmen). Canon, from the army Discord roles."
+
+[[word]]
+en = "ranger"
+an = "rengar"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From 53. Grōnfeld Rengars. Canon, from the army Discord roles."
+
+[[word]]
+en = "order"
+an = "orden"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "An order of knighthood, as in Keisariksorden. Canon, from the army Discord roles."
+
+[[word]]
+en = "imperial order"
+an = "keisariksorden"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "grand cross"
+an = "grotakross"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Highest grade of an order. Canon, from the army Discord roles."
+
+[[word]]
+en = "order of the andouran empire"
+an = "andurskeisariks orden"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "order of architecture"
+an = "arkitekturorden"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "architecture"
+an = "arkitektur"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Arkitekturorden. Canon, from the army Discord roles."
+
+[[word]]
+en = "citadel"
+an = "sitadel"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "From Sitadelorden. Canon, from the army Discord roles."
+
+[[word]]
+en = "citadel order"
+an = "sitadelorden"
+pos = "noun"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
+
+[[word]]
+en = "margravial"
+an = "markgrafjal"
+pos = "adj"
+source = "promoted"
+date = "2026-12-08"
+note = "From I. Markgrafjal Grenādaren. Canon, from the army Discord roles."
+
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
 
@@ -1850,8 +2192,11 @@ note = "PGmc *silubrą, LG sulver."
 [[word]]
 en = "soldier"
 an = "soldāt"
+plural = "soldāten"
 pos = "noun"
-source = "proposed"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
 
 [[word]]
 en = "flag"
@@ -1869,9 +2214,12 @@ source = "proposed"
 
 [[word]]
 en = "general"
-an = "general"
+an = "generāl"
+variants = ["general"]
 pos = "noun"
-source = "proposed"
+source = "promoted"
+date = "2026-12-08"
+note = "Canon, from the army Discord roles."
 
 [[word]]
 en = "infantry"
