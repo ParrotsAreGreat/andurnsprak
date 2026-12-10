@@ -29,7 +29,7 @@ When a word isn't in the dictionary, it tries these in order and stops at the fi
 1. **Built from known words**: compounds, `-ja` feminines (*hertugja*), `-sdōmet` realms, `-er` agents
 2. **Proto-Germanic root** run through the doc's sound changes (*\*wulfaz* → *wulf*)
 3. **German loan** with Andouran spelling (*Muskete* → *muskete*), following the doc's rule for Napoleonic-era words
-4. **Nothing found**: the word stays in `[brackets]` so the gap is visible
+4. **Nothing found**: the word stays in `[brackets]` so the gap is visible. A capitalised word in the middle of a sentence is kept as it is instead, on the guess that it's a name, and flagged as *name?*
 
 Anything that isn't canon gets flagged: underlined on the website, coloured in the terminal.
 

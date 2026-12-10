@@ -135,6 +135,7 @@ impl Paint {
             Kind::Loan => "35",
             Kind::Provisional => "32",
             Kind::Unknown => "31",
+            Kind::MaybeName => "1;31",
         };
         format!("\x1b[{code};4m{s}\x1b[0m")
     }

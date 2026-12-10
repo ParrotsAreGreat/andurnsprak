@@ -17,6 +17,7 @@ const KIND_LABEL = {
   loan: "German loan",
   unknown: "no translation yet",
   name: "name",
+  maybename: "name? (not in the dictionary)",
 };
 
 function esc(s) {

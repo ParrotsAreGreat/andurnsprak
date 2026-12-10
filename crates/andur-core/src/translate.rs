@@ -1211,8 +1211,10 @@ impl Andur {
                 if capital && !sentence_start {
                     Out {
                         text: tk.surface.clone(),
-                        kind: Kind::Name,
-                        notes: vec!["Name, kept as it is.".into()],
+                        kind: Kind::MaybeName,
+                        notes: vec![
+                            "Not in the dictionary. Kept as it is because it's capitalised, so it may be a name. If it's an ordinary word, it has no translation yet.".into(),
+                        ],
                     }
                 } else {
                     self.unknown(tk)

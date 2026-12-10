@@ -2114,6 +2114,86 @@ source = "promoted"
 date = "2026-12-10"
 note = "Ordinal, as in Anders Armēcorps (Second Army Corps). In ranks the doc's twē- is used: twēlūtenant. Canon, from the army Discord roles."
 
+[[word]]
+en = "andur"
+an = "Andur"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "aldaron"
+an = "Aldarōn"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "ferdulond"
+an = "Ferdulond"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "waspari"
+an = "Wasparī"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "weralond"
+an = "Weralond"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "galidi"
+an = "Galidī"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "solmark"
+an = "Sōlmark"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "haltlond"
+an = "Haltlond"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "wisarjo"
+an = "Wīsarjō"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The Andouran spelling, so it is recognised in English text too."
+
+[[word]]
+en = "gronfeld"
+an = "Grōnfeld"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "Spelling used in 53. Grōnfeld Rengars; the doc writes Grōnsfeld."
+
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
 
@@ -12196,3 +12276,25 @@ an = "recht"
 pos = "adj"
 source = "proposed"
 note = "Correct; also the right-hand side. Proposed form, modelled on Low German."
+
+[[word]]
+en = "eternal"
+an = "ēwig"
+pos = "adj"
+source = "proposed"
+root = "PGmc *aiwīgaz"
+note = "Generated from Proto-Germanic by the doc's rules (ai becomes ē), like German ewig."
+
+[[word]]
+en = "eternity"
+an = "ēwichēd"
+pos = "noun"
+source = "proposed"
+note = "ēwig + -hēd, like German Ewigkeit."
+
+[[word]]
+en = "andour eternal"
+an = "Andur Ēwig"
+pos = "name"
+source = "proposed"
+note = "The national motto and rallying cry of Andour. Translation proposed, not canon yet."

@@ -46,6 +46,9 @@ pub enum Kind {
     Unknown,
     /// A personal or place name kept as it is.
     Name,
+    /// An unknown capitalised word, kept as it is on the guess that it is a name.
+    /// Flagged, because it may just be an English word with no translation yet.
+    MaybeName,
     Punct,
 }
 
@@ -63,6 +66,7 @@ impl Kind {
             Kind::Provisional => "provisional",
             Kind::Unknown => "unknown",
             Kind::Name => "name",
+            Kind::MaybeName => "maybename",
             Kind::Punct => "punct",
         }
     }

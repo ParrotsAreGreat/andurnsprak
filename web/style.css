@@ -31,6 +31,7 @@
   --k-generated: #d8b54a;
   --k-loan: #e3899a;
   --k-unknown: #ff6a5c;
+  --k-maybename: #e8a26b;
 
   --black: "Grenze Gotisch", "UnifrakturMaguntia", serif;
   --caps: "Playfair Display SC", "Didot", Georgia, serif;
@@ -137,6 +138,7 @@ textarea::placeholder { color: #7d6a60; font-style: italic; }
 .w.generated { text-decoration-color: var(--k-generated); text-decoration-style: dashed; }
 .w.loan { text-decoration-color: var(--k-loan); text-decoration-style: dashed; }
 .w.unknown { color: var(--k-unknown); text-decoration-color: var(--k-unknown); text-decoration-style: wavy; }
+.w.maybename { text-decoration-color: var(--k-maybename); text-decoration-style: dotted; }
 
 /* gloss */
 .readable { font: 500 23px/1.5 var(--serif); color: var(--ink); margin-bottom: 14px; }
@@ -173,6 +175,7 @@ textarea::placeholder { color: #7d6a60; font-style: italic; }
 .k.generated { background: var(--k-generated); }
 .k.loan { background: var(--k-loan); }
 .k.unknown { background: var(--k-unknown); }
+.k.maybename { background: var(--k-maybename); }
 
 /* buttons */
 .btn {
