@@ -230,14 +230,6 @@ textarea::placeholder { color: #7d6a60; font-style: italic; }
 .prose p, .prose li { color: #dccfc2; }
 .prose li::marker { color: var(--gold); }
 
-.notice {
-  position: relative; margin: 26px 0 8px; padding: 18px 22px 8px;
-  background: linear-gradient(180deg, var(--panel2), var(--panel)); border: 1px solid var(--gilt); border-radius: 3px;
-  box-shadow: inset 0 0 0 3px var(--panel), inset 0 0 0 4px #a8853f44;
-}
-.notice::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--stripe); }
-.prose .notice h3 { margin-top: 4px; }
-
 /* footer */
 .foot { position: relative; text-align: center; margin-top: 48px; padding-top: 26px; color: var(--muted); font-size: 15px; }
 .foot::before { left: 25%; right: 25%; }
