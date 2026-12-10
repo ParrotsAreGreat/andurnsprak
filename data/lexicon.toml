@@ -12281,7 +12281,8 @@ note = "Correct; also the right-hand side. Proposed form, modelled on Low German
 en = "eternal"
 an = "ēwig"
 pos = "adj"
-source = "proposed"
+source = "promoted"
+date = "2026-12-10"
 root = "PGmc *aiwīgaz"
 note = "Generated from Proto-Germanic by the doc's rules (ai becomes ē), like German ewig."
 
