@@ -548,9 +548,9 @@ impl Andur {
 
     /// Problems in the data files: duplicates, unknown parts of speech, etc.
     pub fn check(&self) -> Vec<String> {
-        const POS: [&str; 12] = [
+        // Pronouns live in grammar.toml, not the lexicon.
+        const POS: [&str; 11] = [
             "noun", "verb", "adj", "adv", "prep", "conj", "num", "interj", "name", "det", "wh",
-            "pron",
         ];
         const SOURCES: [&str; 3] = ["doc", "promoted", "proposed"];
         let mut out = Vec::new();

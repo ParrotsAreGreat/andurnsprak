@@ -2743,3 +2743,9456 @@ an = "preslīa"
 pos = "noun"
 source = "promoted"
 date = "2026-12-07"
+
+# ══ Generated vocabulary (proposed, not canon) ═════════════════════════
+# Built in bulk: native words from Proto-Germanic roots through the doc's
+# sound changes, Napoleonic-era terms from German, nautical and trade words
+# in Low German style. Every entry needs review before promotion.
+
+[[word]]
+en = "troop"
+an = "trupp"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "troops"
+an = "truppen"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "squadron"
+an = "eskadron"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "detachment"
+an = "detaschement"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "militia"
+an = "milīts"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "recruit"
+an = "rekrūt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "volunteer"
+an = "frīwilliger"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "deserter"
+an = "deserteur"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "drummer"
+an = "trummelslāger"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "trumpeter"
+an = "trumpeter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bugler"
+an = "hornist"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "piper"
+an = "pīper"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "standard bearer"
+an = "fānendrager"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "colour bearer"
+an = "fānendrager"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "color bearer"
+an = "fānendrager"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cavalryman"
+an = "rīter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rider"
+an = "rīter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lancer"
+an = "ulān"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cuirassier"
+an = "kūrassīr"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "chasseur"
+an = "jēger"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "jaeger"
+an = "jēger"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "light infantry"
+an = "licht infanterī"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "line infantry"
+an = "līninfanterī"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "gunner"
+an = "kanonīr"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "artilleryman"
+an = "artillerist"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "engineer"
+an = "ingenieur"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "skirmisher"
+an = "plenkler"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "scout"
+an = "kundschafter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sentry"
+an = "schildwacht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sentinel"
+an = "schildwacht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "guard"
+an = "wacht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "watchman"
+an = "wachter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "patrol"
+an = "patrūlje"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "picket"
+an = "pikett"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "outpost"
+an = "vorposten"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "headquarters"
+an = "hōftkwartīr"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "barracks"
+an = "kasērne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fort"
+an = "fort"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fortification"
+an = "befestigung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "redoubt"
+an = "redūte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "trench"
+an = "graven"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rampart"
+an = "wall"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bastion"
+an = "bastion"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "siege"
+an = "belagerung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ambush"
+an = "hinderhalt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "retreat"
+an = "rūgtog"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "advance"
+an = "vorstōt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "charge"
+an = "angrip"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "assault"
+an = "sturm"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "skirmish"
+an = "scharmūtsel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "campaign"
+an = "feldtog"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "front"
+an = "front"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "flank"
+an = "flanke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rear"
+an = "achterhoede"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "column"
+an = "kolonne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "line"
+an = "līne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rank"
+an = "rang"
+pos = "noun"
+source = "proposed"
+note = "Military rank (also a row of soldiers). Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "file"
+an = "rotte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "formation"
+an = "formatsjōn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "battlefield"
+an = "slachtfeld"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ally"
+an = "bundgenōt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "weapon"
+an = "wāpen"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "arms"
+an = "wāpen"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pistol"
+an = "pistōle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "carbine"
+an = "karabiner"
+pos = "noun"
+source = "proposed"
+note = "As in the Folksrun Karabiners. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lance"
+an = "lanse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pike"
+an = "pike"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "halberd"
+an = "hellebarde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dagger"
+an = "dolk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "blade"
+an = "klinge"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sheath"
+an = "schēde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "scabbard"
+an = "schēde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bow"
+an = "buga"
+pos = "noun"
+source = "proposed"
+root = "PGmc *bugô"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "arrow"
+an = "pīl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shot"
+an = "schot"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cannonball"
+an = "kanonenkugel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grapeshot"
+an = "kartetsch"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shell"
+an = "granāte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grenade"
+an = "granāte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mortar"
+an = "mōrser"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "howitzer"
+an = "haubitse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "flint"
+an = "flint"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "flintlock"
+an = "flintslot"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cartridge"
+an = "patrōne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ramrod"
+an = "ladestok"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "armour"
+an = "harnisch"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "armor"
+an = "harnisch"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cuirass"
+an = "kūrass"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shako"
+an = "tschako"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bearskin"
+an = "bērenmūtse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "coat"
+an = "rok"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "greatcoat"
+an = "mantel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "boot"
+an = "stēvel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "boots"
+an = "stēvels"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "belt"
+an = "gordel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sash"
+an = "schērpe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "epaulette"
+an = "epaulette"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "medal"
+an = "medaille"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "decoration"
+an = "orden"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "badge"
+an = "abtsēken"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "colours"
+an = "fāne"
+pos = "noun"
+source = "proposed"
+note = "Regimental colours. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "standard"
+an = "standarte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tent"
+an = "telt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ration"
+an = "ratsjōn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "supply"
+an = "vorrād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "supplies"
+an = "vorrād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "baggage"
+an = "bagāsche"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "horseman"
+an = "rīter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wounded"
+an = "verwundte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "casualty"
+an = "verlust"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "corpse"
+an = "līk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "battle cry"
+an = "slachtrōp"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "drill"
+an = "exersīr"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "parade"
+an = "parāde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "salute"
+an = "salūt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "password"
+an = "lōsung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "signal"
+an = "signāl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dispatch"
+an = "depesche"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "message"
+an = "bōdschap"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "messenger"
+an = "bōde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "courier"
+an = "kurīr"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "peace treaty"
+an = "frīdensverdrag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "armistice"
+an = "wāpenstilstand"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "truce"
+an = "wāpenstilstand"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "prisoner of war"
+an = "krīgsgefangen"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sea battle"
+an = "sēslacht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "naval battle"
+an = "sēslacht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "warship"
+an = "orlogschip"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ship of the line"
+an = "līnienschip"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "man-of-war"
+an = "orlogschip"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "corvette"
+an = "korvette"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "brig"
+an = "brigg"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "schooner"
+an = "schōner"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sloop"
+an = "slup"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cutter"
+an = "kutter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "gunboat"
+an = "kanonenbōt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "merchantman"
+an = "kōpvārdeischip"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "galley"
+an = "galeie"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "raft"
+an = "flōte"
+pos = "noun"
+source = "proposed"
+note = "Close to flōt (fleet). Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "crew"
+an = "bemanning"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cabin"
+an = "kajūte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "stern"
+an = "hek"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "keel"
+an = "kīl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hull"
+an = "rump"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rudder"
+an = "rōder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "helm"
+an = "rōder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "oar"
+an = "rēme"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sailcloth"
+an = "sēgeldōk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "canvas"
+an = "sēgeldōk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rigging"
+an = "takelāsche"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bowsprit"
+an = "bōgsprīt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cable"
+an = "kabel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "knot"
+an = "knōt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "compass"
+an = "kompass"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "chart"
+an = "sēkārte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "telescope"
+an = "kīker"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "spyglass"
+an = "kīker"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lighthouse"
+an = "lūchttōrn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "buoy"
+an = "bōje"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dock"
+an = "dok"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pier"
+an = "pīr"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "quay"
+an = "kai"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wharf"
+an = "kai"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shipyard"
+an = "werft"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shipwreck"
+an = "schipbrok"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wreck"
+an = "wrak"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "gale"
+an = "storm"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "breeze"
+an = "brīse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "course"
+an = "kurs"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "boatswain"
+an = "bōtsman"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bosun"
+an = "bōtsman"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "helmsman"
+an = "rōderganger"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pilot"
+an = "lōts"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cabin boy"
+an = "schipsjunge"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "navigator"
+an = "stūrman"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mate"
+an = "māt"
+pos = "noun"
+source = "proposed"
+note = "As in meistersmāt. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "privateer"
+an = "kāper"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "convoy"
+an = "konvoi"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "blockade"
+an = "blokāde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "broadside"
+an = "bredsīde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "boarding"
+an = "enterung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cargo"
+an = "lading"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "freight"
+an = "fracht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "state"
+an = "stāt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "country"
+an = "land"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "realm"
+an = "rīk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "province"
+an = "provints"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "region"
+an = "gegend"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "border"
+an = "grense"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "frontier"
+an = "grense"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "capital"
+an = "hōftstad"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "colony"
+an = "kolōnie"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "council"
+an = "rād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "assembly"
+an = "versamlung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "court"
+an = "hof"
+pos = "noun"
+source = "proposed"
+note = "A royal court; also a law court. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "trial"
+an = "prosess"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "verdict"
+an = "ūrdēl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "judgement"
+an = "ūrdēl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "judgment"
+an = "ūrdēl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "decree"
+an = "dekrēt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "edict"
+an = "edikt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "constitution"
+an = "verfassung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "election"
+an = "kēsing"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "vote"
+an = "stemme"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "party"
+an = "partei"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "treasury"
+an = "schatkamer"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tax collector"
+an = "tolner"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "customs"
+an = "tol"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "guild"
+an = "gild"
+pos = "noun"
+source = "proposed"
+note = "As in Friherresgild. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bank"
+an = "bank"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "merchant ship"
+an = "kōpvārdeischip"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "goods"
+an = "wāre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wares"
+an = "wāre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ware"
+an = "wāre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grain"
+an = "korn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "timber"
+an = "holt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "spices"
+an = "krūde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "contract"
+an = "kontrakt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "account"
+an = "rekening"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bill"
+an = "rekening"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "receipt"
+an = "quittung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thaler"
+an = "dāler"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shilling"
+an = "schilling"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "penny"
+an = "penning"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pound"
+an = "pund"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mile"
+an = "mīle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "league"
+an = "mīle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ell"
+an = "elle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "priesthood"
+an = "prestschap"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "prayer"
+an = "gebed"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sermon"
+an = "predigt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "preacher"
+an = "prediger"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "monk"
+an = "munk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "nun"
+an = "nunne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "saint"
+an = "hēlig"
+pos = "noun"
+source = "proposed"
+note = "As in Hēlig Sūnhof. Sanctus/Saint in church titles. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "altar"
+an = "altār"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cross"
+an = "krūs"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "relic"
+an = "reliquie"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "miracle"
+an = "wunder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wonder"
+an = "wunder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "angel"
+an = "engel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "feast day"
+an = "hēligdag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sacrifice"
+an = "opfer"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "offering"
+an = "opfer"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pilgrimage"
+an = "pilgerfart"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "heretic"
+an = "ketter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "heresy"
+an = "ketterī"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "worship"
+an = "anbedung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hill"
+an = "hil"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "valley"
+an = "dāl"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *dalą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "river"
+an = "fluss"
+pos = "noun"
+source = "proposed"
+root = "German Fluss"
+note = "German loan, adapted."
+
+[[word]]
+en = "stream"
+an = "strōm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *straumaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "brook"
+an = "brōk"
+pos = "noun"
+source = "proposed"
+root = "PGmc *brōkaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "lake"
+an = "mēr"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "PGmc *mari, like Dutch meer. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pond"
+an = "pōl"
+pos = "noun"
+source = "proposed"
+root = "PGmc *pōlaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "spring"
+an = "frōjār"
+pos = "noun"
+source = "proposed"
+note = "The season. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shore"
+an = "stranda"
+pos = "noun"
+source = "proposed"
+root = "PGmc *strandō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "beach"
+an = "stranda"
+pos = "noun"
+source = "proposed"
+root = "PGmc *strandō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cliff"
+an = "klif"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *klibą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "rock"
+an = "klippa"
+pos = "noun"
+source = "proposed"
+root = "PGmc *klippō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cave"
+an = "hūl"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *hulą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "moor"
+an = "mōr"
+pos = "noun"
+source = "proposed"
+root = "PGmc *mōraz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "heath"
+an = "hēdī"
+pos = "noun"
+source = "proposed"
+root = "PGmc *haiþī"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "marsh"
+an = "marsk"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *marską"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "meadow"
+an = "wisa"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wisō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "grass"
+an = "gras"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *grasą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "herb"
+an = "krōd"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *kraudą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "flower"
+an = "blōm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *blōmaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "root"
+an = "wurt"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wurtiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "branch"
+an = "twīg"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *twīgą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "twig"
+an = "twīg"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *twīgą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "bark"
+an = "bark"
+pos = "noun"
+source = "proposed"
+root = "PGmc *barkuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "seed"
+an = "sīd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *sēdiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "corn"
+an = "korn"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wheat"
+an = "wēt"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *hwaitą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "barley"
+an = "gerste"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "oats"
+an = "hafer"
+pos = "noun"
+source = "proposed"
+root = "German Hafer"
+note = "German loan, adapted."
+
+[[word]]
+en = "rye"
+an = "rogge"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "apple"
+an = "apel"
+pos = "noun"
+source = "proposed"
+root = "PGmc *aplaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "berry"
+an = "basa"
+pos = "noun"
+source = "proposed"
+root = "PGmc *basō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "nut"
+an = "nut"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hnutiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "birch"
+an = "berka"
+pos = "noun"
+source = "proposed"
+root = "PGmc *berkō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "beech"
+an = "bōka"
+pos = "noun"
+source = "proposed"
+root = "PGmc *bōkō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "pine"
+an = "kīfer"
+pos = "noun"
+source = "proposed"
+root = "German Kiefer"
+note = "German loan, adapted."
+
+[[word]]
+en = "fir"
+an = "tanne"
+pos = "noun"
+source = "proposed"
+root = "German Tanne"
+note = "German loan, adapted."
+
+[[word]]
+en = "willow"
+an = "wīda"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wīþō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "linden"
+an = "linda"
+pos = "noun"
+source = "proposed"
+root = "PGmc *lindō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "elm"
+an = "elm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *elmaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "thorn"
+an = "durn"
+pos = "noun"
+source = "proposed"
+root = "PGmc *þurnuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "rose"
+an = "rose"
+pos = "noun"
+source = "proposed"
+root = "German Rose"
+note = "German loan, adapted."
+
+[[word]]
+en = "moss"
+an = "mos"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "mud"
+an = "modder"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dust"
+an = "dunst"
+pos = "noun"
+source = "proposed"
+root = "PGmc *dunstaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "clay"
+an = "līm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *lēmaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ash"
+an = "aska"
+pos = "noun"
+source = "proposed"
+root = "PGmc *askǭ"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "smoke"
+an = "smōk"
+pos = "noun"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "flame"
+an = "flamme"
+pos = "noun"
+source = "proposed"
+root = "German Flamme"
+note = "German loan, adapted."
+
+[[word]]
+en = "spark"
+an = "spark"
+pos = "noun"
+source = "proposed"
+root = "PGmc *sparkaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "heat"
+an = "hēt"
+pos = "noun"
+source = "proposed"
+root = "PGmc *haitiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "shadow"
+an = "skād"
+pos = "noun"
+source = "proposed"
+root = "PGmc *skadwaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "darkness"
+an = "dunkerhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cloud"
+an = "wulkna"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wulknō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "fog"
+an = "nevul"
+pos = "noun"
+source = "proposed"
+root = "PGmc *nebulaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "mist"
+an = "mihst"
+pos = "noun"
+source = "proposed"
+root = "PGmc *mihstaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "hail"
+an = "hagel"
+pos = "noun"
+source = "proposed"
+root = "PGmc *haglaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "frost"
+an = "frust"
+pos = "noun"
+source = "proposed"
+root = "PGmc *frustaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "thunder"
+an = "dunner"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lightning"
+an = "blikster"
+pos = "noun"
+source = "proposed"
+root = "PGmc *blikstraz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "weather"
+an = "wedder"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "sunrise"
+an = "sunnenupgang"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sunset"
+an = "sunnenundergang"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dawn"
+an = "dāgrād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dusk"
+an = "schīm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *skīmaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "north"
+an = "nord"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "south"
+an = "sūd"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "east"
+an = "ōst"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *austą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "west"
+an = "west"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *westą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "autumn"
+an = "harbist"
+pos = "noun"
+source = "proposed"
+root = "PGmc *harbistaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "flood"
+an = "flōd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *flōduz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ebb"
+an = "ebbe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bay"
+an = "būg"
+pos = "noun"
+source = "proposed"
+root = "PGmc *bugą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "fjord"
+an = "ferd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *ferþuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cape"
+an = "kap"
+pos = "noun"
+source = "proposed"
+root = "German Kap"
+note = "German loan, adapted."
+
+[[word]]
+en = "sandbank"
+an = "sandbank"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "reef"
+an = "rif"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *rifą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "iceberg"
+an = "īsberg"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "earthquake"
+an = "erdbeving"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "desert"
+an = "wūste"
+pos = "noun"
+source = "proposed"
+root = "German Wüste"
+note = "German loan, adapted."
+
+[[word]]
+en = "jungle"
+an = "jungel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "peak"
+an = "gipfel"
+pos = "noun"
+source = "proposed"
+root = "German Gipfel"
+note = "German loan, adapted."
+
+[[word]]
+en = "ridge"
+an = "kam"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "path"
+an = "pād"
+pos = "noun"
+source = "proposed"
+root = "PGmc *paþaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ford"
+an = "furd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *furduz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "animal"
+an = "dīr"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "PGmc *deuzą 'beast' (like German Tier). Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "beast"
+an = "dīr"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fox"
+an = "fos"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "deer"
+an = "hirut"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hirutaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "stag"
+an = "hirut"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hirutaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "hare"
+an = "hāse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rabbit"
+an = "kanīn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mouse"
+an = "mūs"
+pos = "noun"
+source = "proposed"
+root = "PGmc *mūs"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "rat"
+an = "rat"
+pos = "noun"
+source = "proposed"
+root = "PGmc *rattaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cat"
+an = "kat"
+pos = "noun"
+source = "proposed"
+root = "PGmc *kattuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ox"
+an = "osse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bull"
+an = "bul"
+pos = "noun"
+source = "proposed"
+root = "PGmc *bullaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "calf"
+an = "kalf"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *kalbą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "goat"
+an = "gēt"
+pos = "noun"
+source = "proposed"
+root = "PGmc *gaitiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "lamb"
+an = "lam"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mare"
+an = "mēre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "foal"
+an = "fōlen"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "donkey"
+an = "esel"
+pos = "noun"
+source = "proposed"
+root = "German Esel"
+note = "German loan, adapted."
+
+[[word]]
+en = "mule"
+an = "mūlesel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hen"
+an = "henne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rooster"
+an = "hane"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "goose"
+an = "gōs"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "duck"
+an = "ānt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "swan"
+an = "swān"
+pos = "noun"
+source = "proposed"
+root = "PGmc *swanaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "eagle"
+an = "arn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hawk"
+an = "havuk"
+pos = "noun"
+source = "proposed"
+root = "PGmc *habukaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "falcon"
+an = "falke"
+pos = "noun"
+source = "proposed"
+root = "German Falke"
+note = "German loan, adapted."
+
+[[word]]
+en = "raven"
+an = "raben"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hrabnaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "crow"
+an = "krāwa"
+pos = "noun"
+source = "proposed"
+root = "PGmc *krāwō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "owl"
+an = "ūle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "seagull"
+an = "mēwa"
+pos = "noun"
+source = "proposed"
+root = "PGmc *maiwō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "sparrow"
+an = "sparling"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dove"
+an = "dūf"
+pos = "noun"
+source = "proposed"
+root = "PGmc *dūbaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "pigeon"
+an = "dūf"
+pos = "noun"
+source = "proposed"
+root = "PGmc *dūbaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "griffin"
+an = "greif"
+pos = "noun"
+source = "proposed"
+root = "German Greif"
+note = "German loan, adapted."
+
+[[word]]
+en = "dragon"
+an = "drache"
+pos = "noun"
+source = "proposed"
+root = "German Drache"
+note = "German loan, adapted."
+
+[[word]]
+en = "snake"
+an = "snak"
+pos = "noun"
+source = "proposed"
+root = "PGmc *snakaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "worm"
+an = "wurm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wurmiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "bee"
+an = "bī"
+pos = "noun"
+source = "proposed"
+root = "PGmc *biaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ant"
+an = "mīre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "spider"
+an = "spinne"
+pos = "noun"
+source = "proposed"
+root = "German Spinne"
+note = "German loan, adapted."
+
+[[word]]
+en = "whale"
+an = "wāl"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hwalaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "herring"
+an = "hīring"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hēringaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cod"
+an = "kabeljau"
+pos = "noun"
+source = "proposed"
+root = "German Kabeljau"
+note = "German loan, adapted."
+
+[[word]]
+en = "eel"
+an = "īl"
+pos = "noun"
+source = "proposed"
+root = "PGmc *ēlaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "crab"
+an = "krabbe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "oyster"
+an = "auster"
+pos = "noun"
+source = "proposed"
+root = "German Auster"
+note = "German loan, adapted."
+
+[[word]]
+en = "lion"
+an = "lōwe"
+pos = "noun"
+source = "proposed"
+root = "German Löwe"
+note = "German loan, adapted."
+
+[[word]]
+en = "tiger"
+an = "tiger"
+pos = "noun"
+source = "proposed"
+root = "German Tiger"
+note = "German loan, adapted."
+
+[[word]]
+en = "elephant"
+an = "elefant"
+pos = "noun"
+source = "proposed"
+root = "German Elefant"
+note = "German loan, adapted."
+
+[[word]]
+en = "monkey"
+an = "affe"
+pos = "noun"
+source = "proposed"
+root = "German Affe"
+note = "German loan, adapted."
+
+[[word]]
+en = "camel"
+an = "kamel"
+pos = "noun"
+source = "proposed"
+root = "German Kamel"
+note = "German loan, adapted."
+
+[[word]]
+en = "feather"
+an = "fedra"
+pos = "noun"
+source = "proposed"
+root = "PGmc *feþrō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "wing"
+an = "flūgel"
+pos = "noun"
+source = "proposed"
+root = "German Flügel"
+note = "German loan, adapted."
+
+[[word]]
+en = "tail"
+an = "stert"
+pos = "noun"
+source = "proposed"
+root = "PGmc *stertaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "claw"
+an = "klāw"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "horn"
+an = "hurn"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *hurną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "hide"
+an = "hūd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hūdiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "fur"
+an = "pelts"
+pos = "noun"
+source = "proposed"
+root = "German Pelz"
+note = "German loan, adapted."
+
+[[word]]
+en = "wool"
+an = "wulla"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wullō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "egg"
+an = "ei"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "nest"
+an = "nist"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *nistą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "herd"
+an = "herda"
+pos = "noun"
+source = "proposed"
+root = "PGmc *herdō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "flock"
+an = "schar"
+pos = "noun"
+source = "proposed"
+root = "German Schar"
+note = "German loan, adapted."
+
+[[word]]
+en = "person"
+an = "person"
+pos = "noun"
+source = "proposed"
+root = "German Person"
+note = "German loan, adapted."
+
+[[word]]
+en = "human"
+an = "man"
+pos = "noun"
+source = "proposed"
+root = "PGmc *mannaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "husband"
+an = "hūsman"
+pos = "noun"
+source = "proposed"
+note = "Compound hūs + man, like Dutch/LG. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wife"
+an = "wīf"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *wībą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "bride"
+an = "brūd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *brūdiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "groom"
+an = "brūdigam"
+pos = "noun"
+source = "proposed"
+note = "Compound 'bride-man'. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "uncle"
+an = "onkel"
+pos = "noun"
+source = "proposed"
+root = "German Onkel"
+note = "German loan, adapted."
+
+[[word]]
+en = "aunt"
+an = "tante"
+pos = "noun"
+source = "proposed"
+root = "German Tante"
+note = "German loan, adapted."
+
+[[word]]
+en = "cousin"
+an = "vetter"
+pos = "noun"
+source = "proposed"
+root = "German Vetter"
+note = "German loan, adapted."
+
+[[word]]
+en = "nephew"
+an = "nefa"
+pos = "noun"
+source = "proposed"
+root = "PGmc *nefô"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "niece"
+an = "nichte"
+pos = "noun"
+source = "proposed"
+root = "German Nichte"
+note = "German loan, adapted."
+
+[[word]]
+en = "grandfather"
+an = "grōtfader"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grandmother"
+an = "grōtmōder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grandson"
+an = "kindskind"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ancestor"
+an = "vorfār"
+pos = "noun"
+source = "proposed"
+root = "German Vorfahr"
+note = "German loan, adapted."
+
+[[word]]
+en = "heir"
+an = "erve"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "widow"
+an = "wedewe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "orphan"
+an = "waise"
+pos = "noun"
+source = "proposed"
+root = "German Waise"
+note = "German loan, adapted."
+
+[[word]]
+en = "baby"
+an = "sūgling"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "boy"
+an = "knāpe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "girl"
+an = "dērn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "maiden"
+an = "magad"
+pos = "noun"
+source = "proposed"
+root = "PGmc *magaþiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "youth"
+an = "jugund"
+pos = "noun"
+source = "proposed"
+root = "PGmc *jugunþiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "elder"
+an = "aldeste"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "neighbour"
+an = "nāber"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "neighbor"
+an = "nāber"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lady"
+an = "frouwe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "servant"
+an = "dīner"
+pos = "noun"
+source = "proposed"
+root = "German Diener"
+note = "German loan, adapted."
+
+[[word]]
+en = "slave"
+an = "sklave"
+pos = "noun"
+source = "proposed"
+root = "German Sklave"
+note = "German loan, adapted."
+
+[[word]]
+en = "peasant"
+an = "bauer"
+pos = "noun"
+source = "proposed"
+root = "German Bauer"
+note = "German loan, adapted."
+
+[[word]]
+en = "farmer"
+an = "bauer"
+pos = "noun"
+source = "proposed"
+root = "German Bauer"
+note = "German loan, adapted."
+
+[[word]]
+en = "fisherman"
+an = "fischerman"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hunter"
+an = "jeger"
+pos = "noun"
+source = "proposed"
+root = "German Jäger"
+note = "German loan, adapted."
+
+[[word]]
+en = "smith"
+an = "smīd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *smiþaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "baker"
+an = "beker"
+pos = "noun"
+source = "proposed"
+root = "German Bäcker"
+note = "German loan, adapted."
+
+[[word]]
+en = "butcher"
+an = "slachter"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "brewer"
+an = "brauer"
+pos = "noun"
+source = "proposed"
+root = "German Brauer"
+note = "German loan, adapted."
+
+[[word]]
+en = "carpenter"
+an = "timmerman"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mason"
+an = "maurer"
+pos = "noun"
+source = "proposed"
+root = "German Maurer"
+note = "German loan, adapted."
+
+[[word]]
+en = "tailor"
+an = "snīder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shoemaker"
+an = "schuster"
+pos = "noun"
+source = "proposed"
+root = "German Schuster"
+note = "German loan, adapted."
+
+[[word]]
+en = "weaver"
+an = "weber"
+pos = "noun"
+source = "proposed"
+root = "German Weber"
+note = "German loan, adapted."
+
+[[word]]
+en = "miller"
+an = "mūller"
+pos = "noun"
+source = "proposed"
+root = "German Müller"
+note = "German loan, adapted."
+
+[[word]]
+en = "cook"
+an = "koch"
+pos = "noun"
+source = "proposed"
+root = "German Koch"
+note = "German loan, adapted."
+
+[[word]]
+en = "innkeeper"
+an = "wirt"
+pos = "noun"
+source = "proposed"
+root = "German Wirt"
+note = "German loan, adapted."
+
+[[word]]
+en = "shepherd"
+an = "schēphērder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "doctor"
+an = "doktor"
+pos = "noun"
+source = "proposed"
+root = "German Doktor"
+note = "German loan, adapted."
+
+[[word]]
+en = "surgeon"
+an = "chirurg"
+pos = "noun"
+source = "proposed"
+root = "German Chirurg"
+note = "German loan, adapted."
+
+[[word]]
+en = "teacher"
+an = "lērer"
+pos = "noun"
+source = "proposed"
+root = "German Lehrer"
+note = "German loan, adapted."
+
+[[word]]
+en = "student"
+an = "student"
+pos = "noun"
+source = "proposed"
+root = "German Student"
+note = "German loan, adapted."
+
+[[word]]
+en = "scholar"
+an = "gelērd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "writer"
+an = "schreiber"
+pos = "noun"
+source = "proposed"
+root = "German Schreiber"
+note = "German loan, adapted."
+
+[[word]]
+en = "painter"
+an = "maler"
+pos = "noun"
+source = "proposed"
+root = "German Maler"
+note = "German loan, adapted."
+
+[[word]]
+en = "poet"
+an = "dichter"
+pos = "noun"
+source = "proposed"
+root = "German Dichter"
+note = "German loan, adapted."
+
+[[word]]
+en = "singer"
+an = "senger"
+pos = "noun"
+source = "proposed"
+root = "German Sänger"
+note = "German loan, adapted."
+
+[[word]]
+en = "musician"
+an = "musiker"
+pos = "noun"
+source = "proposed"
+root = "German Musiker"
+note = "German loan, adapted."
+
+[[word]]
+en = "judge"
+an = "richter"
+pos = "noun"
+source = "proposed"
+root = "German Richter"
+note = "German loan, adapted."
+
+[[word]]
+en = "lawyer"
+an = "advokat"
+pos = "noun"
+source = "proposed"
+root = "German Advokat"
+note = "German loan, adapted."
+
+[[word]]
+en = "mayor"
+an = "būrgermeister"
+pos = "noun"
+source = "proposed"
+root = "German Bürgermeister"
+note = "German loan, adapted."
+
+[[word]]
+en = "citizen"
+an = "būrger"
+pos = "noun"
+source = "proposed"
+root = "German Bürger"
+note = "German loan, adapted."
+
+[[word]]
+en = "burgher"
+an = "būrger"
+pos = "noun"
+source = "proposed"
+root = "German Bürger"
+note = "German loan, adapted."
+
+[[word]]
+en = "minister"
+an = "minister"
+pos = "noun"
+source = "proposed"
+root = "German Minister"
+note = "German loan, adapted."
+
+[[word]]
+en = "chancellor"
+an = "kansler"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ambassador"
+an = "gesant"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "envoy"
+an = "gesant"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "diplomat"
+an = "diplomat"
+pos = "noun"
+source = "proposed"
+root = "German Diplomat"
+note = "German loan, adapted."
+
+[[word]]
+en = "spy"
+an = "spion"
+pos = "noun"
+source = "proposed"
+root = "German Spion"
+note = "German loan, adapted."
+
+[[word]]
+en = "traveller"
+an = "reiser"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "traveler"
+an = "reiser"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pilgrim"
+an = "pilger"
+pos = "noun"
+source = "proposed"
+root = "German Pilger"
+note = "German loan, adapted."
+
+[[word]]
+en = "stranger"
+an = "fremdling"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "foreigner"
+an = "ūtlender"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "prisoner"
+an = "gefangen"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "criminal"
+an = "verbrecher"
+pos = "noun"
+source = "proposed"
+root = "German Verbrecher"
+note = "German loan, adapted."
+
+[[word]]
+en = "murderer"
+an = "mōrder"
+pos = "noun"
+source = "proposed"
+root = "German Mörder"
+note = "German loan, adapted."
+
+[[word]]
+en = "robber"
+an = "rōver"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pirate"
+an = "pirat"
+pos = "noun"
+source = "proposed"
+root = "German Pirat"
+note = "German loan, adapted."
+
+[[word]]
+en = "smuggler"
+an = "schmuggler"
+pos = "noun"
+source = "proposed"
+root = "German Schmuggler"
+note = "German loan, adapted."
+
+[[word]]
+en = "beggar"
+an = "bettler"
+pos = "noun"
+source = "proposed"
+root = "German Bettler"
+note = "German loan, adapted."
+
+[[word]]
+en = "crowd"
+an = "menge"
+pos = "noun"
+source = "proposed"
+root = "German Menge"
+note = "German loan, adapted."
+
+[[word]]
+en = "nation"
+an = "nation"
+pos = "noun"
+source = "proposed"
+root = "German Nation"
+note = "German loan, adapted."
+
+[[word]]
+en = "tribe"
+an = "stamm"
+pos = "noun"
+source = "proposed"
+root = "German Stamm"
+note = "German loan, adapted."
+
+[[word]]
+en = "family"
+an = "familī"
+pos = "noun"
+source = "proposed"
+root = "German Familie"
+note = "German loan, adapted."
+
+[[word]]
+en = "household"
+an = "hūshāld"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "marriage"
+an = "ehe"
+pos = "noun"
+source = "proposed"
+root = "German Ehe"
+note = "German loan, adapted."
+
+[[word]]
+en = "wedding"
+an = "hōchtīd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "funeral"
+an = "begrebnis"
+pos = "noun"
+source = "proposed"
+root = "German Begräbnis"
+note = "German loan, adapted."
+
+[[word]]
+en = "birth"
+an = "geburt"
+pos = "noun"
+source = "proposed"
+root = "German Geburt"
+note = "German loan, adapted."
+
+[[word]]
+en = "home"
+an = "hēm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *haimaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "room"
+an = "kamer"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "kitchen"
+an = "kūke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cellar"
+an = "keller"
+pos = "noun"
+source = "proposed"
+root = "German Keller"
+note = "German loan, adapted."
+
+[[word]]
+en = "roof"
+an = "rōf"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *hrōfą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "wall"
+an = "wand"
+pos = "noun"
+source = "proposed"
+root = "German Wand"
+note = "German loan, adapted."
+
+[[word]]
+en = "floor"
+an = "boden"
+pos = "noun"
+source = "proposed"
+root = "German Boden"
+note = "German loan, adapted."
+
+[[word]]
+en = "window"
+an = "fenster"
+pos = "noun"
+source = "proposed"
+root = "German Fenster"
+note = "German loan, adapted."
+
+[[word]]
+en = "stair"
+an = "treppe"
+pos = "noun"
+source = "proposed"
+root = "German Treppe"
+note = "German loan, adapted."
+
+[[word]]
+en = "stairs"
+an = "treppe"
+pos = "noun"
+source = "proposed"
+root = "German Treppe"
+note = "German loan, adapted."
+
+[[word]]
+en = "gate"
+an = "gat"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *gatą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "fence"
+an = "tūn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "garden"
+an = "gard"
+pos = "noun"
+source = "proposed"
+root = "PGmc *gardaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "yard"
+an = "gard"
+pos = "noun"
+source = "proposed"
+root = "PGmc *gardaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "barn"
+an = "schūne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "stable"
+an = "stall"
+pos = "noun"
+source = "proposed"
+root = "German Stall"
+note = "German loan, adapted."
+
+[[word]]
+en = "mill"
+an = "mōle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tower"
+an = "turm"
+pos = "noun"
+source = "proposed"
+root = "German Turm"
+note = "German loan, adapted."
+
+[[word]]
+en = "inn"
+an = "wirtshaus"
+pos = "noun"
+source = "proposed"
+root = "German Wirtshaus"
+note = "German loan, adapted."
+
+[[word]]
+en = "tavern"
+an = "taverne"
+pos = "noun"
+source = "proposed"
+root = "German Taverne"
+note = "German loan, adapted."
+
+[[word]]
+en = "shop"
+an = "laden"
+pos = "noun"
+source = "proposed"
+root = "German Laden"
+note = "German loan, adapted."
+
+[[word]]
+en = "school"
+an = "schōle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hospital"
+an = "hospital"
+pos = "noun"
+source = "proposed"
+root = "German Hospital"
+note = "German loan, adapted."
+
+[[word]]
+en = "prison"
+an = "gefengnis"
+pos = "noun"
+source = "proposed"
+root = "German Gefängnis"
+note = "German loan, adapted."
+
+[[word]]
+en = "library"
+an = "bibliotek"
+pos = "noun"
+source = "proposed"
+root = "German Bibliothek"
+note = "German loan, adapted."
+
+[[word]]
+en = "theatre"
+an = "teater"
+pos = "noun"
+source = "proposed"
+root = "German Theater"
+note = "German loan, adapted."
+
+[[word]]
+en = "theater"
+an = "teater"
+pos = "noun"
+source = "proposed"
+root = "German Theater"
+note = "German loan, adapted."
+
+[[word]]
+en = "temple"
+an = "tempel"
+pos = "noun"
+source = "proposed"
+root = "German Tempel"
+note = "German loan, adapted."
+
+[[word]]
+en = "chapel"
+an = "kapelle"
+pos = "noun"
+source = "proposed"
+root = "German Kapelle"
+note = "German loan, adapted."
+
+[[word]]
+en = "cathedral"
+an = "dom"
+pos = "noun"
+source = "proposed"
+root = "German Dom"
+note = "German loan, adapted."
+
+[[word]]
+en = "monastery"
+an = "kloster"
+pos = "noun"
+source = "proposed"
+root = "German Kloster"
+note = "German loan, adapted."
+
+[[word]]
+en = "cemetery"
+an = "frīdhof"
+pos = "noun"
+source = "proposed"
+root = "German Friedhof"
+note = "German loan, adapted."
+
+[[word]]
+en = "grave"
+an = "graf"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *grabą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "square"
+an = "plats"
+pos = "noun"
+source = "proposed"
+root = "German Platz"
+note = "German loan, adapted."
+
+[[word]]
+en = "bench"
+an = "bank"
+pos = "noun"
+source = "proposed"
+root = "PGmc *bankiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "table"
+an = "tisch"
+pos = "noun"
+source = "proposed"
+root = "German Tisch"
+note = "German loan, adapted."
+
+[[word]]
+en = "chair"
+an = "stūl"
+pos = "noun"
+source = "proposed"
+root = "German Stuhl"
+note = "German loan, adapted."
+
+[[word]]
+en = "cupboard"
+an = "schrank"
+pos = "noun"
+source = "proposed"
+root = "German Schrank"
+note = "German loan, adapted."
+
+[[word]]
+en = "chest"
+an = "kiste"
+pos = "noun"
+source = "proposed"
+root = "German Kiste"
+note = "German loan, adapted."
+
+[[word]]
+en = "box"
+an = "kasten"
+pos = "noun"
+source = "proposed"
+root = "German Kasten"
+note = "German loan, adapted."
+
+[[word]]
+en = "barrel"
+an = "fass"
+pos = "noun"
+source = "proposed"
+root = "German Fass"
+note = "German loan, adapted."
+
+[[word]]
+en = "bottle"
+an = "flasche"
+pos = "noun"
+source = "proposed"
+root = "German Flasche"
+note = "German loan, adapted."
+
+[[word]]
+en = "cup"
+an = "becher"
+pos = "noun"
+source = "proposed"
+root = "German Becher"
+note = "German loan, adapted."
+
+[[word]]
+en = "glass"
+an = "glas"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *glasą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "plate"
+an = "teller"
+pos = "noun"
+source = "proposed"
+root = "German Teller"
+note = "German loan, adapted."
+
+[[word]]
+en = "bowl"
+an = "schale"
+pos = "noun"
+source = "proposed"
+root = "German Schale"
+note = "German loan, adapted."
+
+[[word]]
+en = "spoon"
+an = "lepel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "knife"
+an = "messer"
+pos = "noun"
+source = "proposed"
+root = "German Messer"
+note = "German loan, adapted."
+
+[[word]]
+en = "fork"
+an = "gabel"
+pos = "noun"
+source = "proposed"
+root = "German Gabel"
+note = "German loan, adapted."
+
+[[word]]
+en = "pot"
+an = "topf"
+pos = "noun"
+source = "proposed"
+root = "German Topf"
+note = "German loan, adapted."
+
+[[word]]
+en = "kettle"
+an = "kessel"
+pos = "noun"
+source = "proposed"
+root = "German Kessel"
+note = "German loan, adapted."
+
+[[word]]
+en = "oven"
+an = "ōven"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hearth"
+an = "herd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *herþaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "candle"
+an = "kerse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lamp"
+an = "lampe"
+pos = "noun"
+source = "proposed"
+root = "German Lampe"
+note = "German loan, adapted."
+
+[[word]]
+en = "lantern"
+an = "laterne"
+pos = "noun"
+source = "proposed"
+root = "German Laterne"
+note = "German loan, adapted."
+
+[[word]]
+en = "key"
+an = "slōtel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lock"
+an = "schloss"
+pos = "noun"
+source = "proposed"
+root = "German Schloss"
+note = "German loan, adapted."
+
+[[word]]
+en = "bell"
+an = "gloke"
+pos = "noun"
+source = "proposed"
+root = "German Glocke"
+note = "German loan, adapted."
+
+[[word]]
+en = "clock"
+an = "ūr"
+pos = "noun"
+source = "proposed"
+root = "German Uhr"
+note = "German loan, adapted."
+
+[[word]]
+en = "mirror"
+an = "spīgel"
+pos = "noun"
+source = "proposed"
+root = "German Spiegel"
+note = "German loan, adapted."
+
+[[word]]
+en = "pillow"
+an = "kissen"
+pos = "noun"
+source = "proposed"
+root = "German Kissen"
+note = "German loan, adapted."
+
+[[word]]
+en = "blanket"
+an = "deke"
+pos = "noun"
+source = "proposed"
+root = "German Decke"
+note = "German loan, adapted."
+
+[[word]]
+en = "basket"
+an = "korb"
+pos = "noun"
+source = "proposed"
+root = "German Korb"
+note = "German loan, adapted."
+
+[[word]]
+en = "bag"
+an = "sak"
+pos = "noun"
+source = "proposed"
+root = "German Sack"
+note = "German loan, adapted."
+
+[[word]]
+en = "sack"
+an = "sak"
+pos = "noun"
+source = "proposed"
+root = "German Sack"
+note = "German loan, adapted."
+
+[[word]]
+en = "purse"
+an = "būdel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "coin"
+an = "munte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thread"
+an = "drād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "needle"
+an = "nīdla"
+pos = "noun"
+source = "proposed"
+root = "PGmc *nēþlō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cloth"
+an = "tuch"
+pos = "noun"
+source = "proposed"
+root = "German Tuch"
+note = "German loan, adapted."
+
+[[word]]
+en = "linen"
+an = "līn"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *līną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "silk"
+an = "sīde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "leather"
+an = "leder"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *leþrą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "wax"
+an = "wahs"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "paper"
+an = "papīr"
+pos = "noun"
+source = "proposed"
+root = "German Papier"
+note = "German loan, adapted."
+
+[[word]]
+en = "ink"
+an = "tinte"
+pos = "noun"
+source = "proposed"
+root = "German Tinte"
+note = "German loan, adapted."
+
+[[word]]
+en = "pen"
+an = "feder"
+pos = "noun"
+source = "proposed"
+root = "German Feder"
+note = "German loan, adapted."
+
+[[word]]
+en = "quill"
+an = "feder"
+pos = "noun"
+source = "proposed"
+root = "German Feder"
+note = "German loan, adapted."
+
+[[word]]
+en = "picture"
+an = "bild"
+pos = "noun"
+source = "proposed"
+root = "German Bild"
+note = "German loan, adapted."
+
+[[word]]
+en = "painting"
+an = "gemelde"
+pos = "noun"
+source = "proposed"
+root = "German Gemälde"
+note = "German loan, adapted."
+
+[[word]]
+en = "statue"
+an = "statue"
+pos = "noun"
+source = "proposed"
+root = "German Statue"
+note = "German loan, adapted."
+
+[[word]]
+en = "tool"
+an = "werktūg"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hammer"
+an = "hamar"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hamaraz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "axe"
+an = "aks"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "saw"
+an = "sege"
+pos = "noun"
+source = "proposed"
+root = "German Säge"
+note = "German loan, adapted."
+
+[[word]]
+en = "nail"
+an = "nagel"
+pos = "noun"
+source = "proposed"
+root = "PGmc *naglaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "spade"
+an = "spaten"
+pos = "noun"
+source = "proposed"
+root = "German Spaten"
+note = "German loan, adapted."
+
+[[word]]
+en = "plough"
+an = "pflug"
+pos = "noun"
+source = "proposed"
+root = "German Pflug"
+note = "German loan, adapted."
+
+[[word]]
+en = "plow"
+an = "pflug"
+pos = "noun"
+source = "proposed"
+root = "German Pflug"
+note = "German loan, adapted."
+
+[[word]]
+en = "wheel"
+an = "wēl"
+pos = "noun"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "cart"
+an = "karre"
+pos = "noun"
+source = "proposed"
+root = "German Karre"
+note = "German loan, adapted."
+
+[[word]]
+en = "wagon"
+an = "wagen"
+pos = "noun"
+source = "proposed"
+root = "German Wagen"
+note = "German loan, adapted."
+
+[[word]]
+en = "carriage"
+an = "kutsche"
+pos = "noun"
+source = "proposed"
+root = "German Kutsche"
+note = "German loan, adapted."
+
+[[word]]
+en = "coach"
+an = "kutsche"
+pos = "noun"
+source = "proposed"
+root = "German Kutsche"
+note = "German loan, adapted."
+
+[[word]]
+en = "saddle"
+an = "sadul"
+pos = "noun"
+source = "proposed"
+root = "PGmc *sadulaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ladder"
+an = "lēdra"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hlaidrō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "net"
+an = "nett"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "hook"
+an = "hōk"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hōkaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "chain"
+an = "kette"
+pos = "noun"
+source = "proposed"
+root = "German Kette"
+note = "German loan, adapted."
+
+[[word]]
+en = "ring"
+an = "ring"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hringaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "crown"
+an = "krone"
+pos = "noun"
+source = "proposed"
+root = "German Krone"
+note = "German loan, adapted."
+
+[[word]]
+en = "throne"
+an = "tron"
+pos = "noun"
+source = "proposed"
+root = "German Thron"
+note = "German loan, adapted."
+
+[[word]]
+en = "sceptre"
+an = "septer"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "scepter"
+an = "septer"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "meat"
+an = "flēsch"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "flesh"
+an = "flēsch"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "butter"
+an = "butter"
+pos = "noun"
+source = "proposed"
+root = "German Butter"
+note = "German loan, adapted."
+
+[[word]]
+en = "cheese"
+an = "kēse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "milk"
+an = "melk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "honey"
+an = "hunig"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sugar"
+an = "sukker"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "porridge"
+an = "brī"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "soup"
+an = "suppe"
+pos = "noun"
+source = "proposed"
+root = "German Suppe"
+note = "German loan, adapted."
+
+[[word]]
+en = "sausage"
+an = "wurst"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ham"
+an = "schinke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pork"
+an = "swīnsflēsch"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "beef"
+an = "rindflēsch"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mutton"
+an = "schēpsflēsch"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "potato"
+an = "kartuffel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cabbage"
+an = "kōl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "onion"
+an = "sipel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bean"
+an = "bōna"
+pos = "noun"
+source = "proposed"
+root = "PGmc *baunō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "pea"
+an = "erwt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pear"
+an = "bēre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "plum"
+an = "plūme"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cherry"
+an = "kersbēre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "grape"
+an = "wīndrūve"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "vinegar"
+an = "etik"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pepper"
+an = "peper"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "spice"
+an = "krūd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mustard"
+an = "mostert"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "flour"
+an = "mēl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dough"
+an = "dēg"
+pos = "noun"
+source = "proposed"
+root = "PGmc *daigaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cake"
+an = "kōken"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "biscuit"
+an = "schipsbrōd"
+pos = "noun"
+source = "proposed"
+note = "Ship's biscuit: 'ship-bread'. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hardtack"
+an = "schipsbrōd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rum"
+an = "rum"
+pos = "noun"
+source = "proposed"
+root = "German Rum"
+note = "German loan, adapted."
+
+[[word]]
+en = "brandy"
+an = "brandewīn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "gin"
+an = "jenever"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ale"
+an = "alu"
+pos = "noun"
+source = "proposed"
+root = "PGmc *alu"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "tea"
+an = "tē"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "chocolate"
+an = "schokolade"
+pos = "noun"
+source = "proposed"
+root = "German Schokolade"
+note = "German loan, adapted."
+
+[[word]]
+en = "meal"
+an = "mīl"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *mēlą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "breakfast"
+an = "morgenkost"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dinner"
+an = "middagsmāl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "supper"
+an = "āvendmāl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "feast"
+an = "fest"
+pos = "noun"
+source = "proposed"
+root = "German Fest"
+note = "German loan, adapted."
+
+[[word]]
+en = "hunger"
+an = "hunger"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hungruz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "thirst"
+an = "durst"
+pos = "noun"
+source = "proposed"
+root = "PGmc *þurstuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "taste"
+an = "smak"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "body"
+an = "līf"
+pos = "noun"
+source = "proposed"
+note = "Also 'life' (lif in the doc's prayer). Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "face"
+an = "gesicht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hair"
+an = "hār"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "beard"
+an = "bard"
+pos = "noun"
+source = "proposed"
+root = "PGmc *bardaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ear"
+an = "ōr"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "nose"
+an = "nasa"
+pos = "noun"
+source = "proposed"
+root = "PGmc *nasō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "lip"
+an = "lep"
+pos = "noun"
+source = "proposed"
+root = "PGmc *lepaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "tongue"
+an = "tung"
+pos = "noun"
+source = "proposed"
+root = "PGmc *tungaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "neck"
+an = "nak"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hnakkaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "throat"
+an = "kēle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shoulder"
+an = "schulder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "back"
+an = "rūg"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hrugaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "breast"
+an = "brust"
+pos = "noun"
+source = "proposed"
+root = "PGmc *brusts"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "belly"
+an = "buk"
+pos = "noun"
+source = "proposed"
+root = "PGmc *bukaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "stomach"
+an = "mage"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lung"
+an = "lunga"
+pos = "noun"
+source = "proposed"
+root = "PGmc *lungǭ"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "liver"
+an = "libra"
+pos = "noun"
+source = "proposed"
+root = "PGmc *librō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "bowel"
+an = "darm"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "leg"
+an = "bēn"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *bainą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "toe"
+an = "tōn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "heel"
+an = "hōhil"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hōhilaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "thumb"
+an = "dūma"
+pos = "noun"
+source = "proposed"
+root = "PGmc *þūmô"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "skin"
+an = "hūd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "brain"
+an = "hirn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "skull"
+an = "schedel"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rib"
+an = "ribbe"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "wound"
+an = "wunda"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wundō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "scar"
+an = "schramme"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sickness"
+an = "sūke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "illness"
+an = "krankhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fever"
+an = "fēver"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "plague"
+an = "pest"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pain"
+an = "pīne"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tear"
+an = "trāne"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sweat"
+an = "swēt"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *swaitą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "breath"
+an = "ādem"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dream"
+an = "drōm"
+pos = "noun"
+source = "proposed"
+root = "PGmc *draumaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "voice"
+an = "stemme"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "freedom"
+an = "frīhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "liberty"
+an = "frīhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "truth"
+an = "wārhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "faith"
+an = "glōve"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "belief"
+an = "glōve"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hope"
+an = "hōpe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hate"
+an = "hat"
+pos = "noun"
+source = "proposed"
+root = "PGmc *hataz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "anger"
+an = "wōd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wōþuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "wrath"
+an = "wōd"
+pos = "noun"
+source = "proposed"
+root = "PGmc *wōþuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "joy"
+an = "frōde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sorrow"
+an = "surga"
+pos = "noun"
+source = "proposed"
+root = "PGmc *surgō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "grief"
+an = "rūe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shame"
+an = "skama"
+pos = "noun"
+source = "proposed"
+root = "PGmc *skamō"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "pride"
+an = "stolt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "courage"
+an = "mōd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "danger"
+an = "gefār"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "power"
+an = "macht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "might"
+an = "macht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "weakness"
+an = "swakhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wisdom"
+an = "wīshēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "knowledge"
+an = "wetenschap"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "skill"
+an = "kunst"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "art"
+an = "kunst"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "science"
+an = "wetenschap"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "reason"
+an = "verstand"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mind"
+an = "gemōd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thought"
+an = "gedanke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "idea"
+an = "idē"
+pos = "noun"
+source = "proposed"
+root = "German Idee"
+note = "German loan, adapted."
+
+[[word]]
+en = "memory"
+an = "gedechtnis"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "soul"
+an = "sēl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "spirit"
+an = "gēst"
+pos = "noun"
+source = "proposed"
+root = "PGmc *gaistaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ghost"
+an = "gēst"
+pos = "noun"
+source = "proposed"
+root = "PGmc *gaistaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "heaven"
+an = "himin"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hell"
+an = "helle"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sin"
+an = "sunde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grace"
+an = "genāde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "blessing"
+an = "segen"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mercy"
+an = "genāde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "justice"
+an = "gerechtichēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "duty"
+an = "plicht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "service"
+an = "dēnst"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "loyalty"
+an = "trūe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fame"
+an = "rōm"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "treaty"
+an = "verdrag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "alliance"
+an = "bund"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "union"
+an = "bund"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rebellion"
+an = "upstand"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "uprising"
+an = "upstand"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mutiny"
+an = "meuterī"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "treason"
+an = "verrād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "betrayal"
+an = "verrād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "crime"
+an = "misdād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "punishment"
+an = "strafe"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "debt"
+an = "schuld"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tax"
+an = "schat"
+pos = "noun"
+source = "proposed"
+note = "Old word for a levy, like Dutch schatting. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "toll"
+an = "tol"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "price"
+an = "pris"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wage"
+an = "lōn"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "profit"
+an = "winst"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "loss"
+an = "verlust"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wealth"
+an = "rīkdōm"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "poverty"
+an = "armōd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "luck"
+an = "luk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fate"
+an = "wurd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "end"
+an = "ende"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "beginning"
+an = "anfang"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "start"
+an = "anfang"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cause"
+an = "orsāke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "question"
+an = "frāge"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "answer"
+an = "antwort"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "news"
+an = "tīding"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "story"
+an = "geschichte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "history"
+an = "geschichte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tale"
+an = "saga"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "saga"
+an = "saga"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "speech"
+an = "sprāke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "language"
+an = "sprāk"
+pos = "noun"
+source = "proposed"
+note = "As in Andurnsprāk. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "writing"
+an = "schrift"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "custom"
+an = "sede"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "manner"
+an = "wīse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thing"
+an = "ding"
+pos = "noun"
+gender = "neuter"
+source = "proposed"
+root = "PGmc *þingą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "matter"
+an = "sāke"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "labour"
+an = "arbayd"
+pos = "noun"
+source = "proposed"
+note = "From the doc's prayer: arbayden. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "labor"
+an = "arbayd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "game"
+an = "spil"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "play"
+an = "spil"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sport"
+an = "spil"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dance"
+an = "dans"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "music"
+an = "musīk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "journey"
+an = "reise"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "voyage"
+an = "sēreise"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "trip"
+an = "reise"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "promise"
+an = "belofte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ask"
+an = "frāgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "answer"
+an = "antwortē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "begin"
+an = "beginnē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *beginnaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "start"
+an = "beginnē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *beginnaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "end"
+an = "endē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "finish"
+an = "endē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "stop"
+an = "haltē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "leave"
+an = "verlātē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "stay"
+an = "blīvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "remain"
+an = "blīvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wait"
+an = "wachtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "look"
+an = "kīkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "show"
+an = "tōnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hide"
+an = "hūdē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *hūdijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "seek"
+an = "sōkē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *sōkijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "search"
+an = "sōkē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *sōkijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "learn"
+an = "lērnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "teach"
+an = "lērē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *laizijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "understand"
+an = "verstandē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "believe"
+an = "glōvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hope"
+an = "hōpē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wish"
+an = "wunschē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "need"
+an = "brūkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "use"
+an = "brūkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "try"
+an = "versōkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dare"
+an = "wagē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hate"
+an = "hatē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *hatōną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "forgive"
+an = "vergivē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "forget"
+an = "vergetē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "remember"
+an = "gedenkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mean"
+an = "mēnē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *mainijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "tell"
+an = "tālē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *taljaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "count"
+an = "tālē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *taljaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "talk"
+an = "sprākē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shout"
+an = "schrīē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cry"
+an = "grītē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *grētaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "weep"
+an = "grītē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *grētaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "laugh"
+an = "lahē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *hlahjaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "smile"
+an = "smilē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pray"
+an = "bedē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bless"
+an = "segnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "swear"
+an = "swārē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *swarjaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "curse"
+an = "flōkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "greet"
+an = "begrōtē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *grōtijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "thank"
+an = "dankē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "praise"
+an = "lōvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "promise"
+an = "belōvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "obey"
+an = "gehorchē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "forbid"
+an = "verbīdē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "allow"
+an = "erlōvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "choose"
+an = "kīsē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *keusaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "decide"
+an = "beslūtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pay"
+an = "betalē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "owe"
+an = "schuldē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cost"
+an = "kostē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "earn"
+an = "verdīnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lend"
+an = "lēnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "borrow"
+an = "borgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rob"
+an = "rōvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "get"
+an = "krīgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "receive"
+an = "krīgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pull"
+an = "trekkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "push"
+an = "stōtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "throw"
+an = "werpē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "catch"
+an = "fangē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hit"
+an = "slāē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "strike"
+an = "slāē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "beat"
+an = "slāē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "kill"
+an = "dōdē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "die"
+an = "stervē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dwell"
+an = "wōnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rise"
+an = "rīsē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *rīsaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "walk"
+an = "wanderē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "climb"
+an = "klimmē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "jump"
+an = "springē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dance"
+an = "dansē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "row"
+an = "rōē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *rōaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "steer"
+an = "stīrē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *steurijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "arrive"
+an = "ankommē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "depart"
+an = "afreisē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "travel"
+an = "reisē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "flee"
+an = "flīē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "escape"
+an = "entkommē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "chase"
+an = "jāgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hunt"
+an = "jāgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "guard"
+an = "wachtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "protect"
+an = "schūtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shoot"
+an = "schītē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *skeutaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "load"
+an = "lādē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "aim"
+an = "mikē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "conquer"
+an = "erōverē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "surrender"
+an = "overgivē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "capture"
+an = "fangē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wound"
+an = "wundē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *wundōną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cook"
+an = "kokē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bake"
+an = "bakē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *bakaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "brew"
+an = "brouē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "taste"
+an = "smakē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "smell"
+an = "rūkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "feel"
+an = "fōlē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "touch"
+an = "rōrē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grow"
+an = "wahsē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *wahsijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "plant"
+an = "plantē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sow"
+an = "sīē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *sēaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "reap"
+an = "arnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "harvest"
+an = "arnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dig"
+an = "gravē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cut"
+an = "snīdē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "break"
+an = "brekē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *brekaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "fix"
+an = "makē"
+pos = "verb"
+source = "proposed"
+note = "Same as make, as in 'make good'. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "repair"
+an = "flikkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "create"
+an = "schapē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "weave"
+an = "wefē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *webaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "sew"
+an = "nēgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "clean"
+an = "rēnigē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fill"
+an = "fullē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *fulljaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "empty"
+an = "lēgē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pour"
+an = "gētē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lock"
+an = "slūtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "measure"
+an = "mētē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "weigh"
+an = "wēgē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *weganą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "change"
+an = "wesselē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "turn"
+an = "wendē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "move"
+an = "bewegē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "shake"
+an = "schuddē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hang"
+an = "hangē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *hanganą"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "lay"
+an = "leggē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "set"
+an = "settē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "put"
+an = "settē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "place"
+an = "settē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "gather"
+an = "sammelē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "join"
+an = "verbindē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bind"
+an = "bindē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *bindaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "tie"
+an = "bindē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *bindaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "save"
+an = "reddē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rescue"
+an = "reddē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "heal"
+an = "hēlē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *hailijaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "rest"
+an = "rustē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dream"
+an = "drōmē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "play"
+an = "spilē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "draw"
+an = "tēkenē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "paint"
+an = "mālē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "print"
+an = "drukkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "deliver"
+an = "levērē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "belong"
+an = "hōrē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "seem"
+an = "schīnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "become"
+an = "werdē"
+pos = "verb"
+source = "proposed"
+root = "PGmc *werþaną"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "happen"
+an = "geschēē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "suffer"
+an = "līdē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "reign"
+an = "herschē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "crown"
+an = "krōnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "large"
+an = "grōt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "huge"
+an = "ūtgrōt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tiny"
+an = "līt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "little"
+an = "līt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "low"
+an = "lēg"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tall"
+an = "lang"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "broad"
+an = "brēd"
+pos = "adj"
+source = "proposed"
+root = "PGmc *braidaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "narrow"
+an = "nār"
+pos = "adj"
+source = "proposed"
+root = "PGmc *narwaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "thick"
+an = "dik"
+pos = "adj"
+source = "proposed"
+root = "PGmc *þikuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "thin"
+an = "dun"
+pos = "adj"
+source = "proposed"
+root = "PGmc *þunnuz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "heavy"
+an = "swār"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fat"
+an = "fet"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lean"
+an = "mager"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "round"
+an = "rund"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "flat"
+an = "plat"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sharp"
+an = "skarp"
+pos = "adj"
+source = "proposed"
+note = "As in skarpskōtar. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "blunt"
+an = "stump"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "soft"
+an = "sacht"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "smooth"
+an = "slicht"
+pos = "adj"
+source = "proposed"
+root = "PGmc *slihtaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "rough"
+an = "rūch"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "straight"
+an = "recht"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "crooked"
+an = "krum"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "empty"
+an = "lēdich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "wet"
+an = "nat"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "clean"
+an = "rēn"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dirty"
+an = "smutsich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hot"
+an = "hēt"
+pos = "adj"
+source = "proposed"
+root = "PGmc *haitaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "cool"
+an = "kūl"
+pos = "adj"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "fresh"
+an = "frisk"
+pos = "adj"
+source = "proposed"
+root = "PGmc *friskaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "raw"
+an = "rā"
+pos = "adj"
+source = "proposed"
+root = "PGmc *hrawaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ripe"
+an = "rīp"
+pos = "adj"
+source = "proposed"
+root = "PGmc *rīpiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "rotten"
+an = "verfūlt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "sour"
+an = "sūr"
+pos = "adj"
+source = "proposed"
+root = "PGmc *sūraz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "salty"
+an = "salt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "quiet"
+an = "stil"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "still"
+an = "stil"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "silent"
+an = "stil"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "calm"
+an = "stil"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wild"
+an = "wild"
+pos = "adj"
+source = "proposed"
+root = "PGmc *wilþiz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "tame"
+an = "tām"
+pos = "adj"
+source = "proposed"
+root = "PGmc *tamaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "proud"
+an = "stolt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "humble"
+an = "dēmōdich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "kind"
+an = "gūdich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cruel"
+an = "grim"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "grim"
+an = "grim"
+pos = "adj"
+source = "proposed"
+root = "PGmc *grimmaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "angry"
+an = "wrēd"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sad"
+an = "drōvich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "glad"
+an = "glād"
+pos = "adj"
+source = "proposed"
+root = "PGmc *gladaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "merry"
+an = "frōlik"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "afraid"
+an = "bange"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "bold"
+an = "kōn"
+pos = "adj"
+source = "proposed"
+note = "Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "cowardly"
+an = "fēge"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "loyal"
+an = "trūe"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "true"
+an = "wārhaft"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "false"
+an = "falsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wrong"
+an = "unrecht"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "honest"
+an = "ērlik"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sacred"
+an = "hēlig"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "blessed"
+an = "gesegnet"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "evil"
+an = "uvil"
+pos = "adj"
+source = "proposed"
+root = "PGmc *ubilaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "wicked"
+an = "uvil"
+pos = "adj"
+source = "proposed"
+root = "PGmc *ubilaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "clever"
+an = "klōk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "foolish"
+an = "dumm"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "stupid"
+an = "dumm"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "mad"
+an = "dull"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sick"
+an = "sīk"
+pos = "adj"
+source = "proposed"
+root = "PGmc *seukaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "ill"
+an = "krank"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "healthy"
+an = "gesund"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "alive"
+an = "levendich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "asleep"
+an = "slāpend"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "awake"
+an = "wakker"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tired"
+an = "mōde"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hungry"
+an = "hungrich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thirsty"
+an = "dorstich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "busy"
+an = "drok"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ready"
+an = "berēd"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "able"
+an = "bekwām"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "royal"
+an = "kuninglik"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "common"
+an = "gemēn"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "public"
+an = "openbār"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "secret"
+an = "hēmlik"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hidden"
+an = "verborgen"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "known"
+an = "bekend"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "famous"
+an = "berōmd"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "foreign"
+an = "fremd"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "strange"
+an = "fremd"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "same"
+an = "sām"
+pos = "adj"
+source = "proposed"
+root = "PGmc *samaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "other"
+an = "ander"
+pos = "adj"
+source = "proposed"
+note = "Related to anders (second). Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "whole"
+an = "hēl"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "half"
+an = "half"
+pos = "adj"
+source = "proposed"
+root = "PGmc *halbaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "every"
+an = "elk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "each"
+an = "elk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "many"
+an = "mennich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "much"
+an = "fēl"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "few"
+an = "wēnich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "enough"
+an = "genōch"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "last"
+an = "lest"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "next"
+an = "nēgst"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "early"
+an = "frōch"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "late"
+an = "lāte"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "easy"
+an = "makklik"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "difficult"
+an = "swār"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dangerous"
+an = "gefērlik"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "safe"
+an = "sēker"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sure"
+an = "sēker"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "certain"
+an = "sēker"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "important"
+an = "wichtich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dear"
+an = "lēv"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cheap"
+an = "billik"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "expensive"
+an = "dūr"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "precious"
+an = "kostbār"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "golden"
+an = "gulden"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wooden"
+an = "hulten"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "yellow"
+an = "gēl"
+pos = "adj"
+source = "proposed"
+root = "PGmc *gelwaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "brown"
+an = "brūn"
+pos = "adj"
+source = "proposed"
+root = "PGmc *brūnaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "grey"
+an = "grī"
+pos = "adj"
+source = "proposed"
+root = "PGmc *grēwaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "gray"
+an = "grī"
+pos = "adj"
+source = "proposed"
+root = "PGmc *grēwaz"
+note = "Generated from Proto-Germanic by the doc's rules."
+
+[[word]]
+en = "purple"
+an = "purpur"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pale"
+an = "blek"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "blond"
+an = "blond"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "northern"
+an = "nordsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "southern"
+an = "sūdsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "eastern"
+an = "ōstsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "western"
+an = "westsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "german"
+an = "dūtsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "french"
+an = "franssk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "english"
+an = "englisk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "danish"
+an = "densk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "swedish"
+an = "swēdsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "dutch"
+an = "nēderlandsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "russian"
+an = "russisk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "spanish"
+an = "spānsk"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hour"
+an = "stunde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "minute"
+an = "minūt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "moment"
+an = "ōgenblik"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "noon"
+an = "middag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "midnight"
+an = "middernacht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "month"
+an = "mānd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "season"
+an = "tīd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "century"
+an = "jārhundert"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "age"
+an = "alder"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "monday"
+an = "mānedag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tuesday"
+an = "dīsdag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "wednesday"
+an = "wōnsdag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thursday"
+an = "donnersdag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "friday"
+an = "frīdag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "saturday"
+an = "sunnāvend"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sunday"
+an = "sunnendag"
+pos = "noun"
+source = "proposed"
+note = "'Sun-day', fitting the Sunman. Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "january"
+an = "januār"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "february"
+an = "februār"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "july"
+an = "julī"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "june"
+an = "junī"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "holiday"
+an = "hēligdag"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "again"
+an = "wēder"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "also"
+an = "ōk"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "too"
+an = "ōk"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "only"
+an = "allēn"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "alone"
+an = "allēn"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "very"
+an = "sēr"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "almost"
+an = "bīnā"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "already"
+an = "alrēde"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words. Changed by hand to avoid a clash with another word."
+
+[[word]]
+en = "soon"
+an = "bald"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "later"
+an = "lāter"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "once"
+an = "ēnmāl"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "twice"
+an = "twēmāl"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sometimes"
+an = "somtīds"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "everywhere"
+an = "overal"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "somewhere"
+an = "ergens"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "nowhere"
+an = "nergens"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "away"
+an = "weg"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "back"
+an = "trūg"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "forward"
+an = "vorwārts"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "together"
+an = "tōsamen"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "perhaps"
+an = "mābē"
+pos = "adv"
+source = "proposed"
+note = "Doc: mābē (maybe). Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "indeed"
+an = "wārlik"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "truly"
+an = "wārlik"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "well"
+an = "wol"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "badly"
+an = "ful"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "up"
+an = "up"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "down"
+an = "dāl"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "out"
+an = "ūt"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "inside"
+an = "binnen"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "outside"
+an = "būten"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "below"
+an = "unden"
+pos = "adv"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "eleven"
+an = "elven"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "twelve"
+an = "twelf"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thirteen"
+an = "drītīen"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fourteen"
+an = "fīrtīen"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fifteen"
+an = "fīftīen"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sixteen"
+an = "sehtīen"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "seventeen"
+an = "sibuntīen"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "eighteen"
+an = "āhttīen"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "nineteen"
+an = "niguntīen"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "twenty"
+an = "twintich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thirty"
+an = "drītich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "forty"
+an = "fīrtich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fifty"
+an = "fīftich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sixty"
+an = "sehtich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "seventy"
+an = "sibuntich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "eighty"
+an = "āhtich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ninety"
+an = "niguntich"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "hundred"
+an = "hundert"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "thousand"
+an = "dūsend"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "million"
+an = "miljōn"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "third"
+an = "dridde"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fourth"
+an = "fīrde"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fifth"
+an = "fīfte"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sixth"
+an = "sehte"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "seventh"
+an = "sibunde"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "eighth"
+an = "āhte"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "ninth"
+an = "nigunde"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "tenth"
+an = "tīende"
+pos = "num"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "near"
+an = "bī"
+pos = "prep"
+source = "proposed"
+note = "Low German bi (by, near). Proposed function word, modelled on Low German."
+
+[[word]]
+en = "by"
+an = "bī"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "at"
+an = "bī"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "beside"
+an = "bī"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "against"
+an = "tegen"
+pos = "prep"
+source = "proposed"
+note = "LG tegen. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "for"
+an = "fōr"
+pos = "prep"
+source = "proposed"
+note = "LG för. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "through"
+an = "dor"
+pos = "prep"
+source = "proposed"
+note = "LG dör. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "between"
+an = "twisken"
+pos = "prep"
+source = "proposed"
+note = "LG twischen; PGmc *twiskaz. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "behind"
+an = "achter"
+pos = "prep"
+source = "proposed"
+note = "LG achter. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "before"
+an = "vōr"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "after"
+an = "nā"
+pos = "prep"
+source = "proposed"
+note = "LG na. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "around"
+an = "rund"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "across"
+an = "over"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "along"
+an = "langs"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "among"
+an = "mank"
+pos = "prep"
+source = "proposed"
+note = "LG mank. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "until"
+an = "bet"
+pos = "prep"
+source = "proposed"
+note = "LG bet. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "since"
+an = "sīd"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "during"
+an = "wārend"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "about"
+an = "umme"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "into"
+an = "in"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "upon"
+an = "up"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "beyond"
+an = "hinder"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "within"
+an = "binnen"
+pos = "prep"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "then"
+an = "dan"
+pos = "adv"
+source = "proposed"
+note = "Same spelling as dan (because) in the doc. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "than"
+an = "as"
+pos = "conj"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "so"
+an = "sō"
+pos = "adv"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "while"
+an = "wīl"
+pos = "conj"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "although"
+an = "ōfschōn"
+pos = "conj"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "unless"
+an = "ūtgenōmen"
+pos = "conj"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "either"
+an = "ēder"
+pos = "conj"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "neither"
+an = "nōch"
+pos = "conj"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "nor"
+an = "nōch"
+pos = "conj"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "yet"
+an = "noch"
+pos = "adv"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "ever"
+an = "ōit"
+pos = "adv"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "far"
+an = "fēr"
+pos = "adv"
+source = "proposed"
+note = "PGmc *ferra. Proposed function word, modelled on Low German."
+
+[[word]]
+en = "more"
+an = "mēr"
+pos = "adv"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "most"
+an = "mēst"
+pos = "adv"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "less"
+an = "min"
+pos = "adv"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "least"
+an = "minst"
+pos = "adv"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "some"
+an = "som"
+pos = "det"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "any"
+an = "jenich"
+pos = "det"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "no one"
+an = "nēmand"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "nobody"
+an = "nēmand"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "someone"
+an = "ēnīr"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "everyone"
+an = "elkēn"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "everybody"
+an = "elkēn"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "nothing"
+an = "nicht"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "something"
+an = "wat"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "everything"
+an = "al"
+pos = "noun"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "which"
+an = "welk"
+pos = "wh"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "whose"
+an = "wēns"
+pos = "wh"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "how much"
+an = "hū fēl"
+pos = "wh"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "how many"
+an = "hū mennich"
+pos = "wh"
+source = "proposed"
+note = "Proposed function word, modelled on Low German."
+
+[[word]]
+en = "way"
+an = "weg"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "group"
+an = "grupp"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "problem"
+an = "problēm"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "part"
+an = "dēl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "case"
+an = "fal"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "number"
+an = "tal"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "point"
+an = "punt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "area"
+an = "gebēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "fact"
+an = "feit"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "lot"
+an = "lot"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "side"
+an = "kant"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "member"
+an = "lidmāt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "president"
+an = "president"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "parent"
+an = "older"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "level"
+an = "hōchde"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "office"
+an = "amt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "health"
+an = "gesundhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "result"
+an = "ūtkomst"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "air"
+an = "luft"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "force"
+an = "gewalt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "education"
+an = "bildung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "plan"
+an = "plān"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "college"
+an = "kollegium"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "interest"
+an = "interesse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "experience"
+an = "erfārung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "effect"
+an = "werking"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "class"
+an = "klasse"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "care"
+an = "sorge"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "rate"
+an = "tarīf"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "report"
+an = "berecht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "decision"
+an = "beslut"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "view"
+an = "utsicht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "difference"
+an = "underschēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "value"
+an = "wērd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "action"
+an = "dād"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "model"
+an = "model"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "society"
+an = "gesellschap"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "position"
+an = "stellung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "record"
+an = "register"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "space"
+an = "rūmte"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "form"
+an = "form"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "event"
+an = "geschēnis"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "official"
+an = "amtman"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "centre"
+an = "middelpunt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "center"
+an = "middelpunt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "couple"
+an = "pār"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pair"
+an = "pār"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "project"
+an = "upset"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "activity"
+an = "werksamhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "oil"
+an = "ōlie"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "situation"
+an = "lāge"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "industry"
+an = "fliet"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "figure"
+an = "gestalt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "image"
+an = "bild"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "piece"
+an = "stuk"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "product"
+an = "ūtkomst"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "test"
+an = "prōve"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "support"
+an = "stut"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "step"
+an = "stap"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "type"
+an = "sort"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sort"
+an = "sort"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "attention"
+an = "acht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "source"
+an = "bron"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "organization"
+an = "ordnung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "evidence"
+an = "bewīs"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "proof"
+an = "bewīs"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "population"
+an = "befolkung"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "unit"
+an = "enhēd"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "control"
+an = "gewalt"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "sense"
+an = "sin"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "process"
+an = "gang"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "purpose"
+an = "dōl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "goal"
+an = "dōl"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "chance"
+an = "kans"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "choice"
+an = "kēre"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "example"
+an = "bīspil"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "kid"
+an = "kind"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "police"
+an = "wacht"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "study"
+an = "studie"
+pos = "noun"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "include"
+an = "inslūtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "continue"
+an = "fortsettē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "spend"
+an = "ūtgēvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "offer"
+an = "anbēdē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "consider"
+an = "bedenkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "appear"
+an = "verschīnē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "expect"
+an = "verwachtē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "reach"
+an = "rēkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "suggest"
+an = "vōrslāē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "raise"
+an = "upheffē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "pass"
+an = "passērē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "require"
+an = "fordrē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "return"
+an = "wēderkommē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "explain"
+an = "verklārē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "develop"
+an = "entwikkelē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "agree"
+an = "instemmē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "produce"
+an = "makē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "cover"
+an = "dekkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "listen"
+an = "hōrkē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "realize"
+an = "insēē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "involve"
+an = "bedrapē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "increase"
+an = "vermērē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "drive"
+an = "drīvē"
+pos = "verb"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "different"
+an = "verschēden"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "clear"
+an = "klār"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "special"
+an = "besunder"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "real"
+an = "echt"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "best"
+an = "best"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "better"
+an = "beter"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "worse"
+an = "slechter"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "worst"
+an = "slechtst"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "correct"
+an = "richtich"
+pos = "adj"
+source = "proposed"
+note = "Proposed form, modelled on Low German or built from known words."
+
+[[word]]
+en = "right"
+an = "recht"
+pos = "adj"
+source = "proposed"
+note = "Correct; also the right-hand side. Proposed form, modelled on Low German."
