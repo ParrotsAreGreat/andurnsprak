@@ -539,7 +539,9 @@ pos = "noun"
 [[word]]
 en = "sun"
 an = "sunne"
+variants = ["sōl"]
 pos = "noun"
+note = "Sōl is also used (Sōlmark, the church)."
 
 [[word]]
 en = "sea"
@@ -585,7 +587,7 @@ en = "sunman"
 an = "Sunman"
 variants = ["Sūnmann", "Sunmann"]
 pos = "name"
-note = "'Sun-man'. O Sunman, lichtes herre."
+note = "Andour's god, the Sun-man. O Sunman, lichtes herre."
 
 [[word]]
 en = "landscape"
@@ -1085,9 +1087,10 @@ note = "Canon rank from the navy Discord roles."
 [[word]]
 en = "commander"
 an = "kommander"
+variants = ["commandeur", "kommandōr"]
 pos = "noun"
 source = "promoted"
-note = "Canon rank from the navy Discord roles."
+note = "Canon rank from the navy Discord roles. Commandeur (orders) and Kommandōr (army) are regional spellings."
 
 [[word]]
 en = "captain"
@@ -1779,7 +1782,7 @@ an = "hōchmarshal"
 pos = "noun"
 source = "promoted"
 date = "2026-12-08"
-note = "Canon, from the army Discord roles."
+note = "Confirmed: high marshal. Canon, from the army Discord roles."
 
 [[word]]
 en = "marshal"
@@ -2101,6 +2104,15 @@ pos = "adj"
 source = "promoted"
 date = "2026-12-08"
 note = "From I. Markgrafjal Grenādaren. Canon, from the army Discord roles."
+
+[[word]]
+en = "second"
+an = "anders"
+pos = "adj"
+variants = ["anderes"]
+source = "promoted"
+date = "2026-12-10"
+note = "Ordinal, as in Anders Armēcorps (Second Army Corps). In ranks the doc's twē- is used: twēlūtenant. Canon, from the army Discord roles."
 
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
@@ -2705,13 +2717,6 @@ source = "promoted"
 date = "2026-12-07"
 
 [[word]]
-en = "fusilier"
-an = "fusiljar"
-pos = "noun"
-source = "promoted"
-date = "2026-12-07"
-
-[[word]]
 en = "cardinal"
 an = "kardināl"
 pos = "noun"
@@ -2728,13 +2733,6 @@ date = "2026-12-07"
 [[word]]
 en = "priest"
 an = "prest"
-pos = "noun"
-source = "promoted"
-date = "2026-12-07"
-
-[[word]]
-en = "sun"
-an = "sōl"
 pos = "noun"
 source = "promoted"
 date = "2026-12-07"
