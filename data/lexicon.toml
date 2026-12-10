@@ -2219,6 +2219,14 @@ source = "promoted"
 date = "2026-12-10"
 note = "Ares Ahlgrim, the High King: in lore he unified the Andouran Isles, and he is the patron saint (Saint Ares)."
 
+[[word]]
+en = "malfeasance"
+an = "mālvesk"
+pos = "noun"
+source = "promoted"
+date = "2026-12-10"
+note = "What Andour fights its holy war against: anything non-Andouran."
+
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
 
@@ -12361,12 +12369,6 @@ pos = "verb"
 source = "proposed"
 note = "Low German plastern."
 
-[[word]]
-en = "malfeasance"
-an = "ūnhēl"
-pos = "noun"
-source = "proposed"
-note = "What Andour fights its holy war against: anything un-Andouran. ūn- + hēl (whole, holy), like German Unheil. PROVISIONAL choice, see the chat for alternatives."
 
 [[word]]
 en = "patron saint"
