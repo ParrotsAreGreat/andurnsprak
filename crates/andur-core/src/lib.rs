@@ -102,6 +102,8 @@ pub enum VerbForm {
     Past(Person),
     Infinitive,
     Participle,
+    /// Command form: the bare stem, as in the doc's prayer (giv, lat, hald, bring).
+    Imperative,
 }
 
 pub struct Andur {
@@ -458,6 +460,11 @@ impl Andur {
         let base = w.an.clone();
         match vf {
             VerbForm::Infinitive => (base, None),
+            // givē → giv, as in the doc's prayer "Giv uns kraft"; one-syllable verbs stay (sē, bring).
+            VerbForm::Imperative => match base.strip_suffix('ē') {
+                Some(stem) if text::syllables(&base) >= 2 => (stem.to_string(), None),
+                _ => (base, None),
+            },
             VerbForm::Participle => (
                 w.participle
                     .clone()
@@ -500,7 +507,7 @@ impl Andur {
     pub fn be(&self, vf: VerbForm) -> (String, Option<&'static str>) {
         let b = &self.grammar.be;
         match vf {
-            VerbForm::Infinitive => (b.infinitive.clone(), Some("be-paradigm")),
+            VerbForm::Infinitive | VerbForm::Imperative => (b.infinitive.clone(), Some("be-paradigm")),
             VerbForm::Participle => (b.participle.clone(), Some("be-past")),
             VerbForm::Past(_) => (b.past.clone(), Some("be-past")),
             VerbForm::Present(p) => {

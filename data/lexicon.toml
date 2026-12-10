@@ -2194,6 +2194,31 @@ source = "promoted"
 date = "2026-12-10"
 note = "Spelling used in 53. Grōnfeld Rengars; the doc writes Grōnsfeld."
 
+[[word]]
+en = "ahlgrim"
+an = "Ahlgrim"
+variants = ["Alghrim", "Ahlgrimm"]
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "The imperial family of Andour. Spelled Ahlgrim in the Discord roles (Ahlgrims Keisariksorden) and the church poster."
+
+[[word]]
+en = "markus"
+an = "Markus"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "Markus Ahlgrim, Emperor of Andour."
+
+[[word]]
+en = "ares"
+an = "Ares"
+pos = "name"
+source = "promoted"
+date = "2026-12-10"
+note = "Ares Ahlgrim, the High King: in lore he unified the Andouran Isles, and he is the patron saint (Saint Ares)."
+
 # ══ Proposed (not canon) ═════════════════════════════════════════════════
 # From the earlier HTML translator. Shown flagged until promoted.
 
@@ -9652,10 +9677,11 @@ note = "Proposed form, modelled on Low German or built from known words."
 
 [[word]]
 en = "tall"
-an = "lang"
+an = "hōch"
+variants = ["lang"]
 pos = "adj"
 source = "proposed"
-note = "Proposed form, modelled on Low German or built from known words."
+note = "hōch for buildings and things (de sitadel standt hōch); lang for a tall person. Proposed form, modelled on Low German or built from known words."
 
 [[word]]
 en = "broad"
@@ -12299,3 +12325,59 @@ an = "Andur Ēwig"
 pos = "name"
 source = "proposed"
 note = "The national motto and rallying cry of Andour. Translation proposed, not canon yet."
+
+[[word]]
+en = "high king"
+an = "hōchkuning"
+pos = "noun"
+source = "proposed"
+note = "Ares Ahlgrim, who unified the Andouran Isles. hōch + kuning, built like hōchmarshal."
+
+[[word]]
+en = "purge"
+an = "lūterē"
+pos = "verb"
+source = "proposed"
+note = "To purify or cleanse, in the holy sense. Low German lütern, German läutern."
+
+[[word]]
+en = "purify"
+an = "lūterē"
+pos = "verb"
+source = "proposed"
+note = "Low German lütern, German läutern."
+
+[[word]]
+en = "grant"
+an = "gunnē"
+pos = "verb"
+source = "proposed"
+note = "To grant or bestow. PGmc *unnaną, German gönnen. In a prayer the doc uses giv (Giv uns kraft)."
+
+[[word]]
+en = "pave"
+an = "plasterē"
+pos = "verb"
+source = "proposed"
+note = "Low German plastern."
+
+[[word]]
+en = "malfeasance"
+an = "ūnhēl"
+pos = "noun"
+source = "proposed"
+note = "What Andour fights its holy war against: anything un-Andouran. ūn- + hēl (whole, holy), like German Unheil. PROVISIONAL choice, see the chat for alternatives."
+
+[[word]]
+en = "patron saint"
+an = "schutshēlig"
+pos = "noun"
+source = "proposed"
+note = "Protecting saint: schuts (protection) + hēlig."
+
+[[word]]
+en = "sunman grant us strength"
+an = "Sunman, giv uns kraft"
+pos = "name"
+source = "proposed"
+note = "Andouran chant. Written as a prayer, in the words of the doc's own prayer (Giv uns kraft)."

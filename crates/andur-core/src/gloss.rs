@@ -313,6 +313,8 @@ impl Andur {
         if let Some(b) = k.strip_prefix("ge") {
             out.extend(try_base(b, &["verb"], "past", &|l| self.english.past_of(l)));
         }
+        // Bare imperative: giv → givē, lūter → lūterē (keys are macron-free).
+        out.extend(try_base(&format!("{k}e"), &["verb"], "command", &|l| l.to_string()));
         if let Some(b) = k.strip_suffix("en") {
             out.extend(try_base(b, &["noun"], "plural", &|l| {
                 self.english.plural_of(l)

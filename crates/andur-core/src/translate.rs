@@ -886,7 +886,7 @@ impl Andur {
                 chain.push(vtok(
                     m,
                     if imperative {
-                        VerbForm::Infinitive
+                        VerbForm::Imperative
                     } else {
                         fin
                     },
@@ -915,6 +915,13 @@ impl Andur {
                 Some(m) => {
                     chain.push(vtok(auxes[0], fin));
                     chain.push(vtok(m, VerbForm::Infinitive));
+                }
+                // "Be brave!": a bare "be" with no subject is a command.
+                None if subj.is_none()
+                    && !question
+                    && t[auxes[0]].surface.eq_ignore_ascii_case("be") =>
+                {
+                    chain.push(vtok(auxes[0], VerbForm::Imperative))
                 }
                 None => chain.push(vtok(auxes[0], fin)),
             },
@@ -1394,7 +1401,8 @@ mod tests {
         assert_eq!(tr("Now, we go."), "Nu gān wī.");
         assert_eq!(tr("Do you see the stone?"), "Sē dū de stēn?");
         assert_eq!(tr("Where is the king?"), "Wār is de kuning?");
-        assert_eq!(tr("Give us strength."), "Givē uns kraft.");
+        assert_eq!(tr("Give us strength."), "Giv uns kraft.");
+        assert_eq!(tr("Be brave!"), "Bē dapper!");
         assert_eq!(
             tr("The captain of the ship sees the coast."),
             "De kapitān fon det schip sēt de kūste."
