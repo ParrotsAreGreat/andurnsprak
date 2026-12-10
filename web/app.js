@@ -228,7 +228,7 @@ init()
     ready = true;
     words = JSON.parse(wordbook());
     drawWordbook();
-    src.value = "I see the stone.";
+    src.value = "Andour Eternal!";
     run();
   })
   .catch((e) => {
