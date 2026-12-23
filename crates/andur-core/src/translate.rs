@@ -488,6 +488,12 @@ fn disambiguate(toks: &mut [Tok]) {
         if matches!(prev, Some(P::Conj) | Some(P::Punct)) {
             verb_seen = false;
         }
+        // "will never surrender": look past adverbs for the word that decides.
+        let before_adv = (0..i).rev().map(|j| toks[j].p()).find(|&p| p != P::Adv);
+        let prev = match before_adv {
+            Some(P::Pron | P::Modal | P::Do | P::To | P::Neg) => before_adv,
+            _ => prev,
+        };
         if toks[i].readings.len() > 1 {
             let next = toks.get(i + 1).cloned();
             let start = prev.is_none() || prev == Some(P::Punct);
@@ -535,6 +541,20 @@ fn disambiguate(toks: &mut [Tok]) {
                 }
                 if r.p == P::Noun {
                     s += 1; // gentle default
+                }
+                // "the deep sea": an adjective when a noun follows. Not in "the general
+                // orders …", where the next word can be the verb of the sentence.
+                if r.p == P::Adj
+                    && matches!(prev, Some(P::Det | P::Poss | P::Adj | P::Num))
+                    && next.as_ref().is_some_and(|n| {
+                        n.has(P::Noun)
+                            && !n
+                                .readings
+                                .iter()
+                                .any(|x| x.p == P::Verb && (x.feat.third || x.feat.past))
+                    })
+                {
+                    s += 3;
                 }
                 // to + verb is an infinitive marker; to + anything else is a preposition.
                 if r.p == P::To || (r.p == P::Prep && toks[i].lower == "to") {
@@ -1410,6 +1430,22 @@ mod tests {
         assert_eq!(
             tr("In the morning the king goes."),
             "In de mōrgen gāt de kuning."
+        );
+    }
+
+    #[test]
+    fn word_class_from_context() {
+        // past an adverb: still a verb
+        assert_eq!(tr("They will never fight."), "Hī wiljen nigē fechtē.");
+        // adjective before a noun, noun before a verb
+        assert_eq!(tr("The deep sea is calm."), "De dīp sē is stil.");
+        assert_eq!(
+            tr("The noble knight sees the ship."),
+            "De ēdel rīttār sēt det schip."
+        );
+        assert_eq!(
+            tr("The general attacks the fort."),
+            "De generāl angreift de fort."
         );
     }
 
